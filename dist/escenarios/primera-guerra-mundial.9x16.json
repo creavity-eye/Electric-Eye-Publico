@@ -1,0 +1,2223 @@
+{
+ "version": 1,
+ "esquema": 2,
+ "id": "esc-primera-guerra-mundial-9x16",
+ "creado": "2026-10-14T03:00:00.000Z",
+ "nombre": "1914 · Vertical",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "duracion": 42,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es",
+  "archivo": 0.55
+ },
+ "fuente": "Natural Earth · Frente: aprox.",
+ "preset": null,
+ "marca": null,
+ "camara": [
+  {
+   "t": 0,
+   "centro": [
+    18.36742,
+    44.00742
+   ],
+   "zoom": 6.2,
+   "rumbo": -11.87,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "id": "k0"
+  },
+  {
+   "t": 2.49,
+   "centro": [
+    18.36742,
+    44.00742
+   ],
+   "zoom": 6.349,
+   "rumbo": -11.87,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k1"
+  },
+  {
+   "t": 2.5,
+   "centro": [
+    18.36742,
+    44.00742
+   ],
+   "zoom": 6.35,
+   "rumbo": 8.13,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k2"
+  },
+  {
+   "t": 4.99,
+   "centro": [
+    18.36742,
+    44.00742
+   ],
+   "zoom": 6.499,
+   "rumbo": 8.13,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k3"
+  },
+  {
+   "t": 5,
+   "centro": [
+    24.72782,
+    55.20254
+   ],
+   "zoom": 3.1,
+   "rumbo": 12.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k4"
+  },
+  {
+   "t": 8.19,
+   "centro": [
+    24.72782,
+    55.20254
+   ],
+   "zoom": 3.291,
+   "rumbo": 12.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k5"
+  },
+  {
+   "t": 8.2,
+   "centro": [
+    11.19653,
+    43.4985
+   ],
+   "zoom": 3.292,
+   "rumbo": -7.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k6"
+  },
+  {
+   "t": 11.64,
+   "centro": [
+    11.19653,
+    43.4985
+   ],
+   "zoom": 3.459,
+   "rumbo": -7.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k7"
+  },
+  {
+   "t": 11.65,
+   "centro": [
+    4.88477,
+    50.2932
+   ],
+   "zoom": 4.78,
+   "rumbo": -15,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "id": "k8"
+  },
+  {
+   "t": 14.39,
+   "centro": [
+    4.12948,
+    49.88658
+   ],
+   "zoom": 4.78,
+   "rumbo": -15,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k9"
+  },
+  {
+   "t": 14.4,
+   "centro": [
+    3.48554,
+    49.09248
+   ],
+   "zoom": 4.83,
+   "rumbo": 5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "id": "k10"
+  },
+  {
+   "t": 16.99,
+   "centro": [
+    2.90848,
+    48.77438
+   ],
+   "zoom": 4.83,
+   "rumbo": 5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k11"
+  },
+  {
+   "t": 17,
+   "centro": [
+    4.9811,
+    49.31571
+   ],
+   "zoom": 4.1,
+   "rumbo": 27.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k12"
+  },
+  {
+   "t": 19.99,
+   "centro": [
+    4.9811,
+    49.31571
+   ],
+   "zoom": 4.279,
+   "rumbo": 27.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k13"
+  },
+  {
+   "t": 20,
+   "centro": [
+    4.34373,
+    49.49435
+   ],
+   "zoom": 5.08,
+   "rumbo": -12.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k14"
+  },
+  {
+   "t": 22.99,
+   "centro": [
+    4.34373,
+    49.49435
+   ],
+   "zoom": 5.259,
+   "rumbo": -12.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k15"
+  },
+  {
+   "t": 23,
+   "centro": [
+    5.4166,
+    49.08472
+   ],
+   "zoom": 6.8,
+   "rumbo": -20,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "id": "k16"
+  },
+  {
+   "t": 25.49,
+   "centro": [
+    5.4166,
+    49.08472
+   ],
+   "zoom": 6.8,
+   "rumbo": -15.02,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k17"
+  },
+  {
+   "t": 25.5,
+   "centro": [
+    5.4166,
+    49.08472
+   ],
+   "zoom": 6.8,
+   "rumbo": 5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "ritmo": true,
+   "id": "k18"
+  },
+  {
+   "t": 27.99,
+   "centro": [
+    5.4166,
+    49.08472
+   ],
+   "zoom": 6.8,
+   "rumbo": 9.98,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k19"
+  },
+  {
+   "t": 28,
+   "centro": [
+    26.20654,
+    40.00151
+   ],
+   "zoom": 6.6,
+   "rumbo": 13.13,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k20"
+  },
+  {
+   "t": 30.49,
+   "centro": [
+    26.20654,
+    40.00151
+   ],
+   "zoom": 6.749,
+   "rumbo": 13.13,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k21"
+  },
+  {
+   "t": 30.5,
+   "centro": [
+    26.20654,
+    40.00151
+   ],
+   "zoom": 6.75,
+   "rumbo": -6.87,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k22"
+  },
+  {
+   "t": 32.99,
+   "centro": [
+    26.20654,
+    40.00151
+   ],
+   "zoom": 6.899,
+   "rumbo": -6.87,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k23"
+  },
+  {
+   "t": 33,
+   "centro": [
+    -39.14799,
+    43.0258
+   ],
+   "zoom": 0.871,
+   "rumbo": -10,
+   "inclinacion": 54,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "id": "k24"
+  },
+  {
+   "t": 35.99,
+   "centro": [
+    -39.14799,
+    43.0258
+   ],
+   "zoom": 0.871,
+   "rumbo": -4.02,
+   "inclinacion": 54,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k25"
+  },
+  {
+   "t": 36,
+   "centro": [
+    -39.14799,
+    43.0258
+   ],
+   "zoom": 0.871,
+   "rumbo": 16,
+   "inclinacion": 54,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "ritmo": true,
+   "id": "k26"
+  },
+  {
+   "t": 38.99,
+   "centro": [
+    -39.14799,
+    43.0258
+   ],
+   "zoom": 0.871,
+   "rumbo": 21.98,
+   "inclinacion": 54,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k27"
+  },
+  {
+   "t": 39,
+   "centro": [
+    -39.14799,
+    43.0258
+   ],
+   "zoom": 1.271,
+   "rumbo": -18,
+   "inclinacion": 54,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true,
+   "ritmo": true,
+   "id": "k28"
+  },
+  {
+   "t": 42,
+   "centro": [
+    -39.14799,
+    43.0258
+   ],
+   "zoom": 0.871,
+   "rumbo": -18,
+   "inclinacion": 54,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k29"
+  }
+ ],
+ "elementos": [
+  {
+   "id": "e00gp",
+   "desde": 0.4,
+   "hasta": 4,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "1914",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "cruza": true
+  },
+  {
+   "id": "e00gq",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "epoca",
+   "nombre": "Época 1914",
+   "anio": 1914,
+   "fundido": 1.5
+  },
+  {
+   "id": "e00gr",
+   "desde": 5,
+   "hasta": 11,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha AGO 1914",
+   "texto": "AGO 1914",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00gs",
+   "desde": 11.7,
+   "hasta": 17,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha AGO–SEP 1914",
+   "texto": "AGO–SEP 1914",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00gt",
+   "desde": 17,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha DIC 1914",
+   "texto": "DIC 1914",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00gu",
+   "desde": 23,
+   "hasta": 28,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha 1916",
+   "texto": "1916",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00gv",
+   "desde": 28,
+   "hasta": 33,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha 1915",
+   "texto": "1915",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00gw",
+   "desde": 33,
+   "hasta": 40,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha 1917–1918",
+   "texto": "1917–1918",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00gx",
+   "desde": 5.4,
+   "hasta": 37.8,
+   "oculto": false,
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "fundido": 0.5
+  },
+  {
+   "id": "e00gy",
+   "desde": 0.9,
+   "hasta": 5,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    18.41,
+    43.86
+   ],
+   "radioKm": 12,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5
+  },
+  {
+   "id": "e00gz",
+   "desde": 0.05,
+   "hasta": 3.55,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "28 de junio de 1914",
+   "en": [
+    18.41,
+    44.3
+   ],
+   "texto": "28 de junio de 1914",
+   "tamano": 13,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00h0",
+   "desde": 5.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Imperio alemán",
+   "iso": "Imperio alemán",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00h1",
+   "desde": 5.55,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Austria-Hungría",
+   "iso": "Austria-Hungría",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00h2",
+   "desde": 6.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Francia",
+   "iso": "Francia",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00h3",
+   "desde": 6.48,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Reino Unido",
+   "iso": "Reino Unido",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00h4",
+   "desde": 6.56,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Imperio ruso",
+   "iso": "Imperio ruso",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00h5",
+   "desde": 6.64,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Serbia",
+   "iso": "Serbia",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00h6",
+   "desde": 6.72,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Montenegro",
+   "iso": "Montenegro",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00h7",
+   "desde": 6.8,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Bélgica",
+   "iso": "Bélgica",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00h8",
+   "desde": 7.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "España",
+   "iso": "España",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Neutrales"
+  },
+  {
+   "id": "e00h9",
+   "desde": 7.45,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Suiza",
+   "iso": "Suiza",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Neutrales"
+  },
+  {
+   "id": "e00ha",
+   "desde": 7.5,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Países Bajos",
+   "iso": "Países Bajos",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Neutrales"
+  },
+  {
+   "id": "e00hb",
+   "desde": 7.55,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Dinamarca",
+   "iso": "Dinamarca",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Neutrales"
+  },
+  {
+   "id": "e00hc",
+   "desde": 7.6,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Noruega",
+   "iso": "Noruega",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Neutrales"
+  },
+  {
+   "id": "e00hd",
+   "desde": 7.65,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Suecia",
+   "iso": "Suecia",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Neutrales"
+  },
+  {
+   "id": "e00he",
+   "desde": 8.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Imperio otomano",
+   "iso": "Imperio otomano",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hf",
+   "desde": 9.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Reino de Italia",
+   "iso": "Reino de Italia",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hg",
+   "desde": 8.2,
+   "hasta": 11.65,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "1915",
+   "en": [
+    11.2,
+    43.5
+   ],
+   "texto": "1915",
+   "tamano": 11,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2
+  },
+  {
+   "id": "e00hh",
+   "desde": 11.7,
+   "hasta": 17.2,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     6.2,
+     50.75
+    ],
+    [
+     5,
+     50.6
+    ],
+    [
+     3.6,
+     50.3
+    ],
+    [
+     2.9,
+     49.4
+    ]
+   ],
+   "color": "#E29D64",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "recta",
+   "trazo": 3,
+   "fundido": 0.2,
+   "estilo": "ataque",
+   "anchoKm": 70,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hi",
+   "desde": 14.6,
+   "hasta": 17.2,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    3.2,
+    48.95
+   ],
+   "radioKm": 35,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5
+  },
+  {
+   "id": "e00hj",
+   "desde": 14.45,
+   "hasta": 18.05,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Marne",
+   "en": [
+    3.4,
+    48.6
+   ],
+   "texto": "Marne",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00hk",
+   "desde": 17,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "territorio",
+   "nombre": "Bélgica ocupada",
+   "iso": "Bélgica",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "direccion": 270,
+   "avance": 1.6,
+   "hasta_fraccion": 0.9,
+   "fundido": 0.3,
+   "epoca": 1914,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hl",
+   "desde": 17.4,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Frente occidental",
+   "puntos": [
+    [
+     2.75,
+     51.13
+    ],
+    [
+     2.88,
+     50.85
+    ],
+    [
+     2.78,
+     50.29
+    ],
+    [
+     3,
+     49.58
+    ],
+    [
+     3.32,
+     49.38
+    ],
+    [
+     4.03,
+     49.26
+    ],
+    [
+     5.38,
+     49.16
+    ],
+    [
+     5.54,
+     48.89
+    ],
+    [
+     6.05,
+     48.9
+    ],
+    [
+     6.6,
+     48.6
+    ],
+    [
+     7,
+     48.1
+    ],
+    [
+     7.17,
+     47.5
+    ]
+   ],
+   "color": "#DD2736",
+   "grosor": 5,
+   "discontinua": false,
+   "flecha": false,
+   "forma": "recta",
+   "trazo": 2.4,
+   "fundido": 0.2,
+   "estilo": "linea"
+  },
+  {
+   "id": "e00hm",
+   "desde": 18.4,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 1",
+   "en": [
+    2.55,
+    51.05
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 18.52,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 2",
+   "en": [
+    2.56105,
+    50.88527
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 18.64,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 3",
+   "en": [
+    2.5721,
+    50.71996
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 18.76,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 4",
+   "en": [
+    2.58315,
+    50.55407
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 18.88,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 5",
+   "en": [
+    2.5942,
+    50.38758
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 19,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 6",
+   "en": [
+    2.62106,
+    50.22159
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 19.12,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 7",
+   "en": [
+    2.66535,
+    50.05621
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 19.24,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 8",
+   "en": [
+    2.70965,
+    49.89026
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 19.36,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 9",
+   "en": [
+    2.75395,
+    49.72374
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 19.48,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 10",
+   "en": [
+    2.79824,
+    49.55664
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 19.6,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 11",
+   "en": [
+    3.01294,
+    49.46321
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 19.72,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 12",
+   "en": [
+    3.23469,
+    49.37267
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 19.84,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 13",
+   "en": [
+    3.45643,
+    49.28196
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 19.96,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 14",
+   "en": [
+    3.67817,
+    49.19108
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 20.08,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 15",
+   "en": [
+    3.89992,
+    49.10003
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 20.2,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 16",
+   "en": [
+    4.15992,
+    49.08002
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 20.32,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 17",
+   "en": [
+    4.41994,
+    49.06003
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 20.44,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 18",
+   "en": [
+    4.67996,
+    49.04003
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 20.56,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 19",
+   "en": [
+    4.93998,
+    49.02002
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hm",
+   "desde": 20.68,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 20",
+   "en": [
+    5.2,
+    49
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.95,
+   "bandera": "FRA",
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hn",
+   "desde": 18.9,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 1",
+   "en": [
+    3.05,
+    51.05
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 19.02,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 2",
+   "en": [
+    3.05,
+    50.9007
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 19.14,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 3",
+   "en": [
+    3.05,
+    50.75092
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 19.26,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 4",
+   "en": [
+    3.05,
+    50.60065
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 19.38,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 5",
+   "en": [
+    3.05,
+    50.44991
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 19.5,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 6",
+   "en": [
+    3.05055,
+    50.29873
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 19.62,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 7",
+   "en": [
+    3.11358,
+    50.15249
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 19.74,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 8",
+   "en": [
+    3.17662,
+    50.0058
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 19.86,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 9",
+   "en": [
+    3.23965,
+    49.85866
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 19.98,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 10",
+   "en": [
+    3.30269,
+    49.71107
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 20.1,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 11",
+   "en": [
+    3.40652,
+    49.58871
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 20.22,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 12",
+   "en": [
+    3.63313,
+    49.54343
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 20.34,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 13",
+   "en": [
+    3.85973,
+    49.4981
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 20.46,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 14",
+   "en": [
+    4.08634,
+    49.45274
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 20.58,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 15",
+   "en": [
+    4.32149,
+    49.43419
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 20.7,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 16",
+   "en": [
+    4.55719,
+    49.41737
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 20.82,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 17",
+   "en": [
+    4.79289,
+    49.40053
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 20.94,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 18",
+   "en": [
+    5.0286,
+    49.38369
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 21.06,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 19",
+   "en": [
+    5.2643,
+    49.36685
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hn",
+   "desde": 21.18,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 20",
+   "en": [
+    5.5,
+    49.35
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 8.58,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00ho",
+   "desde": 19.6,
+   "hasta": 24.1,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Frente occidental",
+   "en": [
+    3.7,
+    48.75
+   ],
+   "texto": "Frente occidental",
+   "tamano": 13,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00hp",
+   "desde": 23.4,
+   "hasta": 28,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    5.38,
+    49.16
+   ],
+   "radioKm": 18,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5
+  },
+  {
+   "id": "e00hq",
+   "desde": 23.7,
+   "hasta": 28,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Verdún · 1916",
+   "en": [
+    5.3,
+    48.84
+   ],
+   "texto": "Verdún · 1916",
+   "tamano": 13,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00hr",
+   "desde": 28.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Bulgaria",
+   "iso": "Bulgaria",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Potencias Centrales"
+  },
+  {
+   "id": "e00hs",
+   "desde": 28.5,
+   "hasta": 33,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     25.75,
+     39.85
+    ],
+    [
+     26.19,
+     40.05
+    ]
+   ],
+   "color": "#4F7DBA",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "arco",
+   "trazo": 1.6,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "barco",
+   "tamanoMovil": 1,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00ht",
+   "desde": 28.9,
+   "hasta": 33,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     25.8,
+     40.05
+    ],
+    [
+     26.28,
+     40.24
+    ]
+   ],
+   "color": "#4F7DBA",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "arco",
+   "trazo": 1.6,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "barco",
+   "tamanoMovil": 1,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hu",
+   "desde": 29,
+   "hasta": 33,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Galípoli · 1915–1916",
+   "en": [
+    26.6,
+    39.9
+   ],
+   "texto": "Galípoli · 1915–1916",
+   "tamano": 13,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00hv",
+   "desde": 33.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Estados Unidos",
+   "iso": "Estados Unidos",
+   "color": "#1F4B8E",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1914,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hw",
+   "desde": 33.8,
+   "hasta": 36,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     -73.8,
+     40.4
+    ],
+    [
+     -4.8,
+     48.3
+    ]
+   ],
+   "color": "#4F7DBA",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "geodesica",
+   "trazo": 3,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "barco",
+   "tamanoMovil": 0.6,
+   "bando": "Entente"
+  },
+  {
+   "id": "e00hx",
+   "desde": 34.6,
+   "hasta": 38,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Abril de 1917",
+   "en": [
+    -40,
+    40.5
+   ],
+   "texto": "Abril de 1917",
+   "tamano": 13,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00hy",
+   "desde": 37.8,
+   "hasta": 41.4,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "11 de noviembre de 1918",
+   "subtitulo": "Armisticio",
+   "posicion": "abajo",
+   "fundido": 0.4,
+   "cruza": true
+  }
+ ],
+ "narracion": [
+  {
+   "desde": 0,
+   "hasta": 5,
+   "texto": "Sarajevo, 28 de junio de 1914. Sarajevo, 28 de junio de 1914. Asesinan al heredero de Austria-Hungría."
+  },
+  {
+   "desde": 5,
+   "hasta": 11,
+   "texto": "Los dos bloques: Entente y Potencias Centrales. En cinco semanas, las alianzas arrastran a toda Europa."
+  },
+  {
+   "desde": 11,
+   "hasta": 17,
+   "texto": "Agosto de 1914: Alemania invade Bélgica hacia París. Alemania invade Bélgica para caer sobre París. La detienen en el Marne."
+  },
+  {
+   "desde": 17,
+   "hasta": 23,
+   "texto": "El frente occidental se congela: del mar del Norte a Suiza. A finales de 1914, una línea de trincheras va del mar del Norte a Suiza."
+  },
+  {
+   "desde": 23,
+   "hasta": 28,
+   "texto": "Verdún, 1916. En Verdún, durante diez meses, se lucha por unos pocos kilómetros."
+  },
+  {
+   "desde": 28,
+   "hasta": 33,
+   "texto": "Galípoli, 1915: la Entente intenta abrir los Dardanelos. En Galípoli, la Entente intenta forzar los Dardanelos y fracasa."
+  },
+  {
+   "desde": 33,
+   "hasta": 40,
+   "texto": "1917: EE. UU. entra en la guerra; 11 de noviembre de 1918, armisticio. En 1917 entra Estados Unidos. El 11 de noviembre de 1918 callan las armas."
+  }
+ ]
+}

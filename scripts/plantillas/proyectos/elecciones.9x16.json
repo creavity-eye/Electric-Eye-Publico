@@ -1,0 +1,592 @@
+{
+ "version": 1,
+ "id": "20261020055036-i8aw",
+ "creado": "2026-10-20T05:50:36.991Z",
+ "nombre": "Europa vota",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "duracion": 30,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es"
+ },
+ "fuente": "Natural Earth · AWS Terrain Tiles",
+ "esquema": 2,
+ "camara": [
+  {
+   "id": "360d603c",
+   "t": 0,
+   "centro": [
+    8.12209,
+    46.05478
+   ],
+   "zoom": 1.8,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_in"
+  },
+  {
+   "id": "dc449195",
+   "t": 3.49,
+   "centro": [
+    8.12209,
+    46.05478
+   ],
+   "zoom": 2.324,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "739a5572",
+   "t": 3.5,
+   "centro": [
+    6.82754,
+    49.67722
+   ],
+   "zoom": 2.95,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "53b5632f",
+   "t": 7.49,
+   "centro": [
+    10.65225,
+    48.50941
+   ],
+   "zoom": 2.95,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "fbaa7251",
+   "t": 7.5,
+   "centro": [
+    15.60096,
+    40.69912
+   ],
+   "zoom": 4.55,
+   "rumbo": 0,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "cenital",
+   "corte": true
+  },
+  {
+   "id": "7335d2a3",
+   "t": 11.49,
+   "centro": [
+    15.60096,
+    40.69912
+   ],
+   "zoom": 4.73,
+   "rumbo": 0,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "2ab4c805",
+   "t": 11.5,
+   "centro": [
+    -6.51336,
+    38.20215
+   ],
+   "zoom": 3.6,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "5a009842",
+   "t": 15.49,
+   "centro": [
+    -2.68865,
+    36.7872
+   ],
+   "zoom": 3.6,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "e177f182",
+   "t": 15.5,
+   "centro": [
+    21.24803,
+    49.79967
+   ],
+   "zoom": 3.6,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "detalle",
+   "corte": true
+  },
+  {
+   "id": "11212fc1",
+   "t": 19.49,
+   "centro": [
+    21.24803,
+    49.79967
+   ],
+   "zoom": 3.78,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "1d6bbabd",
+   "t": 19.5,
+   "centro": [
+    6.49496,
+    45.53297
+   ],
+   "zoom": 2.45,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true
+  },
+  {
+   "id": "a5436b7b",
+   "t": 23.49,
+   "centro": [
+    6.49496,
+    45.53297
+   ],
+   "zoom": 1.852,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "d1080735",
+   "t": 23.5,
+   "centro": [
+    -6.00008,
+    45.99998
+   ],
+   "zoom": 2,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "5f898c0d",
+   "t": 26.49,
+   "centro": [
+    -6.00008,
+    45.99998
+   ],
+   "zoom": 2.135,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "9d2b08af",
+   "t": 26.5,
+   "centro": [
+    4.35009,
+    50.84975
+   ],
+   "zoom": 2.2,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "1bd32425",
+   "t": 30,
+   "centro": [
+    4.35009,
+    50.84975
+   ],
+   "zoom": 2.358,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  }
+ ],
+ "elementos": [
+  {
+   "id": "b15e056a",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "bando": "PPE",
+   "tipo": "pais",
+   "nombre": "Alemania",
+   "iso": "DEU",
+   "color": "#3E6FA8",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "fijo": true
+  },
+  {
+   "id": "823f60a0",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "bando": "PPE",
+   "tipo": "pais",
+   "nombre": "España",
+   "iso": "ESP",
+   "color": "#3E6FA8",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "fijo": true
+  },
+  {
+   "id": "101a9247",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "bando": "PPE",
+   "tipo": "pais",
+   "nombre": "Polonia",
+   "iso": "POL",
+   "color": "#3E6FA8",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "fijo": true
+  },
+  {
+   "id": "06a5bf81",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "bando": "Patriotas",
+   "tipo": "pais",
+   "nombre": "Francia",
+   "iso": "FRA",
+   "color": "#3A2F5E",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "fijo": true
+  },
+  {
+   "id": "a8f648d3",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "bando": "Patriotas",
+   "tipo": "pais",
+   "nombre": "Hungría",
+   "iso": "HUN",
+   "color": "#3A2F5E",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "fijo": true
+  },
+  {
+   "id": "28196ccf",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "bando": "Patriotas",
+   "tipo": "pais",
+   "nombre": "Austria",
+   "iso": "AUT",
+   "color": "#3A2F5E",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "fijo": true
+  },
+  {
+   "id": "da63452a",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "bando": "ECR",
+   "tipo": "pais",
+   "nombre": "Italia",
+   "iso": "ITA",
+   "color": "#4B8FBF",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "fijo": true
+  },
+  {
+   "id": "49e50c65",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "bando": "S&D",
+   "tipo": "pais",
+   "nombre": "Portugal",
+   "iso": "PRT",
+   "color": "#C2453D",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "fijo": true
+  },
+  {
+   "id": "1229a085",
+   "desde": 0.5,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "fundido": 0.5
+  },
+  {
+   "id": "d036be68",
+   "desde": 0.2,
+   "hasta": 5.1,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Europa vota: quién ganó dónde",
+   "subtitulo": "Elecciones europeas, junio de 2024",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "lectura": "titulo",
+   "cruza": true
+  },
+  {
+   "id": "532038cf",
+   "desde": 3.55,
+   "hasta": 7.4,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    7.6,
+    48.5
+   ],
+   "texto": "RN 31,4 %",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "aef5ac7a",
+   "desde": 7.6,
+   "hasta": 11.5,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    15.6,
+    40.7
+   ],
+   "texto": "FdI 28,8 %",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "edec903c",
+   "desde": 11.6,
+   "hasta": 15.5,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -4.6,
+    37.5
+   ],
+   "texto": "PP 34,2 %",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "eb6dd845",
+   "desde": 15.55,
+   "hasta": 18.95,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    21.8,
+    53.7
+   ],
+   "texto": "KO 37,1 %",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "68272a9c",
+   "desde": 15.55,
+   "hasta": 18.95,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    20.8,
+    46.3
+   ],
+   "texto": "Fidesz 44,8 %",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "d7f9be00",
+   "desde": 19.8,
+   "hasta": 26.4,
+   "oculto": false,
+   "tipo": "grafico",
+   "nombre": "Escaños del Parlamento Europeo",
+   "titulo": "Escaños del Parlamento Europeo",
+   "unidad": "escaños",
+   "barras": [
+    {
+     "etiqueta": "PPE",
+     "valor": 188,
+     "color": "#3E6FA8"
+    },
+    {
+     "etiqueta": "S&D",
+     "valor": 136,
+     "color": "#C2453D"
+    },
+    {
+     "etiqueta": "Patriotas",
+     "valor": 84,
+     "color": "#3A2F5E"
+    },
+    {
+     "etiqueta": "ECR",
+     "valor": 78,
+     "color": "#4B8FBF"
+    }
+   ],
+   "posicion": "derecha",
+   "crece": 1.5,
+   "conclusion": "El PPE vuelve a ser el primero",
+   "fuente": "Parlamento Europeo, 2024",
+   "fundido": 0.5
+  },
+  {
+   "id": "b7718331",
+   "desde": 23.55,
+   "hasta": 27.6,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -6,
+    46
+   ],
+   "texto": "PPE + S&D + Renew: 401",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "d248817a",
+   "desde": 26.55,
+   "hasta": 30,
+   "oculto": false,
+   "bando": "PPE",
+   "tipo": "pin",
+   "nombre": "BRUSELAS",
+   "en": [
+    4.35,
+    50.85
+   ],
+   "texto": "BRUSELAS",
+   "color": "#3E6FA8",
+   "estilo": "pulso",
+   "etiqueta": "papel",
+   "fundido": 0.3
+  },
+  {
+   "id": "a3732029",
+   "desde": 26.6,
+   "hasta": 30,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Gana el PPE",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "lectura": "cta"
+  }
+ ]
+}

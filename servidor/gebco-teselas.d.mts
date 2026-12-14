@@ -1,0 +1,15 @@
+export function teselaGebco(z: number, x: number, y: number): Promise<Buffer | null>;
+export function leerPng(b: Buffer): {w: number; h: number; rgb: Buffer} | null;
+export function escribirPng(w: number, h: number, rgb: Buffer): Buffer;
+export function aplanarTierra(p: {w: number; h: number; rgb: Buffer}, mascara?: Uint8Array | null): Buffer;
+export function mascaraMar(z: number, x: number, y: number, w: number, h: number): Uint8Array | null;
+export function estadoBatimetria(): {gebco: number; noaa: number; aws: number; madre: number; nada: number};
+export function cajaMercator(z: number, x: number, y: number): [number, number, number, number];
+export function terrariumDeAlturas(alt: ArrayLike<number>, w: number, h: number, mascara?: Uint8Array | null): Buffer;
+export function teselaNoaa(z: number, x: number, y: number): Promise<Buffer>;
+export const ATRIBUCION_NOAA: string;
+export function teselaGebcoConPlazo(z: number, x: number, y: number, plazoMs?: number): Promise<{png: Buffer | null; respaldo: boolean}>;
+export function antepasadaEnDisco(z: number, x: number, y: number): Buffer | null;
+export function picoNoaa(): number;
+export const NOAA_A_LA_VEZ: number;
+export const PLAZO_BATIMETRIA_MS: number;

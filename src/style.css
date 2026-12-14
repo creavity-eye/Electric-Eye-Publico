@@ -1,0 +1,505 @@
+:root {
+  /* Tema claro y tranquilo (por defecto): papel cálido, como el atlas. */
+  --fondo: #ECE6DC;
+  --panel: #FAF7F2;
+  --panel2: #F2EDE5;
+  --campo: #FFFFFF;
+  --hover: #EAE3D8;
+  --borde: #E1D9CD;
+  --texto: #2B2722;
+  --tenue: #6A6257; /* qa-fase1: #8C8378 daba 3,0–3,5:1 (WCAG AA pide 4,5:1 en texto pequeño) */
+  --acento: #C0643A;
+  --acento2: #A97A2B;
+  --seleccion: #F6E6DC;
+  --kf: #C99A3A;
+  --regla: #F2EDE5;
+  --cuadro1: #E6E0D6;
+  --cuadro2: #E1DACF;
+  --radio: 8px;
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  color: var(--texto);
+}
+:root[data-tema="oscuro"] {
+  --fondo: #111317; --panel: #181B20; --panel2: #1F232A; --campo: #0E1013; --hover: #262B33;
+  --borde: #2A2F37; --texto: #E7E9EC; --tenue: #8B929C; --acento: #FF5A36; --acento2: #FFB020;
+  --seleccion: #2A1D19; --kf: #FFC24B; --regla: #14171B; --cuadro1: #14161A; --cuadro2: #17191E;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--fondo); overflow: hidden; }
+body {
+  display: grid;
+  grid-template-columns: 290px 1fr 340px;
+  grid-template-rows: 52px 1fr 230px;
+  grid-template-areas: "barra barra barra" "izq escenario der" "linea linea linea";
+}
+button, select, input { font: inherit; color: inherit; }
+button {
+  background: var(--panel2); border: 1px solid var(--borde); border-radius: 6px; padding: 6px 11px;
+  cursor: pointer; transition: background .12s, border-color .12s;
+}
+button:hover { background: var(--hover); border-color: var(--borde); }
+button.primario { background: var(--acento); border-color: var(--acento); color: #fff; font-weight: 600; }
+button.primario:hover { filter: brightness(1.08); }
+/* Sin tarjeta gráfica (sonda del servidor): «Exportar» lleva 🐢 y el borrador rápido se marca como lo recomendado. */
+#b-exportar.sin-gpu::before { content: "🐢 "; }
+#b-borrador.recomendado { border-color: #e0a63a; box-shadow: inset 0 0 0 1px #e0a63a; }
+button.activo { border-color: var(--acento); color: var(--acento); background: var(--seleccion); }
+input, select {
+  background: var(--campo); border: 1px solid var(--borde); border-radius: 6px; padding: 6px 8px; outline: none; min-width: 0;
+}
+input:focus, select:focus { border-color: var(--acento); }
+input[type=checkbox] { accent-color: var(--acento); }
+input[type=color] { padding: 0; width: 34px; height: 28px; border-radius: 6px; cursor: pointer; }
+input[type=range] { accent-color: var(--acento); padding: 0; }
+
+.barra { grid-area: barra; display: flex; align-items: center; gap: 14px; padding: 0 14px; background: var(--panel); border-bottom: 1px solid var(--borde); }
+.marca { font-weight: 700; letter-spacing: .02em; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.logo { width: 18px; height: 18px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f3c9a9, var(--acento) 60%); }
+.estado-claude { font-size: 11px; font-weight: 600; color: var(--tenue); padding: 2px 8px; border: 1px solid var(--borde); border-radius: 99px; margin-left: 6px; }
+.estado-claude.on { color: #3E8E4E; border-color: #9CCB9F; background: #EEF7EE; }
+.nombre { background: transparent; border-color: transparent; font-weight: 600; width: 230px; }
+.nombre:hover { border-color: var(--borde); }
+.grupo { display: flex; gap: 6px; align-items: center; }
+.grupo.derecha { margin-left: auto; }
+.mini { display: flex; align-items: center; gap: 6px; color: var(--tenue); font-size: 12px; }
+.mini input[type=number] { width: 70px; }
+.chk { cursor: pointer; }
+
+.lateral { background: var(--panel); overflow-y: auto; display: flex; flex-direction: column; }
+.lateral.izq { grid-area: izq; border-right: 1px solid var(--borde); }
+.lateral.der { grid-area: der; border-left: 1px solid var(--borde); }
+.lateral section { padding: 12px 14px; border-bottom: 1px solid var(--borde); }
+.lateral section.crece { flex: 1; }
+h3 { margin: 0 0 9px; font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--tenue); font-weight: 600; }
+.ayuda { color: var(--tenue); font-size: 12px; line-height: 1.45; margin: 8px 0 0; }
+.ayuda.flex { margin: 0; flex: 1; }
+#buscar, #ciudad-sel { width: 100%; }
+.ciudad-modo { margin-bottom: 6px; }
+.ciudad-modo button { flex: 1; }
+.resultados { list-style: none; margin: 6px 0 0; padding: 0; }
+.resultados li { padding: 6px 8px; border-radius: 6px; cursor: pointer; display: flex; justify-content: space-between; gap: 8px; }
+.resultados li:hover { background: var(--panel2); }
+.resultados small { color: var(--tenue); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.estilos { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5px; }
+.estilo { border: 1px solid var(--borde); border-radius: 7px; padding: 0; overflow: hidden; text-align: left; background: var(--panel2); }
+.estilo .muestra { height: 20px; display: flex; }
+.estilo .muestra i { flex: 1; }
+/* Nombre entero en dos líneas («Atlas 3D (geopolítico)» salía «Atlas 3D (…» cortado). */
+.estilo span { display: block; padding: 4px 6px; font-size: 11px; line-height: 1.25; min-height: calc(2.5em + 8px); overflow-wrap: anywhere; }
+.estilo.activo { border-color: var(--acento); box-shadow: 0 0 0 1px var(--acento); }
+.preset { grid-column: 1 / -1; display: flex; gap: 6px; align-items: center; margin-top: 4px; }
+.preset span { flex: 1; color: var(--acento2); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.opciones { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; margin-top: 10px; }
+.opciones label { display: flex; align-items: center; gap: 6px; cursor: pointer; font-size: 12px; }
+.opciones .ancho { grid-column: 1 / -1; display: grid; grid-template-columns: 70px 1fr; }
+
+.herramientas { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
+.emoji { font-size: 18px; padding: 2px 6px; line-height: 1.2; }
+.emoji.activo { border-color: var(--acento); }
+.herramientas button { padding: 7px 2px; font-size: 11.5px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.herramientas button b { font-size: 16px; font-weight: 400; line-height: 1; }
+
+.lista { list-style: none; margin: 0; padding: 0; }
+.lista li { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 6px; cursor: pointer; }
+.lista li:hover { background: var(--panel2); }
+.lista li.sel { background: var(--seleccion); outline: 1px solid var(--acento); }
+.lista .chip { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+.lista .tipo { color: var(--tenue); font-size: 11px; margin-left: auto; }
+.lista .vacio { color: var(--tenue); cursor: default; }
+
+.escenario { grid-area: escenario; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden;
+  background: repeating-conic-gradient(var(--cuadro1) 0% 25%, var(--cuadro2) 0% 50%) 50% / 24px 24px; }
+.marco { position: relative; box-shadow: 0 12px 40px rgba(60,40,20,.25), 0 0 0 1px rgba(0,0,0,.15); overflow: hidden; border-radius: 2px; }
+/* El mapa se pinta siempre a 540 px CSS de alto (el encuadre de referencia, igual que el render) y se escala al
+   marco con transform (main.ts, ajustarMarco): rótulos, líneas y fichas guardan la misma proporción que en el vídeo. */
+#mapa { position: absolute; left: 0; top: 0; width: 960px; height: 540px; transform-origin: 0 0; }
+#mapa canvas { filter: var(--mm-filtro, none); }
+.optica { position: absolute; inset: 0; pointer-events: none; }
+/* Profundidad de campo de la vista previa: lienzo 2D pintado desde el del mapa (overlay.ts, pintarDesenfoquePrevia).
+   Nada de backdrop-filter: con GPU y escala de pantalla ≠ 100 % Chromium lo rellenaba en espejo. */
+.optica.dof { width: 100%; height: 100%; }
+.optica.lift { background: rgb(46,34,22); mix-blend-mode: screen; opacity: var(--mm-lift, 0); }
+.optica.calido { background: rgb(255,231,196); mix-blend-mode: soft-light; opacity: var(--mm-calido, 0); }
+#overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.segmento { display: flex; border: 1px solid var(--borde); border-radius: 7px; overflow: hidden; }
+.segmento button { border: 0; border-radius: 0; background: var(--panel); }
+.segmento button + button { border-left: 1px solid var(--borde); }
+.segmento button.activo { background: var(--seleccion); color: var(--acento); font-weight: 600; }
+/* En vertical, la guía marca la zona segura de Reels/TikTok (arriba y abajo los tapa la interfaz). */
+.marco.vertical .guias { inset: var(--guia, 14% 6% 22% 6%); }
+.guias { position: absolute; inset: 5%; border: 1px dashed rgba(255,255,255,.18); pointer-events: none; display: none; }
+.marco.con-guias .guias { display: block; }
+.hud { position: absolute; left: 12px; bottom: 10px; color: var(--tenue); font: 11px ui-monospace, Menlo, monospace; background: #0009; padding: 4px 8px; border-radius: 5px; pointer-events: none; }
+.maplibregl-ctrl-attrib { font-size: 10px; }
+/* La escala sube por encima de la línea de fuentes del vídeo (abajo del cuadro): antes se montaban (Kurú, 09-11). */
+.maplibregl-ctrl-bottom-right .maplibregl-ctrl-scale { margin-bottom: clamp(30px, 5.5vh, 64px); }
+.marco.cursor-cruz .maplibregl-canvas { cursor: crosshair; }
+
+.inspector { display: flex; flex-direction: column; gap: 9px; }
+.campo { display: flex; flex-direction: column; gap: 4px; color: var(--tenue); font-size: 12px; }
+.campo input:not([type=checkbox]):not([type=color]), .campo select, .campo textarea { width: 100%; color: var(--texto); }
+.fila { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.fila3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.check { display: flex; align-items: center; gap: 7px; cursor: pointer; }
+.botones { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+.peligro { color: #ff8a75; }
+.colores { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+.colores .swatch { width: 22px; height: 22px; border-radius: 5px; border: 1px solid #0006; cursor: pointer; padding: 0; }
+
+.linea { grid-area: linea; background: var(--panel); border-top: 1px solid var(--borde); display: flex; flex-direction: column; min-height: 0; }
+.controles { display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-bottom: 1px solid var(--borde); }
+.play { width: 40px; }
+.tiempo { font: 600 14px ui-monospace, Menlo, monospace; min-width: 84px; }
+/* Las etiquetas de pista viven en el relleno izquierdo (150 px): con margen y overflow-x: hidden quedaban recortadas. */
+.pistas { position: relative; flex: 1; overflow-y: auto; overflow-x: hidden; padding-left: 150px; }
+.regla { position: sticky; top: 0; height: 22px; background: var(--regla); border-bottom: 1px solid var(--borde); cursor: ew-resize; z-index: 3; }
+.regla .marca-t { position: absolute; top: 0; height: 100%; border-left: 1px solid var(--borde); font: 10px ui-monospace, monospace; color: var(--tenue); padding: 4px 0 0 4px; }
+.filas { position: relative; }
+.pista { position: relative; height: 26px; border-bottom: 1px solid var(--borde); }
+.pista .etq { position: absolute; left: -150px; width: 150px; top: 0; height: 100%; display: flex; align-items: center; padding: 0 10px; color: var(--tenue); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; background: var(--panel); border-right: 1px solid var(--borde); }
+.pista.sel .etq { color: var(--acento); font-weight: 600; }
+.bloque { position: absolute; top: 4px; height: 18px; border-radius: 4px; cursor: grab; display: flex; align-items: center; padding: 0 6px; font-size: 11px; color: #fff; overflow: hidden; white-space: nowrap; box-shadow: inset 0 0 0 1px #0004; }
+.pista.sel .bloque { box-shadow: 0 0 0 2px var(--texto); }
+.bloque .anim-tramo { position: absolute; top: 2px; bottom: 2px; border-radius: 3px; pointer-events: none;
+  background: repeating-linear-gradient(135deg, #FFB547cc 0 4px, #FFB54755 4px 8px); box-shadow: inset 0 0 0 1px #fff8; }
+.anim-capa { margin-top: 14px; padding: 10px 12px 12px; border: 1px solid var(--borde, #ffffff22); border-left: 3px solid #E8B64C; border-radius: 8px; }
+.anim-capa h4 { margin: 0; font-size: 13px; }
+.anim-capa .fila button { min-height: 32px; }
+.bloque .tirador { position: absolute; right: 0; top: 0; width: 8px; height: 100%; cursor: ew-resize; background: #0003; }
+.rombo { position: absolute; top: 6px; width: 13px; height: 13px; margin-left: -6.5px; background: var(--kf); transform: rotate(45deg); border-radius: 2px; cursor: grab; box-shadow: 0 0 0 1px #0008; }
+.rombo.sel { background: var(--panel); box-shadow: 0 0 0 2px var(--acento); }
+/* Toma con corte: empieza un plano nuevo (la cámara salta). Rombo de esquinas vivas en el color de acento. */
+.rombo.corte { background: var(--acento); border-radius: 0; }
+.cabezal { margin-left: 150px; position: absolute; top: 0; bottom: 0; width: 2px; background: var(--acento); pointer-events: none; z-index: 4; }
+.cabezal::before { content: ''; position: absolute; top: 0; left: -5px; border: 6px solid transparent; border-top-color: var(--acento); }
+
+.modal { position: fixed; inset: 0; background: rgba(30,20,10,.45); display: grid; place-items: center; z-index: 50; }
+.modal[hidden] { display: none; }
+.modal .caja { background: var(--panel); border: 1px solid var(--borde); border-radius: 12px; padding: 22px 24px; width: 420px; }
+.modal h2 { margin: 0 0 14px; font-size: 16px; }
+.barra-prog { height: 8px; background: #0E1013; border-radius: 4px; overflow: hidden; }
+#modal-prog { height: 100%; width: 0; background: linear-gradient(90deg, var(--acento), var(--acento2)); transition: width .15s; }
+.barra-prog { background: var(--panel2) !important; }
+.acciones { display: flex; justify-content: flex-end; }
+.aviso { position: fixed; bottom: 250px; left: 50%; transform: translateX(-50%); background: #000d; color: #fff; padding: 9px 16px; border-radius: 8px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 60; max-width: 70vw; }
+.aviso.ver { opacity: 1; }
+
+/* Calma: secciones plegables y menos ruido visual. */
+details.plegable > summary { cursor: pointer; list-style: none; font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--tenue); font-weight: 600; margin: 10px 0 4px; }
+details.plegable > summary::before { content: '▸ '; }
+details.plegable[open] > summary::before { content: '▾ '; }
+.lateral section { padding: 14px 16px; }
+
+/* ── Chat con Claude ─────────────────────────────────────────────────────────── */
+.chat-boton { border-color: var(--acento); color: var(--acento); font-weight: 600; }
+/* El chat es una pestaña de la columna derecha (index.html): ocupa todo su alto, con su propio desplazamiento. */
+.chat { flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--panel); }
+.chat[hidden] { display: none; }
+.chat-cab { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--borde); }
+.chat-acciones { display: flex; gap: 6px; }
+.chat-acciones select { max-width: 150px; font-size: 12px; }
+.chat-mensajes { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.chat-msg { padding: 9px 12px; border-radius: 10px; line-height: 1.45; white-space: pre-wrap; max-width: 92%; font-size: 13.5px; }
+.chat-msg.yo { align-self: flex-end; background: var(--acento); color: #fff; }
+.chat-msg.claude { align-self: flex-start; background: var(--panel2); border: 1px solid var(--borde); }
+.chat-msg.accion { align-self: flex-start; background: none; color: var(--tenue); font-size: 12px; padding: 0 4px; }
+.chat-msg.error { align-self: stretch; background: #F9E3DC; color: #8A2E14; border: 1px solid #E8B9A8; }
+:root[data-tema="oscuro"] .chat-msg.error { background: #3A1E17; color: #FFB8A3; border-color: #5C2C20; }
+.chat-form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid var(--borde); align-items: flex-end; }
+.chat-form button.detener { background: #8f2d22; border-color: #8f2d22; color: #fff; }
+.chat-form textarea {
+  flex: 1; resize: none; background: var(--campo); border: 1px solid var(--borde); border-radius: 8px; padding: 8px 10px;
+  font: inherit; color: inherit;
+}
+/* Columna derecha: pestañas «Inspector | Claude». La columna no se desplaza entera: cada pestaña lleva el suyo. */
+.lateral.der { overflow: hidden; }
+.pestanas { display: flex; gap: 0; padding: 8px 10px 0; border-bottom: 1px solid var(--borde); flex: none; }
+.pestanas button { flex: 1; border: 1px solid transparent; border-bottom: 0; border-radius: 7px 7px 0 0; background: none;
+  color: var(--tenue); font-weight: 600; margin-bottom: -1px; }
+.pestanas button.activo { background: var(--panel); border-color: var(--borde); color: var(--acento); }
+.panel-inspector { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; }
+.panel-inspector[hidden] { display: none; }
+.chat-msg code { background: var(--hover); padding: 0 4px; border-radius: 4px; }
+.chat-msg.estado { white-space: pre-line; align-self: stretch; max-width: none; background: none; border: 1px dashed var(--borde); color: var(--tenue);
+  font-size: 12px; font-variant-numeric: tabular-nums; padding: 6px 10px; }
+.chat-msg.estado.render { border-style: solid; color: var(--texto); background: var(--panel2); }
+.version { font-size: 10.5px; color: var(--tenue); margin-left: 8px; font-variant-numeric: tabular-nums; }
+.fluidez { font-size: 10.5px; font-weight: 600; color: var(--tenue); padding: 1px 8px; margin-left: 8px; border: 1px solid var(--borde);
+  border-radius: 99px; background: transparent; cursor: pointer; font-variant-numeric: tabular-nums; }
+.fluidez.lento { color: #A8551E; border-color: #E2B48F; background: #FBF1E8; }
+
+/* ── Render en segundo plano (barra superior) ───────────────────────────────── */
+.render-estado {
+  position: relative; overflow: hidden; display: flex; align-items: center; gap: 8px; white-space: nowrap;
+  font-size: 12px; font-variant-numeric: tabular-nums; padding: 5px 10px; border-radius: 99px;
+  border: 1px solid var(--borde); background: var(--panel2);
+}
+.render-estado[hidden] { display: none; }
+/* Cede sitio antes que nada: el texto se recorta con «…» (completo en el título) y los botones quedan siempre. */
+.render-estado .render-texto { position: relative; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.render-estado button { flex: none; }
+/* Compacta (ajustarPastilla): sin sitio para la frase entera, solo «🎬 77 %», que nunca se recorta. */
+.render-estado .render-corto { display: none; flex: none; position: relative; }
+.render-estado.compacta .render-texto { display: none; }
+.render-estado.compacta .render-corto { display: inline; }
+.render-estado .render-barra { position: absolute; inset: 0; width: var(--p); background: color-mix(in srgb, var(--acento) 18%, transparent); z-index: -0; pointer-events: none; }
+.render-estado button { padding: 1px 7px; font-size: 11px; position: relative; }
+.render-estado.listo { border-color: #9CCB9F; background: #EEF7EE; color: #2E6B3A; }
+.render-estado.error { border-color: #E8B9A8; background: #F9E3DC; color: #8A2E14; }
+:root[data-tema="oscuro"] .render-estado.listo { background: #16301C; color: #9FE0AE; border-color: #2E5A38; }
+:root[data-tema="oscuro"] .render-estado.error { background: #3A1E17; color: #FFB8A3; border-color: #5C2C20; }
+.chat-sugerencias { display: flex; flex-wrap: wrap; gap: 6px; align-self: flex-start; }
+.chat-sugerencias button { font-size: 12px; padding: 5px 10px; border-radius: 99px; background: var(--campo); }
+.chat-sugerencias button:hover { border-color: var(--acento); color: var(--acento); }
+.chat-reintentar { margin-top: 6px; font-size: 12px; padding: 4px 10px; border-radius: 99px; background: var(--campo); color: var(--texto, inherit); border: 1px solid currentColor; cursor: pointer; }
+.chat-reintentar:hover { border-color: var(--acento); color: var(--acento); }
+
+/* Trabajos anteriores */
+.caja-trabajos { width: min(560px, 92vw); }
+.caja-trabajos .nota { margin: -6px 0 12px; font-size: 12px; opacity: .75; }
+.trabajos-lista { max-height: 60vh; overflow: auto; display: grid; gap: 6px; }
+.trabajos-lista .vacio { opacity: .7; font-size: 13px; }
+.trabajo { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; text-align: left; padding: 10px 12px;
+  border: 1px solid var(--borde); border-radius: 8px; background: transparent; cursor: pointer; }
+.trabajo:hover { border-color: var(--acento, #C74227); }
+.trabajo.actual { border-color: var(--acento, #C74227); box-shadow: inset 3px 0 0 var(--acento, #C74227); }
+.trabajo strong { font-size: 14px; }
+.trabajo span { grid-column: 1; font-size: 12px; opacity: .7; }
+.trabajo time { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 12px; font-variant-numeric: tabular-nums; opacity: .85; }
+
+.logo-img { width: 48px; height: 32px; border-radius: 0; margin-right: 4px; vertical-align: middle; object-fit: contain; } /* el logo es apaisado (3:2): recortado a un cuadrado de 26 px se quedaba en ~16 */
+
+/* Catálogo de capas temáticas */
+.grupo-capas { margin: 12px 0 4px; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tenue); font-weight: 600; }
+.capa-catalogo { align-items: flex-start; padding: 4px 0; }
+.capa-catalogo span { display: flex; flex-direction: column; gap: 1px; }
+.capa-catalogo small { color: var(--tenue); font-size: 11px; line-height: 1.35; }
+
+/* Pantallas de 1280–1440 px: la barra no cabía y «Capturar PNG» / «Exportar vídeo» quedaban fuera. */
+@media (max-width: 1440px) {
+  .barra { gap: 8px; padding: 0 8px; }
+  .barra .version { display: none; }
+  .barra .grupo button { padding-left: 9px; padding-right: 9px; }
+  /* La etiqueta se queda (pequeña): sin ella «Estándar (Electric Eye)» no decía que era la zona segura. */
+  .barra .mini { font-size: 11px; gap: 4px; color: var(--tenue); }
+  .barra .mini select { font-size: 12px; }
+}
+/* 1280–1366 px con las pestañas Escenarios | Editor | Renders: el nombre del proyecto se quedaba en 3–4 letras. */
+@media (max-width: 1366px) {
+  .barra { gap: 5px; }
+  .barra .nombre { min-width: 110px; }
+  .barra .grupo button { padding-left: 7px; padding-right: 7px; font-size: 13px; }
+  .barra .grupo select { max-width: 84px; }
+}
+.lateral section.chat { padding: 0; border-bottom: 0; }
+/* Velo de carga del mapa (arranque y cambio de estilo): sin él se veían 8–15 s de mapa gris sin explicación. */
+.cargando { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 8px 16px; border-radius: 99px;
+  background: #000b; color: #fff; font-size: 13px; pointer-events: none; z-index: 5; transition: opacity .3s; }
+.cargando.fuera { opacity: 0; }
+.aviso-plano { color: #9A6A12; white-space: pre-line; }
+
+/* Barra superior sin cortes (18-10: a 1920 px «Chat» salía «Ch…» y el resto fuera): nada se parte en dos líneas ni
+   encoge por debajo de su texto; el nombre del proyecto cede ancho y lo que aún no quepa pasa al menú «⋯ Más»
+   (src/barra-mas.ts). Los paneles laterales encogen en pantallas estrechas y la línea de tiempo en pantallas bajas. */
+body { grid-template-columns: clamp(232px, 16vw, 290px) minmax(0, 1fr) clamp(268px, 18vw, 340px); grid-template-rows: 52px minmax(0, 1fr) clamp(150px, 24vh, 230px); }
+.barra { overflow: hidden; min-width: 0; }
+.barra > *, .barra .grupo > *, .barra .segmento button { flex-shrink: 0; white-space: nowrap; }
+.barra > .nombre { flex: 0 1 230px; width: auto; min-width: 90px; }
+.barra .mini { white-space: nowrap; }
+.menu-mas { position: fixed; z-index: 70; display: flex; flex-direction: column; gap: 4px; padding: 6px; min-width: 170px;
+  background: var(--panel); border: 1px solid var(--borde); border-radius: 8px; box-shadow: 0 10px 30px rgba(40,25,10,.22); }
+.menu-mas[hidden] { display: none; }
+.menu-mas button { text-align: left; white-space: nowrap; }
+.aviso { bottom: calc(clamp(150px, 24vh, 230px) + 20px); }
+.barra #zona-segura { max-width: 150px; text-overflow: ellipsis; }
+.chat-cab { gap: 8px; min-width: 0; }
+.chat-cab strong { flex: none; }
+.chat-acciones { min-width: 0; }
+.chat-acciones select { min-width: 0; flex: 1 1 auto; }
+.chat-acciones button { flex: none; }
+/* Hasta 2200 px de ancho la barra no cabe con todo: fuera la versión (sigue en «Renders» y en el título) y los
+   rótulos «Formato / Zona segura / FPS» (cada select lleva su title); así a 1920 se pliegan menos botones. */
+@media (max-width: 2200px) {
+  .barra .version { display: none; }
+  /* Compacta como a 1440 (huecos y rellenos): a 1920 eso deja sitio a Nuevo/Abrir/Guardar fuera de «⋯ Más» (20-10). */
+  .barra { gap: 8px; padding: 0 8px; }
+  .barra .grupo button { padding-left: 9px; padding-right: 9px; }
+  .barra .marca { gap: 6px; }
+  /* La etiqueta se queda (pequeña): sin ella «Estándar (Electric Eye)» no decía que era la zona segura. */
+  .barra .mini { font-size: 11px; gap: 4px; color: var(--tenue); }
+  .barra .mini select { font-size: 12px; }
+}
+.menu-mas #b-tema::after { content: ' ' attr(data-etiqueta); } /* «Tema claro / oscuro» / «Light / dark theme»: main.ts */
+
+/* Auditoría visual del 18-10, defectos 5 a 11 (interfaz a 1600, 1366 y 1280 px). */
+/* 5 · Nombres de estilo sin partir palabras: dos columnas y corte solo entre palabras (con guion si hace falta). */
+.estilos { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
+.estilo span { overflow-wrap: normal; word-break: normal; hyphens: manual; }
+/* 6 · Pantallas bajas: Herramientas y Elementos (lo que más se usa) suben bajo «Buscar lugar»; Ciudad y Estilo, debajo. */
+@media (max-height: 820px) {
+  .lateral.izq section:has(#herramientas) { order: 1; }
+  .lateral.izq section.crece { order: 2; flex: 0 0 auto; }
+  .lateral.izq section:has(#ciudad-sel) { order: 3; }
+  .lateral.izq section:has(#estilos) { order: 4; }
+  .lateral.izq .lista { max-height: 180px; overflow-y: auto; }
+}
+/* 7 · Línea de tiempo: más alta y pistas más bajas en pantallas bajas; al desplazar, encaja por pistas enteras. */
+body { grid-template-rows: 52px minmax(0, 1fr) clamp(170px, 30vh, 290px); }
+.aviso { bottom: calc(clamp(170px, 30vh, 290px) + 20px); }
+.pistas { scroll-snap-type: y proximity; }
+.pista { scroll-snap-align: start; }
+@media (max-height: 820px) { .pista { height: 22px; } }
+/* 8 · Barra: el nombre con «…» (el entero en el title) y el formato sin recortar («16:9 · 1080p»). */
+.barra > .nombre { min-width: 140px; text-overflow: ellipsis; }
+.barra #formato { max-width: none; }
+/* 9 · Chat: «Plantillas» entero; el rótulo «Chat con Claude» sobra (la pestaña ya dice «Claude») si no hay sitio. */
+.chat-acciones select { min-width: 108px; }
+@media (max-width: 1700px) { .chat-cab strong { display: none; } .chat-cab { justify-content: flex-end; } }
+/* qa-fase1: a 1600 px «Nueva» quedaba cortado por los dos desplegables; ahora bajan de línea en vez de salirse. */
+.chat-acciones { flex-wrap: wrap; justify-content: flex-end; row-gap: 6px; }
+/* 10 · Inspector: la lista de piezas 3D en letra algo menor y sin pasarse del panel (el nombre entero en el title). */
+.selector-modelo .lista-modelos { width: 100%; max-width: 100%; font-size: 11.5px; box-sizing: border-box; }
+/* Nombres largos de pieza: una línea con «…» (el nombre entero va en el title de cada opción). */
+.selector-modelo .lista-modelos option { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.selector-modelo .ayuda { overflow-wrap: anywhere; }
+/* A 1280–1366 px no cabía «Exportar vídeo» con el nombre a 140 px: ahí el nombre cede (con «…» y el entero en el title). */
+@media (max-width: 1366px) { .barra > .nombre { min-width: 80px; } .barra { gap: 4px; } }
+/* Herramientas: a 232 px de panel, cinco columnas cortaban «Pieza 3D» y «Zona». */
+.herramientas { grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); }
+.regla { overflow: hidden; } /* la última marca de segundo asomaba por la derecha de la ventana */
+
+/* El aviso de render cede ancho antes que «Chat» y «Exportar» (19-10: «Vídeo listo…» los sacaba de la barra). */
+.barra > .render-estado { flex: 0 1 auto; min-width: 96px; max-width: 300px; }
+.menu-mas .mini { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; padding: 2px 4px; }
+/* Capa histórica (src/capa-historica.ts): una columna, controles a lo ancho. */
+.capa-historica { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
+.capa-historica .campo { display: flex; flex-direction: column; gap: 3px; }
+.capa-historica label.campo:has(> input[type=checkbox]) { flex-direction: row; align-items: center; gap: 6px; }
+.capa-historica select, .capa-historica input[type=number] { width: 100%; }
+.capa-historica .fila-capa { display: flex; gap: 6px; }
+.capa-historica .fila-capa input { flex: 0 0 76px; min-width: 0; }
+.capa-historica .fila-capa button { flex: 1; }
+.capa-historica .ayuda { margin: 0; font-size: 11.5px; line-height: 1.35; opacity: 0.85; }
+
+/* Indicador de la carpeta de salidas (src/indicador-salidas.ts): franja propia de 24 px abajo, que el resto de la
+   página deja libre (body y las vistas fijas acaban encima), así no tapa nada en ninguna vista. */
+:root { --franja-salidas: 24px; }
+body { height: calc(100% - var(--franja-salidas)); }
+#indicador-salidas {
+  position: fixed; left: 0; right: 0; bottom: 0; height: var(--franja-salidas); box-sizing: border-box; z-index: 45;
+  display: flex; align-items: center; gap: 8px; padding: 0 10px; font: 12px/1 system-ui, sans-serif;
+  color: var(--tenue, #666); background: var(--panel, #f6f1ea); border-top: 1px solid var(--borde, #ddd);
+}
+#indicador-salidas.sin-d { color: #9a5a00; background: #fff3dc; }
+#indicador-salidas .is-texto { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+#indicador-salidas .is-abrir { flex: none; font: inherit; padding: 2px 8px; border-radius: 4px; border: 1px solid var(--borde, #ccc); background: transparent; color: inherit; cursor: pointer; }
+#indicador-salidas .is-abrir:hover { background: rgba(127,127,127,.15); }
+
+/* Ferrocarriles 1800–2000 (capas temáticas): año grande, deslizador con marcas de época, ▶, huecos visibles. */
+.ferro-bloque { margin: 4px 0 10px; padding: 10px 12px 12px; border: 1px solid var(--borde, #D8CFC2); border-radius: 8px; background: rgba(192, 100, 58, 0.06); }
+.ferro-cabeza { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.ferro-etiqueta { font-size: 12px; color: var(--tenue); font-weight: 600; }
+.ferro-anio-valor { font-size: 34px; line-height: 1; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--acento); }
+#ferro-anio { width: 100%; margin: 10px 0 2px; accent-color: var(--acento); min-height: 24px; cursor: pointer; }
+.ferro-marcas { display: flex; gap: 4px; margin: 2px 0 8px; }
+.ferro-marca { flex: 1; min-height: 36px; padding: 2px 0; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums;
+  border: 1px solid var(--borde, #D8CFC2); background: none; color: var(--texto, #2B2622); cursor: pointer; border-radius: 6px; }
+.ferro-marca:hover, .ferro-marca:focus-visible { color: var(--acento); border-color: var(--acento); }
+.ferro-marca[aria-current="true"] { background: var(--acento); border-color: var(--acento); color: #fff; }
+.ferro-acciones { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 2px; }
+.ferro-play, .ferro-todas { min-height: 44px; padding: 6px 12px; cursor: pointer; }
+.ferro-play[aria-pressed="true"] { background: var(--acento); color: #fff; }
+.ferro-muestra { display: inline-block; width: 18px; height: 4px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+.ferro-muestra.discontinua { background-image: repeating-linear-gradient(90deg, transparent 0 4px, #F3EADC 4px 7px); }
+.ferro-subgrupo { margin: 12px 0 2px; font-size: 13px; font-weight: 700; color: var(--texto, #2B2622); }
+.ferro-nota { margin: 0 0 6px; }
+.ferro-nc { display: table; margin: 2px 0 3px; padding: 1px 6px; border-radius: 3px; background: #8E1B1B; color: #FFF; font-size: 11px; font-weight: 700; letter-spacing: .02em; }
+.ferro-huecos { margin-top: 6px; font-size: 12px; }
+.ferro-huecos summary { cursor: pointer; font-weight: 600; color: #8E2A1E; }
+.ferro-huecos ul { margin: 4px 0 0; padding-left: 18px; color: var(--texto, inherit); line-height: 1.4; }
+@media (prefers-reduced-motion: reduce) { .ferro-bloque * { transition: none !important; } }
+
+/* Diálogo «planos de más de 2 niveles de zoom» (src/main.ts, dialogoPlanosAmplios): propio del editor, no el del navegador. */
+.dlg-planos { max-width: min(520px, calc(100vw - 32px)); border: 1px solid var(--borde); border-radius: 12px; padding: 22px 24px 18px;
+  background: var(--panel); color: var(--texto); box-shadow: 0 18px 50px rgba(0, 0, 0, .28); }
+.dlg-planos::backdrop { background: rgba(20, 16, 12, .45); }
+.dlg-planos h2 { margin: 0 0 8px; font-size: 17px; line-height: 1.3; }
+.dlg-planos .dlg-texto { margin: 0 0 10px; line-height: 1.5; }
+.dlg-planos ul { margin: 0 0 12px; padding: 10px 12px 10px 28px; background: var(--panel2); border-radius: var(--radio);
+  font-variant-numeric: tabular-nums; line-height: 1.6; }
+.dlg-planos .dlg-nota { margin: 0 0 16px; color: var(--tenue); line-height: 1.5; }
+.dlg-planos .botones { justify-content: flex-end; gap: 8px; }
+.dlg-planos button { padding: 8px 14px; min-height: 36px; }
+/* ── Capas de datos (src/capas-datos.ts): arriba en la barra izquierda, buscar y añadir redes con año de un clic ── */
+.capas-datos-sec .cd-intro { margin: 0 0 8px; font-size: 11.5px; line-height: 1.35; }
+.capas-datos-sec.destello { animation: cd-destello 1.6s ease-out; }
+@keyframes cd-destello { 0%, 30% { box-shadow: inset 0 0 0 2px var(--acento); background: color-mix(in srgb, var(--acento) 12%, transparent); } 100% { box-shadow: none; background: transparent; } }
+@media (prefers-reduced-motion: reduce) { .capas-datos-sec.destello { animation: none; box-shadow: inset 0 0 0 2px var(--acento); } }
+#cd-buscar { width: 100%; box-sizing: border-box; }
+.cd-cuerpo { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.cd-tema { margin: 4px 0 0; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--tenue); }
+.cd-tarjeta { border: 1px solid var(--borde); border-radius: var(--radio, 6px); padding: 7px 8px; background: var(--campo); }
+.cd-tarjeta.activa { border-color: var(--acento); box-shadow: inset 3px 0 0 var(--acento); }
+.cd-fila { display: flex; align-items: center; gap: 8px; }
+.cd-icono { flex: 0 0 26px; width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+  padding: 3px; box-sizing: border-box; border-radius: 6px; background: color-mix(in srgb, currentColor 12%, transparent); }
+.cd-texto { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.2; }
+.cd-texto b { font-size: 13px; }
+.cd-texto small { color: var(--tenue); font-size: 11.5px; }
+.cd-anadir, .cd-quitar { flex: 0 0 auto; min-height: 30px; min-width: 64px; padding: 4px 10px; font-size: 12px; white-space: nowrap; }
+.cd-resumen { margin: 5px 0 0 34px; font-size: 11.5px; line-height: 1.35; color: var(--tenue); }
+.cd-anio { margin-top: 7px; }
+.cd-anio-cabeza { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
+.cd-anio-etq { font-size: 11.5px; color: var(--tenue); }
+.cd-anio-valor { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
+.cd-anio-fila { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+.cd-anio-fila input[type=range] { flex: 1; min-width: 0; }
+.cd-play { flex: 0 0 auto; min-height: 30px; padding: 4px 8px; font-size: 12px; white-space: nowrap; }
+.cd-play[aria-pressed=true] { border-color: var(--acento); color: var(--acento); }
+.cd-leyenda { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; font-size: 11.5px; }
+.cd-leyenda li { display: flex; align-items: baseline; gap: 5px; min-width: 0; line-height: 1.3; }
+.cd-muestra { flex: 0 0 16px; height: 3px; transform: translateY(-3px); border-radius: 2px; background: var(--tinta); }
+.cd-muestra.discontinua { background: repeating-linear-gradient(90deg, var(--tinta) 0 4px, transparent 4px 7px); }
+.cd-nota { margin: 6px 0 0; font-size: 11.5px; line-height: 1.35; color: var(--tenue); }
+.cd-enlace { display: block; width: 100%; margin-top: 6px; padding: 4px 0; border: 0; background: none; color: color-mix(in srgb, var(--acento) 70%, var(--texto)); font-size: 12px; text-align: left; cursor: pointer; }
+.cd-enlace:hover { text-decoration: underline; }
+.cd-catalogo { margin-top: 8px; }
+.cd-capas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.cd-capa { display: flex; align-items: center; gap: 8px; }
+.cd-capa > span { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.2; }
+.cd-capa b { font-size: 12.5px; font-weight: 600; }
+.cd-capa small { color: var(--tenue); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cd-relacion { margin: 0 0 6px; font-size: 11.5px; line-height: 1.35; }
+.cd-relacion a { color: color-mix(in srgb, var(--acento) 70%, var(--texto)); }
+.chat-msg.local .chat-local { display: block; margin-top: 4px; font-size: 11px; color: var(--tenue); }
+/* Barra estrecha (1280 px: ~200 px de tarjeta): el botón baja a su propia fila para que el nombre no lo pise. */
+.cd-tarjeta { container-type: inline-size; }
+@container (max-width: 240px) {
+  .cd-fila { flex-wrap: wrap; row-gap: 5px; }
+  .cd-fila > button { flex: 1 0 calc(100% - 34px); margin-left: 34px; }
+  .cd-resumen { margin-left: 0; }
+}
+
+/* Panel de capas del espacio (src/main.ts, caso 'espacio') */
+.capas-espacio h5 { margin: 10px 0 4px; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tenue); }
+.capas-espacio .capa-tiempo { max-width: 74px; }
+.capas-espacio .capa-tiempo input { width: 100%; }
+.checks-espacio { display: flex; flex-direction: column; gap: 2px; }
+
+/* ux-editor (10-11): pulido general del editor, por tokens. */
+/* Lectura de cámara sobre el mapa: gris tenue sobre negro translúcido no se leía (≈2:1); ahora claro (≥ 7:1). */
+.hud { color: #E9E4DB; background: rgba(20, 16, 12, .72); }
+/* Foco visible con teclado en todo el editor (antes outline: none sin sustituto en campos y nada en botones). */
+:where(button, select, input, textarea, [tabindex], a):focus-visible { outline: 2px solid var(--acento); outline-offset: 1px; }
+.lista li:focus-visible { outline-offset: -2px; }
+/* Muestras de color con borde: un elemento blanco o muy claro desaparecía en la lista sobre el panel claro. */
+.lista .chip { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .28); }
+.lista li > span:nth-child(2) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lista .tipo { flex: none; }
+/* Línea de tiempo vacía: qué hacer, en vez de un hueco en blanco. */
+.pistas-vacio { padding: 14px 4px 0 14px; margin-left: -150px; color: var(--tenue); font-size: 12.5px; }
+/* Herramientas: los rótulos de dos palabras («Rutas comerciales») se parten sin tocar el borde del botón. */
+.herramientas button { line-height: 1.15; hyphens: manual; padding-left: 3px; padding-right: 3px; }
+.menu-mas .fluidez { margin-left: 0; font-size: 12px; padding: 6px 11px; border-radius: 6px; text-align: left; }

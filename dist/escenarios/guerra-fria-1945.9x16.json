@@ -1,0 +1,1826 @@
+{
+ "version": 1,
+ "esquema": 2,
+ "id": "esc-guerra-fria-1945-9x16",
+ "creado": "2026-10-14T03:00:00.000Z",
+ "nombre": "Europa, 1945 · Vertical",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "duracion": 43,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es",
+  "archivo": 0.5
+ },
+ "fuente": "Natural Earth",
+ "preset": null,
+ "marca": null,
+ "camara": [
+  {
+   "t": 0,
+   "centro": [
+    18,
+    50
+   ],
+   "zoom": 3.4,
+   "rumbo": -12.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "id": "k0"
+  },
+  {
+   "t": 2.99,
+   "centro": [
+    18,
+    50
+   ],
+   "zoom": 3.579,
+   "rumbo": -12.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k1"
+  },
+  {
+   "t": 3,
+   "centro": [
+    19.39678,
+    55.04319
+   ],
+   "zoom": 3.58,
+   "rumbo": 7.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k2"
+  },
+  {
+   "t": 5.99,
+   "centro": [
+    19.39678,
+    55.04319
+   ],
+   "zoom": 3.759,
+   "rumbo": 7.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k3"
+  },
+  {
+   "t": 6,
+   "centro": [
+    12.63399,
+    51.61412
+   ],
+   "zoom": 5.5,
+   "rumbo": 12.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k4"
+  },
+  {
+   "t": 8.55,
+   "centro": [
+    12.63399,
+    51.61412
+   ],
+   "zoom": 5.653,
+   "rumbo": 12.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k5"
+  },
+  {
+   "t": 8.56,
+   "centro": [
+    13.41532,
+    51.21355
+   ],
+   "zoom": 5.104,
+   "rumbo": -7.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k6"
+  },
+  {
+   "t": 11.99,
+   "centro": [
+    13.41532,
+    51.21355
+   ],
+   "zoom": 5.309,
+   "rumbo": -7.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k7"
+  },
+  {
+   "t": 12,
+   "centro": [
+    13.40346,
+    52.5166
+   ],
+   "zoom": 4.5,
+   "rumbo": -22.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k8"
+  },
+  {
+   "t": 14.99,
+   "centro": [
+    13.40346,
+    52.5166
+   ],
+   "zoom": 4.679,
+   "rumbo": -22.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k9"
+  },
+  {
+   "t": 15,
+   "centro": [
+    13.40346,
+    52.5166
+   ],
+   "zoom": 4.68,
+   "rumbo": -2.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k10"
+  },
+  {
+   "t": 17.99,
+   "centro": [
+    13.40346,
+    52.5166
+   ],
+   "zoom": 4.859,
+   "rumbo": -2.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k11"
+  },
+  {
+   "t": 18,
+   "centro": [
+    18.68055,
+    55.05815
+   ],
+   "zoom": 3.73,
+   "rumbo": 10,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "id": "k12"
+  },
+  {
+   "t": 20.74,
+   "centro": [
+    20.63912,
+    54.85986
+   ],
+   "zoom": 3.73,
+   "rumbo": 10,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k13"
+  },
+  {
+   "t": 20.75,
+   "centro": [
+    17.3342,
+    52.61901
+   ],
+   "zoom": 3.73,
+   "rumbo": -10,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "id": "k14"
+  },
+  {
+   "t": 23.99,
+   "centro": [
+    19.04719,
+    52.43526
+   ],
+   "zoom": 3.73,
+   "rumbo": -10,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k15"
+  },
+  {
+   "t": 24,
+   "centro": [
+    34.28934,
+    44.6734
+   ],
+   "zoom": 6.2,
+   "rumbo": -16.87,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k16"
+  },
+  {
+   "t": 26.49,
+   "centro": [
+    34.28934,
+    44.6734
+   ],
+   "zoom": 6.349,
+   "rumbo": -16.87,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k17"
+  },
+  {
+   "t": 26.5,
+   "centro": [
+    34.28934,
+    44.6734
+   ],
+   "zoom": 6.35,
+   "rumbo": 3.13,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "ritmo": true,
+   "id": "k18"
+  },
+  {
+   "t": 28.99,
+   "centro": [
+    34.28934,
+    44.6734
+   ],
+   "zoom": 6.35,
+   "rumbo": 15.13,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k19"
+  },
+  {
+   "t": 29,
+   "centro": [
+    24.27884,
+    52.21923
+   ],
+   "zoom": 3.6,
+   "rumbo": 17.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k20"
+  },
+  {
+   "t": 31.99,
+   "centro": [
+    24.27884,
+    52.21923
+   ],
+   "zoom": 3.779,
+   "rumbo": 17.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k21"
+  },
+  {
+   "t": 32,
+   "centro": [
+    22,
+    48
+   ],
+   "zoom": 3.78,
+   "rumbo": -2.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k22"
+  },
+  {
+   "t": 34.99,
+   "centro": [
+    22,
+    48
+   ],
+   "zoom": 3.959,
+   "rumbo": -2.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k23"
+  },
+  {
+   "t": 35,
+   "centro": [
+    14.14751,
+    49.97887
+   ],
+   "zoom": 3.5,
+   "rumbo": -7,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true,
+   "id": "k24"
+  },
+  {
+   "t": 38.99,
+   "centro": [
+    14.14751,
+    49.97887
+   ],
+   "zoom": 3.261,
+   "rumbo": -7,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k25"
+  },
+  {
+   "t": 39,
+   "centro": [
+    14.14751,
+    49.97887
+   ],
+   "zoom": 3.26,
+   "rumbo": 13,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true,
+   "ritmo": true,
+   "id": "k26"
+  },
+  {
+   "t": 43,
+   "centro": [
+    14.14751,
+    49.97887
+   ],
+   "zoom": 3.02,
+   "rumbo": 13,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k27"
+  }
+ ],
+ "elementos": [
+  {
+   "id": "e00e7",
+   "desde": 0.4,
+   "hasta": 4.6,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Europa, 1945",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "cruza": true
+  },
+  {
+   "id": "e00e8",
+   "desde": 0,
+   "hasta": 18.4,
+   "oculto": false,
+   "tipo": "epoca",
+   "nombre": "Época 1945",
+   "anio": 1945,
+   "fundido": 0.9
+  },
+  {
+   "id": "e00e9",
+   "desde": 18.4,
+   "hasta": 20.75,
+   "oculto": false,
+   "tipo": "epoca",
+   "nombre": "Época 1938",
+   "anio": 1938,
+   "fundido": 0.9
+  },
+  {
+   "id": "e00ea",
+   "desde": 20.8,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "epoca",
+   "nombre": "Época 1945",
+   "anio": 1945,
+   "fundido": 1.6
+  },
+  {
+   "id": "e00eb",
+   "desde": 4.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha",
+   "texto": "",
+   "fundido": 0.4
+  },
+  {
+   "id": "e00ec",
+   "desde": 1.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "fundido": 0.5
+  },
+  {
+   "id": "e00ed",
+   "desde": 0.9,
+   "hasta": 12.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Alemania (zonas de ocupación)",
+   "iso": "Alemania (zonas de ocupación)",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Alemania vencida"
+  },
+  {
+   "id": "e00ee",
+   "desde": 1.6,
+   "hasta": 18.4,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "URSS",
+   "iso": "URSS",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00ef",
+   "desde": 18.4,
+   "hasta": 20.75,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "URSS",
+   "iso": "URSS",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00eg",
+   "desde": 20.8,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "URSS",
+   "iso": "URSS",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00eh",
+   "desde": 2.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Reino Unido",
+   "iso": "Reino Unido",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00ei",
+   "desde": 2.28,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Francia",
+   "iso": "Francia",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00ej",
+   "desde": 2.36,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Bélgica",
+   "iso": "Bélgica",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00ek",
+   "desde": 2.44,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Países Bajos",
+   "iso": "Países Bajos",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00el",
+   "desde": 2.52,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Luxemburgo",
+   "iso": "Luxemburgo",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 6.6,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 1",
+   "en": [
+    11.5,
+    52.05
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 6.72,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 2",
+   "en": [
+    11.66984,
+    51.9718
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 6.84,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 3",
+   "en": [
+    11.83968,
+    51.89347
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 6.96,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 4",
+   "en": [
+    12.00952,
+    51.815
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 7.08,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 5",
+   "en": [
+    12.18018,
+    51.7371
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 7.2,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 6",
+   "en": [
+    12.35476,
+    51.66245
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 7.32,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 7",
+   "en": [
+    12.52934,
+    51.58767
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 7.44,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 8",
+   "en": [
+    12.70391,
+    51.51277
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 7.56,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 9",
+   "en": [
+    12.8737,
+    51.43428
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 7.68,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 10",
+   "en": [
+    13.01896,
+    51.33783
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 7.8,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 11",
+   "en": [
+    13.16422,
+    51.24118
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 7.92,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 12",
+   "en": [
+    13.30948,
+    51.14432
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 8.04,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 13",
+   "en": [
+    13.45474,
+    51.04726
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00em",
+   "desde": 8.16,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 14",
+   "en": [
+    13.6,
+    50.95
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "USA",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00en",
+   "desde": 7.2,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 1",
+   "en": [
+    11.85,
+    52.3
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 7.32,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 2",
+   "en": [
+    12.01978,
+    52.22101
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 7.44,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 3",
+   "en": [
+    12.18956,
+    52.14188
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 7.56,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 4",
+   "en": [
+    12.35935,
+    52.0626
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 7.68,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 5",
+   "en": [
+    12.52913,
+    51.98319
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 7.8,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 6",
+   "en": [
+    12.70548,
+    51.90952
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 7.92,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 7",
+   "en": [
+    12.88655,
+    51.83996
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 8.04,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 8",
+   "en": [
+    13.06762,
+    51.77029
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 8.16,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 9",
+   "en": [
+    13.24868,
+    51.70051
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 8.28,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 10",
+   "en": [
+    13.38918,
+    51.60102
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 8.4,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 11",
+   "en": [
+    13.52939,
+    51.50109
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 8.52,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 12",
+   "en": [
+    13.66959,
+    51.40095
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 8.64,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 13",
+   "en": [
+    13.8098,
+    51.30058
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00en",
+   "desde": 8.76,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 14",
+   "en": [
+    13.95,
+    51.2
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.1,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00eo",
+   "desde": 8.4,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    13,
+    51.56
+   ],
+   "radioKm": 10,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00ep",
+   "desde": 8.61,
+   "hasta": 13.01,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Torgau · 25 abr. 1945",
+   "en": [
+    13,
+    50.75
+   ],
+   "texto": "Torgau · 25 abr. 1945",
+   "tamano": 13,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00eq",
+   "desde": 12.3,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Zona soviética",
+   "iso": "Zona soviética",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00er",
+   "desde": 12.7,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Zona británica",
+   "iso": "Zona británica",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00es",
+   "desde": 12.9,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Zona estadounidense",
+   "iso": "Zona estadounidense",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00et",
+   "desde": 13.1,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Zona francesa",
+   "iso": "Zona francesa",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00eu",
+   "desde": 13.3,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Protectorado del Sarre",
+   "iso": "Protectorado del Sarre",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00ev",
+   "desde": 14.2,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    13.4,
+    52.52
+   ],
+   "radioKm": 22,
+   "color": "#4F7DBA",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "trama": true,
+   "color2": "#9E1B32",
+   "bando": "Aliados occidentales y sus zonas"
+  },
+  {
+   "id": "e00ew",
+   "desde": 12.05,
+   "hasta": 16.05,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Berlín",
+   "en": [
+    12.4,
+    53
+   ],
+   "texto": "Berlín",
+   "tamano": 11,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00ex",
+   "desde": 18.4,
+   "hasta": 20.75,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Polonia",
+   "iso": "Polonia",
+   "color": "#9A9084",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Polonia en 1938"
+  },
+  {
+   "id": "e00ey",
+   "desde": 20.8,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Polonia",
+   "iso": "Polonia",
+   "color": "#E3A1A3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Esfera soviética"
+  },
+  {
+   "id": "e00ez",
+   "desde": 21.4,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     14.3,
+     53.9
+    ],
+    [
+     14.6,
+     52.6
+    ],
+    [
+     14.75,
+     51.6
+    ],
+    [
+     14.85,
+     50.9
+    ]
+   ],
+   "color": "#DD2736",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": false,
+   "forma": "recta",
+   "trazo": 1.6,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00f0",
+   "desde": 20.75,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Oder-Neisse",
+   "en": [
+    19.8,
+    53.7
+   ],
+   "texto": "Oder-Neisse",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": true,
+   "espaciado": 0.2,
+   "fundido": 0.2
+  },
+  {
+   "id": "e00f1",
+   "desde": 20.75,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Línea Curzon",
+   "en": [
+    22.3,
+    51.3
+   ],
+   "texto": "Línea Curzon",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": true,
+   "espaciado": 0.2,
+   "fundido": 0.2
+  },
+  {
+   "id": "e00f2",
+   "desde": 24.4,
+   "hasta": 28.8,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Yalta · feb. 1945",
+   "en": [
+    34.16,
+    44.5
+   ],
+   "texto": "Yalta · feb. 1945",
+   "color": "#DD2736",
+   "estilo": "pulso",
+   "etiqueta": "ninguna",
+   "fundido": 0.3,
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00f3",
+   "desde": 24.4,
+   "hasta": 28.8,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Yalta · feb. 1945",
+   "en": [
+    34.16,
+    44.336
+   ],
+   "texto": "Yalta · feb. 1945",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00f4",
+   "desde": 25,
+   "hasta": 29,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Winston Churchill",
+   "en": [
+    33.6,
+    44.86
+   ],
+   "texto": "",
+   "color": "#FCFEF5",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "mando",
+   "fondo": "blanco",
+   "tamano": 0.25,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rotulo": "CHURCHILL"
+  },
+  {
+   "id": "e00f5",
+   "desde": 25.3,
+   "hasta": 29,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Franklin D. Roosevelt",
+   "en": [
+    34.2,
+    44.92
+   ],
+   "texto": "",
+   "color": "#FCFEF5",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "mando",
+   "fondo": "blanco",
+   "tamano": 0.25,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rotulo": "ROOSEVELT"
+  },
+  {
+   "id": "e00f6",
+   "desde": 25.6,
+   "hasta": 29,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Iósif Stalin",
+   "en": [
+    34.8,
+    44.86
+   ],
+   "texto": "",
+   "color": "#FCFEF5",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "mando",
+   "fondo": "blanco",
+   "tamano": 0.25,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rotulo": "STALIN"
+  },
+  {
+   "id": "e00f7",
+   "desde": 29.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Checoslovaquia",
+   "iso": "Checoslovaquia",
+   "color": "#E3A1A3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Esfera soviética"
+  },
+  {
+   "id": "e00f8",
+   "desde": 29.52,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Hungría",
+   "iso": "Hungría",
+   "color": "#E3A1A3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Esfera soviética"
+  },
+  {
+   "id": "e00f9",
+   "desde": 29.64,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Rumania",
+   "iso": "Rumania",
+   "color": "#E3A1A3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Esfera soviética"
+  },
+  {
+   "id": "e00fa",
+   "desde": 29.76,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Bulgaria",
+   "iso": "Bulgaria",
+   "color": "#E3A1A3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Esfera soviética"
+  },
+  {
+   "id": "e00fb",
+   "desde": 30.4,
+   "hasta": 32,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Yugoslavia",
+   "iso": "Yugoslavia",
+   "color": "#9A9084",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Yugoslavia (Tito)"
+  },
+  {
+   "id": "e00fc",
+   "desde": 35.6,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Telón de acero",
+   "puntos": [
+    [
+     14.55,
+     53.43
+    ],
+    [
+     13.77,
+     45.65
+    ]
+   ],
+   "color": "#DD2736",
+   "grosor": 5,
+   "discontinua": false,
+   "flecha": false,
+   "forma": "recta",
+   "trazo": 3,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "bando": "URSS y su zona"
+  },
+  {
+   "id": "e00fd",
+   "desde": 37,
+   "hasta": 41.4,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "«De Stettin a Trieste»",
+   "en": [
+    14.6,
+    54.7
+   ],
+   "texto": "«De Stettin a Trieste»",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": true,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  }
+ ],
+ "narracion": [
+  {
+   "desde": 0,
+   "hasta": 6,
+   "texto": "Europa en mayo de 1945. Mayo de 1945. Alemania se rinde."
+  },
+  {
+   "desde": 6,
+   "hasta": 12,
+   "texto": "El Elba: soviéticos y estadounidenses se encuentran en Torgau. El 25 de abril, soldados soviéticos y estadounidenses se dan la mano en el Elba."
+  },
+  {
+   "desde": 12,
+   "hasta": 18,
+   "texto": "Alemania ocupada en cuatro zonas; Berlín, en cuatro sectores. Alemania queda dividida en cuatro zonas de ocupación. Berlín, también."
+  },
+  {
+   "desde": 18,
+   "hasta": 24,
+   "texto": "Polonia se desplaza al oeste: de las fronteras de 1938 a las de 1945. Polonia se desplaza hacia el oeste: pierde el este y gana el antiguo este de Alemania."
+  },
+  {
+   "desde": 24,
+   "hasta": 29,
+   "texto": "Yalta (febrero) y Potsdam (julio): las conferencias que trazaron el reparto. El reparto se había pactado en Yalta, en Crimea, en febrero."
+  },
+  {
+   "desde": 29,
+   "hasta": 35,
+   "texto": "La esfera soviética en Europa del Este. El Ejército Rojo se queda en media Europa."
+  },
+  {
+   "desde": 35,
+   "hasta": 42,
+   "texto": "El telón de acero (Churchill, 1946). Un año después, Churchill le pone nombre: un telón de acero, de Stettin a Trieste."
+  }
+ ]
+}

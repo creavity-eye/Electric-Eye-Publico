@@ -1,0 +1,947 @@
+{
+ "version": 1,
+ "esquema": 2,
+ "id": "esc-vietnam-1956-16x9",
+ "creado": "2026-10-14T03:00:00.000Z",
+ "nombre": "Vietnam, 1956 · Horizontal",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "duracion": 45,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es",
+  "archivo": 0.35,
+  "ocultarRotulos": [
+   "VNM",
+   "North Vietnam",
+   "South Vietnam"
+  ]
+ },
+ "fuente": "Natural Earth · Línea de demarcación: trazado aprox. (±3 km)",
+ "preset": null,
+ "marca": null,
+ "camara": [
+  {
+   "id": "k0",
+   "t": 0,
+   "centro": [
+    105.5,
+    16.2
+   ],
+   "zoom": 4.8,
+   "rumbo": -8,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k1",
+   "t": 5.99,
+   "centro": [
+    105.5,
+    16.2
+   ],
+   "zoom": 5.07,
+   "rumbo": -12.49,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k2",
+   "t": 6,
+   "centro": [
+    103,
+    21.4
+   ],
+   "zoom": 7,
+   "rumbo": 15,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k3",
+   "t": 11.99,
+   "centro": [
+    103.01997,
+    21.39002
+   ],
+   "zoom": 7.3,
+   "rumbo": 10.51,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k4",
+   "t": 12,
+   "centro": [
+    106.4,
+    17.3
+   ],
+   "zoom": 5.6,
+   "rumbo": 12,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k5",
+   "t": 17.99,
+   "centro": [
+    106.4,
+    17.3
+   ],
+   "zoom": 5.87,
+   "rumbo": 7.51,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k6",
+   "t": 18,
+   "centro": [
+    107.4,
+    15.6
+   ],
+   "zoom": 5.2,
+   "rumbo": 20,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k7",
+   "t": 24.99,
+   "centro": [
+    107.4,
+    10.85327
+   ],
+   "zoom": 5.26,
+   "rumbo": 17.9,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k8",
+   "t": 25,
+   "centro": [
+    106.6,
+    10.9
+   ],
+   "zoom": 6.6,
+   "rumbo": -12,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k9",
+   "t": 30.99,
+   "centro": [
+    106.69983,
+    10.80017
+   ],
+   "zoom": 6.9,
+   "rumbo": -16.49,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k10",
+   "t": 31,
+   "centro": [
+    109,
+    21
+   ],
+   "zoom": 4.2,
+   "rumbo": 15,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k11",
+   "t": 36.99,
+   "centro": [
+    109,
+    21
+   ],
+   "zoom": 4.47,
+   "rumbo": 10.51,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k12",
+   "t": 37,
+   "centro": [
+    106.2,
+    16.6
+   ],
+   "zoom": 5.1,
+   "rumbo": -5,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k13",
+   "t": 44,
+   "centro": [
+    106.2,
+    16.6
+   ],
+   "zoom": 4.8,
+   "rumbo": 0.25,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  }
+ ],
+ "elementos": [
+  {
+   "id": "e00l7",
+   "desde": 0.4,
+   "hasta": 4.3,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Vietnam, 1956",
+   "subtitulo": "Las elecciones que nunca llegaron",
+   "posicion": "arriba",
+   "fundido": 0.4
+  },
+  {
+   "id": "e00l8",
+   "desde": 0,
+   "hasta": 12.4,
+   "oculto": false,
+   "tipo": "epoca",
+   "nombre": "Época 1945",
+   "anio": 1945,
+   "fundido": 1.2
+  },
+  {
+   "id": "e00l9",
+   "desde": 12.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "epoca",
+   "nombre": "Época 1956",
+   "anio": 1956,
+   "fundido": 1.2
+  },
+  {
+   "id": "e00la",
+   "desde": 4,
+   "hasta": 6,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha 1954",
+   "texto": "1954",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00lb",
+   "desde": 6,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha MAY 1954",
+   "texto": "MAY 1954",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00lc",
+   "desde": 12,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha JUL 1954",
+   "texto": "JUL 1954",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00ld",
+   "desde": 18,
+   "hasta": 25,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha 1954–1955",
+   "texto": "1954–1955",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00le",
+   "desde": 25,
+   "hasta": 31,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha OCT 1955",
+   "texto": "OCT 1955",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00lf",
+   "desde": 31,
+   "hasta": 37,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha 1956",
+   "texto": "1956",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00lg",
+   "desde": 37,
+   "hasta": 44,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha JUL 1956",
+   "texto": "JUL 1956",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00lh",
+   "desde": 1.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "fundido": 0.5
+  },
+  {
+   "id": "e00li",
+   "desde": 0.8,
+   "hasta": 12.4,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Tonkín",
+   "iso": "Tonkín",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Indochina francesa"
+  },
+  {
+   "id": "e00lj",
+   "desde": 0.9,
+   "hasta": 12.4,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Annam",
+   "iso": "Annam",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Indochina francesa"
+  },
+  {
+   "id": "e00lk",
+   "desde": 1,
+   "hasta": 12.4,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Cochinchina",
+   "iso": "Cochinchina",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Indochina francesa"
+  },
+  {
+   "id": "e00ll",
+   "desde": 1.6,
+   "hasta": 12.4,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Laos",
+   "iso": "Laos",
+   "color": "#9A9084",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Laos"
+  },
+  {
+   "id": "e00lm",
+   "desde": 2,
+   "hasta": 12.4,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Camboya",
+   "iso": "Camboya",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Indochina francesa"
+  },
+  {
+   "id": "e00ln",
+   "desde": 6.4,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    103.02,
+    21.39
+   ],
+   "radioKm": 14,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "Vietnam del Norte (RDV)"
+  },
+  {
+   "id": "e00lo",
+   "desde": 6.9,
+   "hasta": 11.3,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Dien Bien Phu · mayo 1954",
+   "en": [
+    103.02,
+    21.08
+   ],
+   "texto": "Dien Bien Phu · mayo 1954",
+   "tamano": 20,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00lp",
+   "desde": 12.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Vietnam del Norte",
+   "iso": "Vietnam del Norte",
+   "color": "#C8424F",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1956,
+   "bando": "Vietnam del Norte (RDV)"
+  },
+  {
+   "id": "e00lq",
+   "desde": 13,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Vietnam del Sur",
+   "iso": "Vietnam del Sur",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1956,
+   "bando": "Vietnam del Sur"
+  },
+  {
+   "id": "e00lr",
+   "desde": 12.4,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Laos",
+   "iso": "Laos",
+   "color": "#9A9084",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1956,
+   "bando": "Laos"
+  },
+  {
+   "id": "e00ls",
+   "desde": 12.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Camboya",
+   "iso": "Camboya",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1956,
+   "bando": "Camboya"
+  },
+  {
+   "id": "e00lt",
+   "desde": 13,
+   "hasta": 17.4,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Vietnam\ndel Norte",
+   "en": [
+    104.9,
+    21.85
+   ],
+   "texto": "Vietnam\ndel Norte",
+   "tamano": 20,
+   "color": "#3B3226",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.18,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00lu",
+   "desde": 13.4,
+   "hasta": 17.8,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Vietnam\ndel Sur",
+   "en": [
+    108.4,
+    14.7
+   ],
+   "texto": "Vietnam\ndel Sur",
+   "tamano": 20,
+   "color": "#3B3226",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.18,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00lv",
+   "desde": 31.4,
+   "hasta": 35.8,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Vietnam\ndel Norte",
+   "en": [
+    104.9,
+    21.85
+   ],
+   "texto": "Vietnam\ndel Norte",
+   "tamano": 20,
+   "color": "#3B3226",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.18,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00lw",
+   "desde": 31.799999999999997,
+   "hasta": 36.2,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Vietnam\ndel Sur",
+   "en": [
+    108.4,
+    14.7
+   ],
+   "texto": "Vietnam\ndel Sur",
+   "tamano": 20,
+   "color": "#3B3226",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.18,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00lx",
+   "desde": 14.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Línea de demarcación",
+   "puntos": [
+    [
+     107.1378,
+     17.005
+    ],
+    [
+     107.05,
+     17
+    ],
+    [
+     106.95,
+     16.99
+    ],
+    [
+     106.85,
+     16.98
+    ],
+    [
+     106.75,
+     16.99
+    ],
+    [
+     106.62,
+     17
+    ],
+    [
+     106.4091,
+     17
+    ]
+   ],
+   "color": "#DD2736",
+   "grosor": 5,
+   "discontinua": false,
+   "flecha": false,
+   "forma": "recta",
+   "trazo": 1.4,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "bando": "Vietnam del Norte (RDV)"
+  },
+  {
+   "id": "e00ly",
+   "desde": 14.8,
+   "hasta": 19.2,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Paralelo 17 · provisional",
+   "en": [
+    108.9,
+    17.35
+   ],
+   "texto": "Paralelo 17 · provisional",
+   "tamano": 18,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": true,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00lz",
+   "desde": 19.2,
+   "hasta": 25.5,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Éxodo por mar",
+   "puntos": [
+    [
+     106.85,
+     20.65
+    ],
+    [
+     107.6,
+     19.6
+    ],
+    [
+     108.2,
+     17.6
+    ],
+    [
+     109.6,
+     15
+    ],
+    [
+     109.8,
+     12.6
+    ],
+    [
+     109.4,
+     11.1
+    ],
+    [
+     108,
+     10.2
+    ],
+    [
+     107.2,
+     10.25
+    ]
+   ],
+   "color": "#4F7DBA",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "recta",
+   "trazo": 5,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "barco",
+   "tamanoMovil": 1,
+   "bando": "Vietnam del Sur"
+  },
+  {
+   "id": "e00m0",
+   "desde": 20.2,
+   "hasta": 24.6,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Éxodo al sur · 1954–55",
+   "en": [
+    109.4,
+    12
+   ],
+   "texto": "Éxodo al sur · 1954–55",
+   "tamano": 18,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00m1",
+   "desde": 25.6,
+   "hasta": 30,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Saigón",
+   "en": [
+    106.7,
+    10.78
+   ],
+   "texto": "Saigón",
+   "color": "#4F7DBA",
+   "estilo": "capital",
+   "etiqueta": "halo",
+   "fundido": 0.3,
+   "bando": "Vietnam del Sur"
+  },
+  {
+   "id": "e00m2",
+   "desde": 26.2,
+   "hasta": 30.6,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "República de Vietnam · 1955",
+   "en": [
+    106.7,
+    10.25
+   ],
+   "texto": "República de Vietnam · 1955",
+   "tamano": 18,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00m3",
+   "desde": 27,
+   "hasta": 31,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    106.95,
+    11.15
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "mando",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "USA",
+   "bando": "Vietnam del Sur"
+  },
+  {
+   "id": "e00m4",
+   "desde": 27.2,
+   "hasta": 31,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Asesores de EE. UU.",
+   "en": [
+    107.35,
+    11.55
+   ],
+   "texto": "Asesores de EE. UU.",
+   "tamano": 16,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00m5",
+   "desde": 31.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "China",
+   "iso": "China",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1956,
+   "bando": "China y la URSS (apoyo al Norte)"
+  },
+  {
+   "id": "e00m6",
+   "desde": 32.2,
+   "hasta": 37,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     108.3,
+     22.8
+    ],
+    [
+     106.6,
+     21.3
+    ]
+   ],
+   "color": "#C8424F",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "arco",
+   "trazo": 1.6,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "bando": "Vietnam del Norte (RDV)"
+  },
+  {
+   "id": "e00m7",
+   "desde": 32.6,
+   "hasta": 37,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "China y URSS → Norte",
+   "en": [
+    112.5,
+    20
+   ],
+   "texto": "China y URSS → Norte",
+   "tamano": 18,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00m8",
+   "desde": 32.9,
+   "hasta": 37,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "EE. UU. → Sur",
+   "en": [
+    112.5,
+    17.4
+   ],
+   "texto": "EE. UU. → Sur",
+   "tamano": 18,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00m9",
+   "desde": 38.6,
+   "hasta": 44,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Julio de 1956",
+   "subtitulo": "Sin elecciones: la línea se queda",
+   "posicion": "abajo",
+   "fundido": 0.4
+  }
+ ],
+ "narracion": [
+  {
+   "desde": 0,
+   "hasta": 6,
+   "texto": "Indochina francesa en 1954. Indochina, 1954. Francia pierde su imperio en Asia."
+  },
+  {
+   "desde": 6,
+   "hasta": 12,
+   "texto": "Dien Bien Phu, mayo de 1954. En Dien Bien Phu, el Viet Minh derrota al ejército francés."
+  },
+  {
+   "desde": 12,
+   "hasta": 18,
+   "texto": "Ginebra, julio de 1954: dos zonas a ambos lados del paralelo 17. Los acuerdos de Ginebra parten el país en dos zonas. Provisionalmente: las elecciones serían en julio de 1956."
+  },
+  {
+   "desde": 18,
+   "hasta": 25,
+   "texto": "El éxodo al sur, 1954–1955. Durante trescientos días, cientos de miles de personas cruzan la línea, la mayoría hacia el sur."
+  },
+  {
+   "desde": 25,
+   "hasta": 31,
+   "texto": "Saigón: Diem proclama la República de Vietnam y rechaza las elecciones. En Saigón, Ngo Dinh Diem proclama la República y se niega a votar."
+  },
+  {
+   "desde": 31,
+   "hasta": 37,
+   "texto": "Quién respalda a quién. China y la URSS respaldan al norte. Estados Unidos, al sur."
+  },
+  {
+   "desde": 37,
+   "hasta": 44,
+   "texto": "Julio de 1956: no hay elecciones; la línea se queda. Julio de 1956 pasa sin elecciones. La línea provisional dura unos veinte años."
+  }
+ ]
+}

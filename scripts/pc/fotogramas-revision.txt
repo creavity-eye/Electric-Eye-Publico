@@ -1,0 +1,19 @@
+# Segundos del vídeo cuyo fotograma a tamaño completo sube el PC a wip/revision-pc/revisiones/<sello>/fotogramas/
+# (scripts/pc/render-revision.ps1, con ffmpeg desde el MP4). Uno por línea, punto decimal. Ahora: la cuadrícula clara del
+# golfo (render 1129: t16,7–17,4 y t36,8–37,8) NO era la GPU sino la batimetría de respaldo de AWS (el PC no tiene GEBCO
+# local; 17-11, scripts/prueba-batimetria-respaldo.mjs): con el respaldo de NOAA estos fotogramas deben salir sin recuadros,
+# y resumen.txt dice con qué batimetría se pintó (línea «batimetria»). t10: el bloque rectangular de otro brillo del juez.
+3.3
+10.0
+16.7
+16.8
+17.0
+17.2
+17.4
+36.8
+37.0
+37.1
+37.2
+37.3
+37.4
+37.8

@@ -1,0 +1,802 @@
+{
+ "version": 1,
+ "id": "20261020211834-tbe0",
+ "creado": "2026-10-20T21:18:34.905Z",
+ "nombre": "Un siglo de fronteras",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "duracion": 40,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es",
+  "archivo": 0.5
+ },
+ "fuente": "Natural Earth · AWS Terrain Tiles · Fronteras aproximadas: historical-basemaps (GPL-3.0)",
+ "esquema": 2,
+ "camara": [
+  {
+   "id": "e831152f",
+   "t": 0,
+   "centro": [
+    14.90293,
+    55.32217
+   ],
+   "zoom": 2.6,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_in"
+  },
+  {
+   "id": "ebe18999",
+   "t": 3.99,
+   "centro": [
+    14.90293,
+    55.32217
+   ],
+   "zoom": 3.199,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "ae6e2ec4",
+   "t": 4,
+   "centro": [
+    18.41097,
+    43.85783
+   ],
+   "zoom": 3.2,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "95b5fed7",
+   "t": 7.99,
+   "centro": [
+    18.41097,
+    43.85783
+   ],
+   "zoom": 3.38,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "db9651ba",
+   "t": 8,
+   "centro": [
+    20.79382,
+    46.99999
+   ],
+   "zoom": 3.6,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "84a6411b",
+   "t": 11.99,
+   "centro": [
+    27.19029,
+    46.99999
+   ],
+   "zoom": 3.6,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "36be351f",
+   "t": 12,
+   "centro": [
+    19.49668,
+    52.19703
+   ],
+   "zoom": 3.3,
+   "rumbo": 25,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "cenital",
+   "corte": true
+  },
+  {
+   "id": "ca614aa3",
+   "t": 15.99,
+   "centro": [
+    19.49668,
+    52.19703
+   ],
+   "zoom": 3.48,
+   "rumbo": 25,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "b8fb88ba",
+   "t": 16,
+   "centro": [
+    16.37019,
+    48.19989
+   ],
+   "zoom": 4,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "detalle",
+   "corte": true
+  },
+  {
+   "id": "d2d3a5d9",
+   "t": 19.99,
+   "centro": [
+    16.37019,
+    48.19989
+   ],
+   "zoom": 4.18,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "517e6640",
+   "t": 20,
+   "centro": [
+    11.5792,
+    48.13966
+   ],
+   "zoom": 3.2,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "8ed6cc3e",
+   "t": 23.99,
+   "centro": [
+    11.5792,
+    48.13966
+   ],
+   "zoom": 3.38,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "4e1d1470",
+   "t": 24,
+   "centro": [
+    11.7194,
+    49.34216
+   ],
+   "zoom": 3.6,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "82af8f8a",
+   "t": 27.99,
+   "centro": [
+    18.11587,
+    49.34216
+   ],
+   "zoom": 3.6,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "8d54dd2e",
+   "t": 28,
+   "centro": [
+    13.40131,
+    52.51963
+   ],
+   "zoom": 3.2,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true
+  },
+  {
+   "id": "9848d483",
+   "t": 31.99,
+   "centro": [
+    13.40131,
+    52.51963
+   ],
+   "zoom": 2.602,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "5ad8f6b9",
+   "t": 32,
+   "centro": [
+    32.99555,
+    54.49854
+   ],
+   "zoom": 3,
+   "rumbo": 0,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "cenital",
+   "corte": true
+  },
+  {
+   "id": "58f4fe3d",
+   "t": 35.99,
+   "centro": [
+    32.99555,
+    54.49854
+   ],
+   "zoom": 3.18,
+   "rumbo": 0,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "db17e6c4",
+   "t": 36,
+   "centro": [
+    30.51397,
+    50.44983
+   ],
+   "zoom": 3,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "202e8f05",
+   "t": 40,
+   "centro": [
+    30.51397,
+    50.44983
+   ],
+   "zoom": 3.18,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  }
+ ],
+ "elementos": [
+  {
+   "id": "a674d17f",
+   "tipo": "epoca",
+   "nombre": "Época 1914",
+   "anio": 1914,
+   "desde": 0,
+   "hasta": 8.2,
+   "fundido": 1.5,
+   "oculto": false
+  },
+  {
+   "id": "e4b5bbea",
+   "tipo": "pais",
+   "nombre": "Imperio alemán",
+   "iso": "Imperio alemán",
+   "epoca": 1914,
+   "color": "#B5653A",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 0,
+   "hasta": 8.2,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Imperios centrales"
+  },
+  {
+   "id": "3bfcae00",
+   "tipo": "pais",
+   "nombre": "Austria-Hungría",
+   "iso": "Austria-Hungría",
+   "epoca": 1914,
+   "color": "#B5653A",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 0,
+   "hasta": 8.2,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Imperios centrales"
+  },
+  {
+   "id": "76019234",
+   "tipo": "pais",
+   "nombre": "Imperio ruso",
+   "iso": "Imperio ruso",
+   "epoca": 1914,
+   "color": "#5E7F94",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 0,
+   "hasta": 8.2,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Entente"
+  },
+  {
+   "id": "a4370dcb",
+   "tipo": "pais",
+   "nombre": "Francia",
+   "iso": "Francia",
+   "epoca": 1914,
+   "color": "#5E7F94",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 0,
+   "hasta": 8.2,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Entente"
+  },
+  {
+   "id": "255a7a17",
+   "tipo": "fecha",
+   "nombre": "Fecha",
+   "texto": "",
+   "desde": 0,
+   "hasta": null,
+   "fundido": 0.4,
+   "oculto": false
+  },
+  {
+   "id": "65979cbf",
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "desde": 0,
+   "hasta": null,
+   "fundido": 0.5,
+   "oculto": false
+  },
+  {
+   "id": "722ff285",
+   "tipo": "epoca",
+   "nombre": "Época 1920",
+   "anio": 1920,
+   "desde": 8,
+   "hasta": 16.2,
+   "fundido": 1.5,
+   "oculto": false
+  },
+  {
+   "id": "59c2f02c",
+   "tipo": "pais",
+   "nombre": "Polonia",
+   "iso": "Polonia",
+   "epoca": 1920,
+   "color": "#7C8F5A",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 8,
+   "hasta": 16.2,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Estados nuevos"
+  },
+  {
+   "id": "08bd2204",
+   "tipo": "pais",
+   "nombre": "Checoslovaquia",
+   "iso": "Checoslovaquia",
+   "epoca": 1920,
+   "color": "#7C8F5A",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 8,
+   "hasta": 16.2,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Estados nuevos"
+  },
+  {
+   "id": "0effff01",
+   "tipo": "pais",
+   "nombre": "Yugoslavia",
+   "iso": "Yugoslavia",
+   "epoca": 1920,
+   "color": "#7C8F5A",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 8,
+   "hasta": 16.2,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Estados nuevos"
+  },
+  {
+   "id": "bc7bf79b",
+   "tipo": "epoca",
+   "nombre": "Época 1938",
+   "anio": 1938,
+   "desde": 16,
+   "hasta": 24.2,
+   "fundido": 1.5,
+   "oculto": false
+  },
+  {
+   "id": "bc00b358",
+   "tipo": "pais",
+   "nombre": "Alemania",
+   "iso": "Alemania",
+   "epoca": 1938,
+   "color": "#B5653A",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 16,
+   "hasta": 24.2,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Eje"
+  },
+  {
+   "id": "d6e35851",
+   "tipo": "pais",
+   "nombre": "Italia",
+   "iso": "Italia",
+   "epoca": 1938,
+   "color": "#B5653A",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 16,
+   "hasta": 24.2,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Eje"
+  },
+  {
+   "id": "228cbd3e",
+   "tipo": "epoca",
+   "nombre": "Época 1945",
+   "anio": 1945,
+   "desde": 24,
+   "hasta": 32.2,
+   "fundido": 1.5,
+   "oculto": false
+  },
+  {
+   "id": "00f73053",
+   "tipo": "pais",
+   "nombre": "URSS",
+   "iso": "URSS",
+   "epoca": 1945,
+   "color": "#A04848",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 24,
+   "hasta": 32.2,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Bloque soviético"
+  },
+  {
+   "id": "0245d204",
+   "tipo": "epoca",
+   "nombre": "Época 1994",
+   "anio": 1994,
+   "desde": 32,
+   "hasta": null,
+   "fundido": 1.5,
+   "oculto": false
+  },
+  {
+   "id": "f3171c7f",
+   "tipo": "pais",
+   "nombre": "Rusia",
+   "iso": "Rusia",
+   "epoca": 1994,
+   "color": "#A04848",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 32,
+   "hasta": null,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Rusia"
+  },
+  {
+   "id": "449ed81f",
+   "tipo": "pais",
+   "nombre": "Ucrania",
+   "iso": "Ucrania",
+   "epoca": 1994,
+   "color": "#5E7F94",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 32,
+   "hasta": null,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Ucrania"
+  },
+  {
+   "id": "f0584d3f",
+   "desde": 0.2,
+   "hasta": 5.1,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Un siglo de fronteras",
+   "subtitulo": "Europa, 1914–1994",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "lectura": "titulo",
+   "cruza": true
+  },
+  {
+   "id": "83716fdd",
+   "desde": 4.05,
+   "hasta": 7.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    18.41,
+    43.86
+   ],
+   "texto": "Sarajevo, 1914",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "ebcbac62",
+   "desde": 8.05,
+   "hasta": 11.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    24,
+    47
+   ],
+   "texto": "Caen cuatro imperios",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "95863f10",
+   "desde": 12.05,
+   "hasta": 15.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    19.5,
+    52.2
+   ],
+   "texto": "Polonia renace",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "6bc1df22",
+   "desde": 16.05,
+   "hasta": 19.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    16.37,
+    48.2
+   ],
+   "texto": "Anexión de Austria",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e4a785e4",
+   "desde": 20.05,
+   "hasta": 23.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    11.58,
+    48.14
+   ],
+   "texto": "Múnich, 1938",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "fd60337d",
+   "desde": 24.05,
+   "hasta": 28,
+   "oculto": false,
+   "bando": "Bloque soviético",
+   "tipo": "ruta",
+   "nombre": "Telón de acero",
+   "puntos": [
+    [
+     14.55,
+     53.43
+    ],
+    [
+     13.77,
+     45.65
+    ]
+   ],
+   "color": "#A04848",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": false,
+   "forma": "arco",
+   "trazo": 2,
+   "fundido": 0.2,
+   "estilo": "linea"
+  },
+  {
+   "id": "a82ed82e",
+   "desde": 24.05,
+   "hasta": 27.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    16.2,
+    49.6
+   ],
+   "texto": "Telón de acero · ≈ 870 km",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2
+  },
+  {
+   "id": "0fb36ff8",
+   "desde": 28.05,
+   "hasta": 31.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    13.4,
+    52.52
+   ],
+   "texto": "Berlín dividido",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "2ba39658",
+   "desde": 32.05,
+   "hasta": 35.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    33,
+    54.5
+   ],
+   "texto": "15 repúblicas nuevas",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "882a48ef",
+   "desde": 36.05,
+   "hasta": 40,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    30.52,
+    50.45
+   ],
+   "texto": "Kiev, 1991",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "761312e6",
+   "desde": 36.3,
+   "hasta": 40,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "¿Cuál será el próximo mapa?",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "lectura": "cta"
+  }
+ ]
+}

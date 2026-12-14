@@ -1,0 +1,349 @@
+{
+ "version": 1,
+ "id": "20261020034554-k62j",
+ "creado": "2026-10-20T03:45:54.673Z",
+ "nombre": "Antes y después",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "duracion": 20,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": false,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es"
+ },
+ "fuente": "Distancia medida sobre el mapa · Fronteras: historical-basemaps (GPL-3.0)",
+ "esquema": 2,
+ "camara": [
+  {
+   "id": "bf6481f9",
+   "t": 0,
+   "centro": [
+    20.35,
+    51.9938
+   ],
+   "zoom": 4.918,
+   "rumbo": 0,
+   "inclinacion": 58,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general"
+  },
+  {
+   "id": "f6773a84",
+   "t": 4.99,
+   "centro": [
+    20.35,
+    51.9938
+   ],
+   "zoom": 5.143,
+   "rumbo": 0,
+   "inclinacion": 58,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "0e7d0957",
+   "t": 5,
+   "centro": [
+    24,
+    49.92032
+   ],
+   "zoom": 6.24,
+   "rumbo": 25,
+   "inclinacion": 58,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "detalle",
+   "corte": true
+  },
+  {
+   "id": "20858238",
+   "t": 9.99,
+   "centro": [
+    24,
+    49.92032
+   ],
+   "zoom": 6.465,
+   "rumbo": 25,
+   "inclinacion": 58,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "9d56e137",
+   "t": 10,
+   "centro": [
+    20.35,
+    51.9938
+   ],
+   "zoom": 4.918,
+   "rumbo": 25,
+   "inclinacion": 58,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "dc7a00a4",
+   "t": 14.99,
+   "centro": [
+    20.35,
+    51.9938
+   ],
+   "zoom": 5.143,
+   "rumbo": 25,
+   "inclinacion": 58,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "687f91cf",
+   "t": 15,
+   "centro": [
+    19.36063,
+    50.34788
+   ],
+   "zoom": 5.755,
+   "rumbo": -10,
+   "inclinacion": 58,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "c4607e85",
+   "t": 20,
+   "centro": [
+    21.69937,
+    50.6103
+   ],
+   "zoom": 5.755,
+   "rumbo": -10,
+   "inclinacion": 58,
+   "curva": "suave",
+   "vuelo": false
+  }
+ ],
+ "elementos": [
+  {
+   "id": "c08c20e7",
+   "desde": 0.2,
+   "hasta": 5,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Polonia se mueve",
+   "subtitulo": "De 1938 a 1945",
+   "posicion": "arriba",
+   "fundido": 0.4
+  },
+  {
+   "id": "0b24cf4d",
+   "tipo": "epoca",
+   "nombre": "Época 1938",
+   "anio": 1938,
+   "desde": 0,
+   "hasta": 11.5,
+   "fundido": 1.5,
+   "oculto": false
+  },
+  {
+   "id": "a3a83a2f",
+   "tipo": "pais",
+   "nombre": "Polonia",
+   "iso": "Polonia",
+   "epoca": 1938,
+   "color": "#679759",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 0,
+   "hasta": 11.5,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Polonia"
+  },
+  {
+   "id": "7371ca4d",
+   "tipo": "pais",
+   "nombre": "Alemania",
+   "iso": "Alemania",
+   "epoca": 1938,
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 0,
+   "hasta": 11.5,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Alemania"
+  },
+  {
+   "id": "1dfee511",
+   "tipo": "fecha",
+   "nombre": "Fecha",
+   "texto": "",
+   "desde": 0,
+   "hasta": null,
+   "fundido": 0.4,
+   "oculto": false
+  },
+  {
+   "id": "68467231",
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "desde": 0,
+   "hasta": null,
+   "fundido": 0.5,
+   "oculto": false
+  },
+  {
+   "id": "229774db",
+   "tipo": "epoca",
+   "nombre": "Época 1945",
+   "anio": 1945,
+   "desde": 10,
+   "hasta": null,
+   "fundido": 1.5,
+   "oculto": false
+  },
+  {
+   "id": "3c1e55ca",
+   "tipo": "pais",
+   "nombre": "Polonia",
+   "iso": "Polonia",
+   "epoca": 1945,
+   "color": "#679759",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "desde": 10,
+   "hasta": null,
+   "fundido": 1.5,
+   "oculto": false,
+   "bando": "Polonia"
+  },
+  {
+   "id": "f120fbc0",
+   "desde": 5,
+   "hasta": 9,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Lwów",
+   "en": [
+    24.03,
+    49.84
+   ],
+   "texto": "LWÓW, POLACA EN 1938",
+   "color": "#DD2736",
+   "estilo": "pulso",
+   "etiqueta": "papel",
+   "fundido": 0.3
+  },
+  {
+   "id": "bd40d054",
+   "desde": 10.8,
+   "hasta": 14.8,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Wrocław",
+   "en": [
+    17.03,
+    51.11
+   ],
+   "texto": "WROCŁAW, POLACA DESDE 1945",
+   "color": "#DD2736",
+   "estilo": "pulso",
+   "etiqueta": "papel",
+   "fundido": 0.3
+  },
+  {
+   "id": "8e0597ac",
+   "desde": 15,
+   "hasta": 20,
+   "oculto": false,
+   "bando": "Al oeste",
+   "tipo": "ruta",
+   "nombre": "Al oeste",
+   "puntos": [
+    [
+     24.03,
+     49.84
+    ],
+    [
+     17.03,
+     51.11
+    ]
+   ],
+   "color": "#C0392B",
+   "grosor": 9,
+   "discontinua": false,
+   "flecha": true,
+   "forma": "arco",
+   "trazo": 2.5,
+   "fundido": 0.2,
+   "estilo": "linea"
+  },
+  {
+   "id": "7bded9b1",
+   "desde": 15.3,
+   "hasta": 19.5,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Distancia Lwów–Wrocław",
+   "en": [
+    20.5,
+    50.25
+   ],
+   "texto": "≈ 510 km al oeste",
+   "tamano": 18,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4,
+   "lectura": "cartela"
+  }
+ ],
+ "narracion": [
+  {
+   "desde": 0,
+   "hasta": 5,
+   "texto": "Europa en 1938: Polonia y Alemania."
+  },
+  {
+   "desde": 5,
+   "hasta": 10,
+   "texto": "Lwów, en el este de Polonia."
+  },
+  {
+   "desde": 10,
+   "hasta": 15,
+   "texto": "En 1945 Polonia se desplaza al oeste: Wrocław pasa a Polonia."
+  },
+  {
+   "desde": 15,
+   "hasta": 20,
+   "texto": "De Lwów a Wrocław: Polonia, al oeste."
+  }
+ ]
+}

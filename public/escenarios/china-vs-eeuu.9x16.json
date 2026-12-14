@@ -1,0 +1,1190 @@
+{
+ "version": 1,
+ "esquema": 2,
+ "id": "esc-china-vs-eeuu-9x16",
+ "creado": "2026-10-14T03:00:00.000Z",
+ "nombre": "China contra EE. UU. · Vertical",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "duracion": 43,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es"
+ },
+ "fuente": "Natural Earth · Gasto: SIPRI (2025) · Rutas: P. Benden (CC BY 4.0)",
+ "preset": null,
+ "marca": null,
+ "camara": [
+  {
+   "t": 0,
+   "centro": [
+    116.4643,
+    36.48566
+   ],
+   "zoom": 2.8,
+   "rumbo": -12.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "id": "k0"
+  },
+  {
+   "t": 2.99,
+   "centro": [
+    116.4643,
+    36.48566
+   ],
+   "zoom": 2.979,
+   "rumbo": -12.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k1"
+  },
+  {
+   "t": 3,
+   "centro": [
+    121.29723,
+    36.26465
+   ],
+   "zoom": 2.98,
+   "rumbo": 7.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k2"
+  },
+  {
+   "t": 5.99,
+   "centro": [
+    121.29723,
+    36.26465
+   ],
+   "zoom": 3.159,
+   "rumbo": 7.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k3"
+  },
+  {
+   "t": 6,
+   "centro": [
+    122.22895,
+    18.89724
+   ],
+   "zoom": 2.53,
+   "rumbo": 35,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "id": "k4"
+  },
+  {
+   "t": 8.99,
+   "centro": [
+    121.49659,
+    16.98303
+   ],
+   "zoom": 2.53,
+   "rumbo": 35,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k5"
+  },
+  {
+   "t": 9,
+   "centro": [
+    123.21404,
+    17.79498
+   ],
+   "zoom": 2.68,
+   "rumbo": -5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "ritmo": true,
+   "id": "k6"
+  },
+  {
+   "t": 11.99,
+   "centro": [
+    122.48167,
+    15.86914
+   ],
+   "zoom": 2.68,
+   "rumbo": -5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k7"
+  },
+  {
+   "t": 12,
+   "centro": [
+    136.55433,
+    24.47511
+   ],
+   "zoom": 2.35,
+   "rumbo": -22.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k8"
+  },
+  {
+   "t": 15.19,
+   "centro": [
+    136.55433,
+    24.47511
+   ],
+   "zoom": 2.541,
+   "rumbo": -22.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k9"
+  },
+  {
+   "t": 15.2,
+   "centro": [
+    138.81982,
+    26.87988
+   ],
+   "zoom": 2.342,
+   "rumbo": -2.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k10"
+  },
+  {
+   "t": 18.44,
+   "centro": [
+    138.81982,
+    26.87988
+   ],
+   "zoom": 2.509,
+   "rumbo": -2.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k11"
+  },
+  {
+   "t": 18.45,
+   "centro": [
+    114.09646,
+    10.88017
+   ],
+   "zoom": 4.2,
+   "rumbo": 10,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "id": "k12"
+  },
+  {
+   "t": 20.99,
+   "centro": [
+    114.09646,
+    10.88017
+   ],
+   "zoom": 4.2,
+   "rumbo": 4.02,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k13"
+  },
+  {
+   "t": 21,
+   "centro": [
+    114.09646,
+    10.88017
+   ],
+   "zoom": 4.2,
+   "rumbo": -16,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "ritmo": true,
+   "id": "k14"
+  },
+  {
+   "t": 23.99,
+   "centro": [
+    114.09646,
+    10.88017
+   ],
+   "zoom": 4.2,
+   "rumbo": -21.98,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k15"
+  },
+  {
+   "t": 24,
+   "centro": [
+    101.1338,
+    3.38894
+   ],
+   "zoom": 4.5,
+   "rumbo": -15,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "id": "k16"
+  },
+  {
+   "t": 26.99,
+   "centro": [
+    101.4323,
+    3.23975
+   ],
+   "zoom": 4.5,
+   "rumbo": -15,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k17"
+  },
+  {
+   "t": 27,
+   "centro": [
+    101.4333,
+    3.23926
+   ],
+   "zoom": 4.5,
+   "rumbo": 5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "ritmo": true,
+   "id": "k18"
+  },
+  {
+   "t": 29.99,
+   "centro": [
+    101.7318,
+    3.09005
+   ],
+   "zoom": 4.5,
+   "rumbo": 5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k19"
+  },
+  {
+   "t": 30,
+   "centro": [
+    43.14095,
+    11.59275
+   ],
+   "zoom": 7.8,
+   "rumbo": 18.13,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k20"
+  },
+  {
+   "t": 32.49,
+   "centro": [
+    43.14095,
+    11.59275
+   ],
+   "zoom": 7.949,
+   "rumbo": 18.13,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k21"
+  },
+  {
+   "t": 32.5,
+   "centro": [
+    43.14095,
+    11.59275
+   ],
+   "zoom": 7.95,
+   "rumbo": -1.87,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k22"
+  },
+  {
+   "t": 34.99,
+   "centro": [
+    43.14095,
+    11.59275
+   ],
+   "zoom": 8.099,
+   "rumbo": -1.87,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k23"
+  },
+  {
+   "t": 35,
+   "centro": [
+    122,
+    18
+   ],
+   "zoom": 2.486,
+   "rumbo": -5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "id": "k24"
+  },
+  {
+   "t": 38.99,
+   "centro": [
+    122,
+    18
+   ],
+   "zoom": 2.486,
+   "rumbo": 2.98,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k25"
+  },
+  {
+   "t": 39,
+   "centro": [
+    122,
+    18
+   ],
+   "zoom": 2.886,
+   "rumbo": 23,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true,
+   "ritmo": true,
+   "id": "k26"
+  },
+  {
+   "t": 43,
+   "centro": [
+    122,
+    18
+   ],
+   "zoom": 2.486,
+   "rumbo": 23,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k27"
+  }
+ ],
+ "elementos": [
+  {
+   "id": "e0083",
+   "desde": 0.4,
+   "hasta": 4.9,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "China contra EE. UU.",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "cruza": true
+  },
+  {
+   "id": "e0084",
+   "desde": 4.2,
+   "hasta": 6.1,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha 2026",
+   "texto": "2026",
+   "fundido": 0.4
+  },
+  {
+   "id": "e0085",
+   "desde": 1.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "fundido": 0.5
+  },
+  {
+   "id": "e0086",
+   "desde": 0.9,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "China",
+   "iso": "CHN",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "China"
+  },
+  {
+   "id": "e0087",
+   "desde": 6.5,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Japón",
+   "iso": "JPN",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "EE. UU. y aliados"
+  },
+  {
+   "id": "e0088",
+   "desde": 6.8,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Taiwán",
+   "iso": "TWN",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "EE. UU. y aliados"
+  },
+  {
+   "id": "e0089",
+   "desde": 7.1,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Filipinas",
+   "iso": "PHL",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "EE. UU. y aliados"
+  },
+  {
+   "id": "e008a",
+   "desde": 7.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Primera cadena de islas",
+   "puntos": [
+    [
+     131,
+     31
+    ],
+    [
+     128.3,
+     27.6
+    ],
+    [
+     126,
+     25.4
+    ],
+    [
+     122.4,
+     23.4
+    ],
+    [
+     121.9,
+     19.4
+    ],
+    [
+     119.6,
+     12.4
+    ],
+    [
+     117.6,
+     8.2
+    ],
+    [
+     116.2,
+     5.6
+    ]
+   ],
+   "color": "#DD2736",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": false,
+   "forma": "recta",
+   "trazo": 3,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "bando": "China"
+  },
+  {
+   "id": "e008b",
+   "desde": 6.05,
+   "hasta": 10.05,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Primera cadena de islas",
+   "en": [
+    129.4,
+    22.1
+   ],
+   "texto": "Primera cadena de islas",
+   "tamano": 13,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": true,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e008c",
+   "desde": 12.3,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Corea del Sur",
+   "iso": "KOR",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "EE. UU. y aliados"
+  },
+  {
+   "id": "e008d",
+   "desde": 12.6,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    139.67,
+    35.28
+   ],
+   "texto": "",
+   "color": "#1F4B8E",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "ancla",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "USA",
+   "bando": "EE. UU. y aliados"
+  },
+  {
+   "id": "e008e",
+   "desde": 12.9,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    127.77,
+    26.35
+   ],
+   "texto": "",
+   "color": "#1F4B8E",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "avion",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "USA",
+   "bando": "EE. UU. y aliados"
+  },
+  {
+   "id": "e008f",
+   "desde": 13.2,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    127.03,
+    36.96
+   ],
+   "texto": "",
+   "color": "#1F4B8E",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "USA",
+   "bando": "EE. UU. y aliados"
+  },
+  {
+   "id": "e008g",
+   "desde": 13.5,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    144.93,
+    13.58
+   ],
+   "texto": "",
+   "color": "#1F4B8E",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "avion",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "USA",
+   "bando": "EE. UU. y aliados"
+  },
+  {
+   "id": "e008h",
+   "desde": 13.9,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "portaaviones (USA)",
+   "en": [
+    138.6,
+    31.6
+   ],
+   "texto": "",
+   "color": "#1F4B8E",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "portaaviones",
+   "fondo": "color",
+   "tamano": 0.8,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 230,
+   "bandera": "USA",
+   "bando": "EE. UU. y aliados"
+  },
+  {
+   "id": "e008i",
+   "desde": 13.7,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Guam",
+   "en": [
+    137.92,
+    15.14
+   ],
+   "texto": "Guam",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e008j",
+   "desde": 13.2,
+   "hasta": 15.4,
+   "oculto": true,
+   "tipo": "texto",
+   "nombre": "Okinawa",
+   "en": [
+    130.8,
+    25.8
+   ],
+   "texto": "Okinawa",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2
+  },
+  {
+   "id": "e008k",
+   "desde": 15.2,
+   "hasta": 18.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "VII Flota",
+   "en": [
+    138.82,
+    26.88
+   ],
+   "texto": "VII Flota",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2
+  },
+  {
+   "id": "e008l",
+   "desde": 18.5,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    114,
+    10
+   ],
+   "radioKm": 260,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "trama": true,
+   "color2": "#4F7DBA",
+   "bando": "China"
+  },
+  {
+   "id": "e008m",
+   "desde": 19,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    112.89,
+    9.55
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "avion",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e008n",
+   "desde": 19.3,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    114.08,
+    10.92
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "avion",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e008o",
+   "desde": 19.6,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    115.53,
+    9.9
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "ancla",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e008p",
+   "desde": 19.9,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "destructor (CHN)",
+   "en": [
+    112.6,
+    12.2
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "destructor",
+   "fondo": "color",
+   "tamano": 0.7,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 200,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e008q",
+   "desde": 20.2,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "destructor (CHN)",
+   "en": [
+    116.4,
+    11.6
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "destructor",
+   "fondo": "color",
+   "tamano": 0.7,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 150,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e008r",
+   "desde": 19,
+   "hasta": 23.4,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Islas Spratly",
+   "en": [
+    114.54,
+    14.58
+   ],
+   "texto": "Islas Spratly",
+   "tamano": 13,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": true,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e008s",
+   "desde": 24.2,
+   "hasta": 30,
+   "oculto": false,
+   "tipo": "capa",
+   "nombre": "Rutas marítimas",
+   "capa": "rutas-maritimas",
+   "color": "",
+   "opacidad": 1,
+   "filtro": {
+    "categorias": [
+     "principal"
+    ],
+    "caja": [
+     92,
+     -8,
+     125,
+     25
+    ]
+   },
+   "estilo": {
+    "flechas": true
+   },
+   "revela": 2,
+   "direccion": 90,
+   "credito": "Rutas: P. Benden (CC BY 4.0)",
+   "fundido": 0.6
+  },
+  {
+   "id": "e008t",
+   "desde": 24.4,
+   "hasta": 30,
+   "oculto": false,
+   "tipo": "trafico",
+   "nombre": "Tráfico",
+   "puntos": [
+    [
+     97.6,
+     5.7
+    ],
+    [
+     99.3,
+     4.1
+    ],
+    [
+     100.6,
+     2.9
+    ],
+    [
+     101.5,
+     2.4
+    ],
+    [
+     102.5,
+     1.85
+    ],
+    [
+     103.4,
+     1.12
+    ],
+    [
+     103.85,
+     1.16
+    ],
+    [
+     104.4,
+     1.3
+    ]
+   ],
+   "barcos": 21,
+   "vuelta": 26,
+   "sentido": "ambos",
+   "color": "#2E6F8E",
+   "anchoKm": 20,
+   "modelo": "mixto",
+   "tamano": 0.55,
+   "carril": true,
+   "fundido": 0.8
+  },
+  {
+   "id": "e008u",
+   "desde": 25,
+   "hasta": 29.4,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Malaca",
+   "en": [
+    98.9,
+    5.2
+   ],
+   "texto": "Malaca",
+   "tamano": 13,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": true,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e008v",
+   "desde": 30.4,
+   "hasta": 35,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    43.06,
+    11.59
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "ancla",
+   "fondo": "color",
+   "tamano": 0.5,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e008w",
+   "desde": 30.9,
+   "hasta": 35,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    43.159,
+    11.547
+   ],
+   "texto": "",
+   "color": "#1F4B8E",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "avion",
+   "fondo": "color",
+   "tamano": 0.5,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "USA",
+   "bando": "EE. UU. y aliados"
+  },
+  {
+   "id": "e008x",
+   "desde": 31,
+   "hasta": 35,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Base china (2017)",
+   "en": [
+    43.12,
+    11.86
+   ],
+   "texto": "Base china (2017)",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e008y",
+   "desde": 30.05,
+   "hasta": 33.55,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Camp Lemonnier (EE. UU.)",
+   "en": [
+    43.16,
+    11.36
+   ],
+   "texto": "Camp Lemonnier (EE. UU.)",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e008z",
+   "desde": 36,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "grafico",
+   "nombre": "Gasto militar en 2024 (miles de millones de dólares)",
+   "titulo": "Gasto militar en 2024 (miles de millones de dólares)",
+   "unidad": "",
+   "barras": [
+    {
+     "etiqueta": "EE. UU.",
+     "valor": 997,
+     "color": "#1F4B8E"
+    },
+    {
+     "etiqueta": "China (estimación)",
+     "valor": 314,
+     "color": "#9E1B32"
+    }
+   ],
+   "posicion": "centro",
+   "crece": 1.6,
+   "fundido": 0.5,
+   "conclusion": "EE. UU. gasta 3,2 veces más que China",
+   "prefijo": "$",
+   "sufijo": " mil M",
+   "fuente": "SIPRI, abril de 2025"
+  }
+ ],
+ "narracion": [
+  {
+   "desde": 0,
+   "hasta": 6,
+   "texto": "China y su fachada marítima. Toda la costa china mira a un mar cerrado por islas."
+  },
+  {
+   "desde": 6,
+   "hasta": 12,
+   "texto": "La primera cadena de islas: Japón, Taiwán, Filipinas. Japón, Taiwán y Filipinas forman la primera cadena de islas."
+  },
+  {
+   "desde": 12,
+   "hasta": 18,
+   "texto": "Las bases de EE. UU. que la sostienen y la VII Flota. Y detrás, las bases de Estados Unidos: Japón, Corea, Okinawa, Guam. Y la Séptima Flota."
+  },
+  {
+   "desde": 18,
+   "hasta": 24,
+   "texto": "Mar de China Meridional: las islas artificiales de las Spratly. En el mar de China Meridional, Pekín construyó islas con pistas y puertos."
+  },
+  {
+   "desde": 24,
+   "hasta": 30,
+   "texto": "Malaca: el «dilema de Malaca». Y gran parte de su petróleo importado entra por un solo estrecho: Malaca."
+  },
+  {
+   "desde": 30,
+   "hasta": 35,
+   "texto": "Yibuti: la primera base exterior de China, junto a la de EE. UU. En Yibuti, la primera base militar de China en el extranjero, a pocos kilómetros de la estadounidense."
+  },
+  {
+   "desde": 35,
+   "hasta": 42,
+   "texto": "Cierre: gasto militar comparado (SIPRI). Estados Unidos aún gasta tres veces más. Pero China lo concentra en una sola región."
+  }
+ ]
+}

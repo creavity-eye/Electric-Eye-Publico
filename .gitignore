@@ -1,0 +1,39 @@
+node_modules
+data-raw/
+*.mp4
+*.webm
+salidas/
+prueba-e2e.mjs
+electric-eye.config.json
+
+# Logo propio del usuario (no se publica)
+marca-propia.png
+marca-propia.ico
+.git-roto-*/
+diagnostico-hervor.txt
+
+# Retratos descargados de Wikimedia (con su licencia en el .json de al lado): no se publican
+cache/
+.rendimiento.json
+.sonda-gpu.json
+
+# Capas temáticas: iniciar.mjs las sirve de public/data/tematicas (sin duplicar ~30 MB en dist/)
+dist/data/tematicas/
+
+# Temporales de agentes y bancos de pruebas
+.tmp/
+
+# Enlace de node_modules en los worktrees (node_modules/ solo casa con directorios)
+/node_modules
+servidor/datos/tle/
+
+# Datos grandes fuera de git (batimetría GEBCO del estilo hiperreal: scripts/preparar-gebco.py)
+/datos-grandes
+datos-grandes/
+
+# Claves (proveedor de imagen alta, etc.): nunca en git
+.env
+
+# Caché de Python (lo regenera cada prueba)
+__pycache__/
+*.pyc

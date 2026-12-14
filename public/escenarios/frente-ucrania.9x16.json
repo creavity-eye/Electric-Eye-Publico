@@ -1,0 +1,1409 @@
+{
+ "version": 1,
+ "esquema": 2,
+ "id": "esc-frente-ucrania-9x16",
+ "creado": "2026-10-14T03:00:00.000Z",
+ "nombre": "El frente de Ucrania · Vertical",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "duracion": 36,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es",
+  "ocultarRotulos": [
+   "Moscú",
+   "UKR"
+  ]
+ },
+ "fuente": "Natural Earth · Piezas: esquema",
+ "preset": null,
+ "marca": null,
+ "camara": [
+  {
+   "t": 0,
+   "centro": [
+    35.60078,
+    49.99904
+   ],
+   "zoom": 4.8,
+   "rumbo": -10.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "id": "k0"
+  },
+  {
+   "t": 2.99,
+   "centro": [
+    35.60078,
+    49.99904
+   ],
+   "zoom": 4.979,
+   "rumbo": -10.25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k1"
+  },
+  {
+   "t": 3,
+   "centro": [
+    35.60078,
+    49.99904
+   ],
+   "zoom": 4.98,
+   "rumbo": 9.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k2"
+  },
+  {
+   "t": 5.99,
+   "centro": [
+    35.60078,
+    49.99904
+   ],
+   "zoom": 5.159,
+   "rumbo": 9.75,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k3"
+  },
+  {
+   "t": 6,
+   "centro": [
+    37.30566,
+    48.407
+   ],
+   "zoom": 7.235,
+   "rumbo": -20,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "id": "k4"
+  },
+  {
+   "t": 8.74,
+   "centro": [
+    37.40512,
+    48.38202
+   ],
+   "zoom": 7.235,
+   "rumbo": -20,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k5"
+  },
+  {
+   "t": 8.75,
+   "centro": [
+    37.60425,
+    48.95329
+   ],
+   "zoom": 6.385,
+   "rumbo": -40,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "ritmo": true,
+   "id": "k6"
+  },
+  {
+   "t": 11.49,
+   "centro": [
+    37.70371,
+    48.92859
+   ],
+   "zoom": 6.385,
+   "rumbo": -40,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k7"
+  },
+  {
+   "t": 11.5,
+   "centro": [
+    37.54506,
+    48.64345
+   ],
+   "zoom": 6.6,
+   "rumbo": 10,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "id": "k8"
+  },
+  {
+   "t": 14.24,
+   "centro": [
+    37.54506,
+    48.64345
+   ],
+   "zoom": 6.6,
+   "rumbo": 15.48,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k9"
+  },
+  {
+   "t": 14.25,
+   "centro": [
+    37.4,
+    48.716
+   ],
+   "zoom": 6.6,
+   "rumbo": 35.5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "ritmo": true,
+   "id": "k10"
+  },
+  {
+   "t": 16.99,
+   "centro": [
+    37.4,
+    48.716
+   ],
+   "zoom": 6.6,
+   "rumbo": 40.98,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k11"
+  },
+  {
+   "t": 17,
+   "centro": [
+    37.8016,
+    48.41836
+   ],
+   "zoom": 6.3,
+   "rumbo": -17.06,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k12"
+  },
+  {
+   "t": 19.74,
+   "centro": [
+    37.8016,
+    48.41836
+   ],
+   "zoom": 6.464,
+   "rumbo": -17.06,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k13"
+  },
+  {
+   "t": 19.75,
+   "centro": [
+    37.8016,
+    48.41836
+   ],
+   "zoom": 6.465,
+   "rumbo": -37.06,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k14"
+  },
+  {
+   "t": 22.49,
+   "centro": [
+    37.8016,
+    48.41836
+   ],
+   "zoom": 6.629,
+   "rumbo": -37.06,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k15"
+  },
+  {
+   "t": 22.5,
+   "centro": [
+    37.46582,
+    48.7132
+   ],
+   "zoom": 6.43,
+   "rumbo": 15,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "id": "k16"
+  },
+  {
+   "t": 25.49,
+   "centro": [
+    37.56394,
+    48.53502
+   ],
+   "zoom": 6.43,
+   "rumbo": 15,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k17"
+  },
+  {
+   "t": 25.5,
+   "centro": [
+    37.56427,
+    48.53442
+   ],
+   "zoom": 6.43,
+   "rumbo": 35,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "ritmo": true,
+   "id": "k18"
+  },
+  {
+   "t": 28.49,
+   "centro": [
+    37.66239,
+    48.35561
+   ],
+   "zoom": 6.43,
+   "rumbo": 35,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k19"
+  },
+  {
+   "t": 28.5,
+   "centro": [
+    37.77114,
+    48.54838
+   ],
+   "zoom": 4.7,
+   "rumbo": -2.19,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true,
+   "id": "k20"
+  },
+  {
+   "t": 32.79,
+   "centro": [
+    37.77114,
+    48.54838
+   ],
+   "zoom": 4.443,
+   "rumbo": -2.19,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k21"
+  },
+  {
+   "t": 32.8,
+   "centro": [
+    37.77114,
+    48.54838
+   ],
+   "zoom": 4.442,
+   "rumbo": -22.19,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true,
+   "id": "k22"
+  },
+  {
+   "t": 36,
+   "centro": [
+    37.77114,
+    48.54838
+   ],
+   "zoom": 4.25,
+   "rumbo": -22.19,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k23"
+  }
+ ],
+ "elementos": [
+  {
+   "id": "e011o",
+   "desde": 0.4,
+   "hasta": 5.3,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "El frente de Ucrania",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "cruza": true
+  },
+  {
+   "id": "e011p",
+   "desde": 1.2,
+   "hasta": 33,
+   "oculto": false,
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "fundido": 0.5
+  },
+  {
+   "id": "e011q",
+   "desde": 0.8,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Ucrania",
+   "iso": "UKR",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e011r",
+   "desde": 0.8,
+   "hasta": 5.2,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "UCRANIA",
+   "en": [
+    35.6,
+    50
+   ],
+   "texto": "UCRANIA",
+   "tamano": 14,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e011s",
+   "desde": 1.6,
+   "hasta": 11.5,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Rusia",
+   "iso": "RUS",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e011t",
+   "desde": 2.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "frente",
+   "nombre": "Frente (ocupado-serie)",
+   "datos": "ocupado-serie",
+   "fechas": [
+    "2026-10-17"
+   ],
+   "avance": 0,
+   "color": "#E29D64",
+   "opacidad": 1,
+   "linea": true,
+   "dentado": true,
+   "pais": "UKR",
+   "bando": "Rusia y territorio ocupado",
+   "rotuloFecha": true,
+   "fundido": 0.6
+  },
+  {
+   "id": "e011u",
+   "desde": 6.4,
+   "hasta": 11.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Leopard 2A7 (carro de combate)",
+   "en": [
+    37.171,
+    48.584
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "leopard-2a7",
+   "fondo": "color",
+   "tamano": 1.23,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 135,
+   "bandera": "UKR",
+   "pais": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e011v",
+   "desde": 6.7,
+   "hasta": 11.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "M2A3 Bradley (vehículo de combate de infantería)",
+   "en": [
+    37.534,
+    48.641
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "m2-bradley",
+   "fondo": "color",
+   "tamano": 1.23,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 135,
+   "bandera": "UKR",
+   "pais": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e011w",
+   "desde": 7,
+   "hasta": 11.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "T-90M (carro de combate)",
+   "en": [
+    37.487,
+    48.357
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "t-90m",
+   "fondo": "color",
+   "tamano": 1.23,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 315,
+   "bandera": "RUS",
+   "pais": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e011x",
+   "desde": 6.05,
+   "hasta": 9.85,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Leopard 2",
+   "en": [
+    36.93,
+    48.584
+   ],
+   "texto": "Leopard 2",
+   "tamano": 11,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e011y",
+   "desde": 8.8,
+   "hasta": 12.6,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Bradley",
+   "en": [
+    37.654,
+    48.941
+   ],
+   "texto": "Bradley",
+   "tamano": 11,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e011z",
+   "desde": 7.6,
+   "hasta": 11.5,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "T-90M",
+   "en": [
+    37.587,
+    48.197
+   ],
+   "texto": "T-90M",
+   "tamano": 11,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e0120",
+   "desde": 12,
+   "hasta": 17,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "HIMARS M142",
+   "en": [
+    37.062,
+    48.759
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "himars",
+   "fondo": "color",
+   "tamano": 1.2,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 135,
+   "bandera": "UKR",
+   "pais": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e0121",
+   "desde": 12.3,
+   "hasta": 17,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "2S22 Bohdana (obús sobre ruedas)",
+   "en": [
+    37.545,
+    48.716
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "bohdana",
+   "fondo": "color",
+   "tamano": 1.23,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 135,
+   "bandera": "UKR",
+   "pais": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e0122",
+   "desde": 12.6,
+   "hasta": 17,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "TOS-1A Solntsepyok (lanzacohetes termobárico)",
+   "en": [
+    38.019,
+    48.54
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "tos-1a",
+   "fondo": "color",
+   "tamano": 1.2,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 315,
+   "bandera": "RUS",
+   "pais": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e0123",
+   "desde": 11.55,
+   "hasta": 13.55,
+   "oculto": true,
+   "tipo": "texto",
+   "nombre": "HIMARS",
+   "en": [
+    37.062,
+    48.626
+   ],
+   "texto": "HIMARS",
+   "tamano": 11,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e0124",
+   "desde": 14.3,
+   "hasta": 18.1,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Bohdana",
+   "en": [
+    37.4,
+    48.716
+   ],
+   "texto": "Bohdana",
+   "tamano": 11,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e0125",
+   "desde": 13.2,
+   "hasta": 17,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "TOS-1A",
+   "en": [
+    38.079,
+    48.66
+   ],
+   "texto": "TOS-1A",
+   "tamano": 11,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e0126",
+   "desde": 17.8,
+   "hasta": 22.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Iskander-M (lanzador 9P78-1)",
+   "en": [
+    37.8,
+    48.15
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "iskander",
+   "fondo": "color",
+   "tamano": 1.17,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 300,
+   "bandera": "RUS",
+   "pais": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e0127",
+   "desde": 18,
+   "hasta": 22.5,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     37.796,
+     48.357
+    ],
+    [
+     37.33,
+     48.767
+    ]
+   ],
+   "color": "#E29D64",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": false,
+   "forma": "arco",
+   "trazo": 2.4,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "lancet",
+   "tamanoMovil": 1.65,
+   "paisMovil": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e0128",
+   "desde": 18.6,
+   "hasta": 22.5,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     38.043,
+     48.532
+    ],
+    [
+     37.545,
+     48.716
+    ]
+   ],
+   "color": "#E29D64",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": false,
+   "forma": "arco",
+   "trazo": 2.4,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "lancet",
+   "tamanoMovil": 1.65,
+   "paisMovil": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e0129",
+   "desde": 18.4,
+   "hasta": 22.5,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Iskander",
+   "en": [
+    37.8,
+    47.993
+   ],
+   "texto": "Iskander",
+   "tamano": 11,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e012a",
+   "desde": 18.8,
+   "hasta": 23.6,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Lancet",
+   "en": [
+    37.4,
+    48.82
+   ],
+   "texto": "Lancet",
+   "tamano": 11,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e012b",
+   "desde": 29.2,
+   "hasta": 33.9,
+   "oculto": false,
+   "tipo": "cifra",
+   "nombre": "ocupados al 17-10-2026",
+   "valor": 117,
+   "prefijo": "≈ ",
+   "sufijo": " mil km²",
+   "etiqueta": "ocupados al 17-10-2026",
+   "decimales": 0,
+   "posicion": "centro",
+   "crece": 1.5,
+   "color": "#DD2736",
+   "fundido": 0.4,
+   "cruza": true
+  },
+  {
+   "id": "e012c",
+   "desde": 6.1,
+   "hasta": 10.9,
+   "oculto": false,
+   "tipo": "cifra",
+   "nombre": "de línea de frente (DeepStateMap)",
+   "valor": 1200,
+   "prefijo": "≈ ",
+   "sufijo": " km",
+   "etiqueta": "de línea de frente (DeepStateMap)",
+   "decimales": 0,
+   "posicion": "centro",
+   "crece": 1.5,
+   "color": "#DD2736",
+   "fundido": 0.4,
+   "cruza": true
+  },
+  {
+   "id": "e012d",
+   "desde": 23.6,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 1",
+   "en": [
+    37.185,
+    48.314
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.67,
+   "bandera": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e012d",
+   "desde": 23.72,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 2",
+   "en": [
+    37.32953,
+    48.37222
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.67,
+   "bandera": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e012d",
+   "desde": 23.84,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 3",
+   "en": [
+    37.49607,
+    48.39653
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.67,
+   "bandera": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e012d",
+   "desde": 23.96,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 4",
+   "en": [
+    37.65909,
+    48.42993
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.67,
+   "bandera": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e012d",
+   "desde": 24.08,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 5",
+   "en": [
+    37.79226,
+    48.49487
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.67,
+   "bandera": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e012d",
+   "desde": 24.2,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 6",
+   "en": [
+    37.90853,
+    48.57754
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.67,
+   "bandera": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e012d",
+   "desde": 24.32,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 7",
+   "en": [
+    37.95629,
+    48.6854
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.67,
+   "bandera": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e012d",
+   "desde": 24.44,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 8",
+   "en": [
+    38.01243,
+    48.79155
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.67,
+   "bandera": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e012d",
+   "desde": 24.56,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 9",
+   "en": [
+    38.097,
+    48.889
+   ],
+   "texto": "",
+   "color": "#E29D64",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.67,
+   "bandera": "RUS",
+   "bando": "Rusia y territorio ocupado"
+  },
+  {
+   "id": "e012e",
+   "desde": 24,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 1",
+   "en": [
+    37.021,
+    48.478
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e012e",
+   "desde": 24.12,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 2",
+   "en": [
+    37.15014,
+    48.53314
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e012e",
+   "desde": 24.24,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 3",
+   "en": [
+    37.29296,
+    48.56702
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e012e",
+   "desde": 24.36,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 4",
+   "en": [
+    37.44233,
+    48.5908
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e012e",
+   "desde": 24.48,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 5",
+   "en": [
+    37.58241,
+    48.62497
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e012e",
+   "desde": 24.6,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 6",
+   "en": [
+    37.66226,
+    48.70808
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e012e",
+   "desde": 24.72,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 7",
+   "en": [
+    37.70113,
+    48.80579
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e012e",
+   "desde": 24.84,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 8",
+   "en": [
+    37.75962,
+    48.89908
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e012e",
+   "desde": 24.96,
+   "hasta": 28.5,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Hilera 9",
+   "en": [
+    37.835,
+    48.987
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rumbo": 14.55,
+   "bandera": "UKR",
+   "bando": "Ucrania"
+  },
+  {
+   "id": "e012f",
+   "desde": 28.6,
+   "hasta": 34.4,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    37.56,
+    48.72
+   ],
+   "radioKm": 22,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5
+  },
+  {
+   "id": "e012g",
+   "desde": 28.9,
+   "hasta": 33.3,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Donbás",
+   "en": [
+    38.3,
+    48.2
+   ],
+   "texto": "Donbás",
+   "tamano": 13,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e012h",
+   "desde": 33,
+   "hasta": 36,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Kilómetro a kilómetro",
+   "subtitulo": "",
+   "posicion": "abajo",
+   "fundido": 0.2
+  }
+ ],
+ "narracion": [
+  {
+   "desde": 0,
+   "hasta": 6,
+   "texto": "Ucrania, Rusia y la línea del frente. A mediados de octubre de 2026 la guerra se decide en el este, a lo largo de unos mil trescientos kilómetros de frente."
+  },
+  {
+   "desde": 6,
+   "hasta": 11.5,
+   "texto": "Carros: Leopard 2 y Bradley frente a T-90M. Del lado ucraniano, carros Leopard y vehículos Bradley. Del ruso, los T-90M."
+  },
+  {
+   "desde": 11.5,
+   "hasta": 17,
+   "texto": "Artillería: HIMARS y Bohdana frente a TOS-1A. Detrás de los carros, la artillería: HIMARS y Bohdana contra los lanzacohetes termobáricos TOS-1A."
+  },
+  {
+   "desde": 17,
+   "hasta": 22.5,
+   "texto": "Iskander y drones Lancet. Y de largo alcance, los misiles Iskander y los drones Lancet que persiguen a la artillería."
+  },
+  {
+   "desde": 22.5,
+   "hasta": 28.5,
+   "texto": "La línea de frente, kilómetro a kilómetro. Una línea que se mueve por kilómetros, no por provincias."
+  },
+  {
+   "desde": 28.5,
+   "hasta": 34.5,
+   "texto": "Cierre. Cada pieza de esta guerra se ve en el mapa; ninguna decide sola dónde queda el frente."
+  }
+ ]
+}

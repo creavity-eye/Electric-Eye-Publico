@@ -1,0 +1,1877 @@
+{
+ "version": 1,
+ "esquema": 2,
+ "id": "esc-segunda-guerra-mundial-16x9",
+ "creado": "2026-10-14T03:00:00.000Z",
+ "nombre": "1939–1945 · Horizontal",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "duracion": 44,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es",
+  "archivo": 0.45
+ },
+ "fuente": "Natural Earth · Avances: esquema",
+ "preset": null,
+ "marca": null,
+ "camara": [
+  {
+   "id": "k0",
+   "t": 0,
+   "centro": [
+    15,
+    50
+   ],
+   "zoom": 3.9,
+   "rumbo": -10,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k1",
+   "t": 4.99,
+   "centro": [
+    15,
+    50
+   ],
+   "zoom": 4.125,
+   "rumbo": -13.74,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k2",
+   "t": 5,
+   "centro": [
+    19.5,
+    52
+   ],
+   "zoom": 5.2,
+   "rumbo": 15,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k3",
+   "t": 9.99,
+   "centro": [
+    19.999,
+    52
+   ],
+   "zoom": 5.499,
+   "rumbo": 11.26,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k4",
+   "t": 10,
+   "centro": [
+    2.5,
+    48.5
+   ],
+   "zoom": 5,
+   "rumbo": -15,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k5",
+   "t": 15.99,
+   "centro": [
+    -2.0118,
+    47.40018
+   ],
+   "zoom": 5.06,
+   "rumbo": -16.8,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k6",
+   "t": 16,
+   "centro": [
+    30,
+    53
+   ],
+   "zoom": 4.3,
+   "rumbo": 10,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k7",
+   "t": 21.99,
+   "centro": [
+    30,
+    53
+   ],
+   "zoom": 4.57,
+   "rumbo": 5.51,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k8",
+   "t": 22,
+   "centro": [
+    41.5,
+    47
+   ],
+   "zoom": 4.7,
+   "rumbo": -20,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k9",
+   "t": 27.99,
+   "centro": [
+    41.5,
+    47
+   ],
+   "zoom": 4.88,
+   "rumbo": -15.81,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k10",
+   "t": 28,
+   "centro": [
+    -0.7,
+    49.6
+   ],
+   "zoom": 7,
+   "rumbo": 15,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k11",
+   "t": 33.99,
+   "centro": [
+    -0.7,
+    49.45025
+   ],
+   "zoom": 7.3,
+   "rumbo": 10.51,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k12",
+   "t": 34,
+   "centro": [
+    12.5,
+    51.8
+   ],
+   "zoom": 5.5,
+   "rumbo": -10,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k13",
+   "t": 41,
+   "centro": [
+    12.5,
+    51.8
+   ],
+   "zoom": 5.2,
+   "rumbo": -4.75,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  }
+ ],
+ "elementos": [
+  {
+   "id": "e00hz",
+   "desde": 0.05,
+   "hasta": 4.65,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "1939–1945",
+   "subtitulo": "La guerra que se decidió en el Este",
+   "posicion": "arriba",
+   "fundido": 0.4
+  },
+  {
+   "id": "e00i0",
+   "desde": 0,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "epoca",
+   "nombre": "Época 1938",
+   "anio": 1938,
+   "fundido": 1.4
+  },
+  {
+   "id": "e00i1",
+   "desde": 34.6,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "epoca",
+   "nombre": "Época 1945",
+   "anio": 1945,
+   "fundido": 1.4
+  },
+  {
+   "id": "e00i2",
+   "desde": 4.2,
+   "hasta": 10,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha SEP 1939",
+   "texto": "SEP 1939",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00i3",
+   "desde": 10,
+   "hasta": 16,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha MAY–JUN 1940",
+   "texto": "MAY–JUN 1940",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00i4",
+   "desde": 16,
+   "hasta": 22,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha 22 JUN 1941",
+   "texto": "22 JUN 1941",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00i5",
+   "desde": 22,
+   "hasta": 28,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha NOV 1942",
+   "texto": "NOV 1942",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00i6",
+   "desde": 28,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha 6 JUN 1944",
+   "texto": "6 JUN 1944",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00i7",
+   "desde": 34,
+   "hasta": 41,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha MAY 1945",
+   "texto": "MAY 1945",
+   "fundido": 0.25
+  },
+  {
+   "id": "e00i8",
+   "desde": 1,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "fundido": 0.5
+  },
+  {
+   "id": "e00i9",
+   "desde": 0.8,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Alemania",
+   "iso": "Alemania",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00ia",
+   "desde": 1.4,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Italia",
+   "iso": "Italia",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00ib",
+   "desde": 1.6,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Checoslovaquia",
+   "iso": "Checoslovaquia",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00ic",
+   "desde": 1.9,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Albania",
+   "iso": "Albania",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00id",
+   "desde": 3,
+   "hasta": 16.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "URSS",
+   "iso": "URSS",
+   "color": "#E3A1A3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "URSS (pacto con Alemania)"
+  },
+  {
+   "id": "e00ie",
+   "desde": 3.4,
+   "hasta": 12.4,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Reino Unido",
+   "iso": "Reino Unido",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00if",
+   "desde": 3.6,
+   "hasta": 12.4,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Francia",
+   "iso": "Francia",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00ig",
+   "desde": 12.4,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Reino Unido",
+   "iso": "Reino Unido",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0,
+   "epoca": 1938,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00ih",
+   "desde": 5.4,
+   "hasta": 10,
+   "oculto": false,
+   "tipo": "territorio",
+   "nombre": "Polonia ocupada por Alemania (aprox.)",
+   "iso": "Polonia",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "direccion": 90,
+   "avance": 2,
+   "hasta_fraccion": 1,
+   "fundido": 0.3,
+   "epoca": 1938,
+   "bando": "Eje y territorio que controla",
+   "limite": [
+    [
+     21.85,
+     53.5
+    ],
+    [
+     21.88,
+     53.23
+    ],
+    [
+     21.57,
+     53.08
+    ],
+    [
+     21.4,
+     52.88
+    ],
+    [
+     21.08,
+     52.7
+    ],
+    [
+     21.05,
+     52.52
+    ],
+    [
+     21.46,
+     52.59
+    ],
+    [
+     21.86,
+     52.69
+    ],
+    [
+     22.03,
+     52.7
+    ],
+    [
+     22.66,
+     52.4
+    ],
+    [
+     23.2,
+     52.25
+    ],
+    [
+     23.65,
+     52.08
+    ],
+    [
+     23.6,
+     51.75
+    ],
+    [
+     23.55,
+     51.55
+    ],
+    [
+     23.8,
+     51.17
+    ],
+    [
+     23.9,
+     50.8
+    ],
+    [
+     24.15,
+     50.6
+    ],
+    [
+     24.28,
+     50.48
+    ],
+    [
+     24.23,
+     50.38
+    ],
+    [
+     23.7,
+     50.3
+    ],
+    [
+     23.2,
+     50.15
+    ],
+    [
+     22.85,
+     50
+    ],
+    [
+     22.77,
+     49.78
+    ],
+    [
+     22.5,
+     49.8
+    ],
+    [
+     22.23,
+     49.78
+    ],
+    [
+     22.2,
+     49.56
+    ],
+    [
+     22.33,
+     49.47
+    ],
+    [
+     22.55,
+     49.25
+    ],
+    [
+     22.67,
+     49.02
+    ]
+   ]
+  },
+  {
+   "id": "e00ih-1",
+   "desde": 34,
+   "hasta": 44,
+   "oculto": false,
+   "tipo": "territorio",
+   "nombre": "Polonia ocupada por Alemania (aprox.)",
+   "iso": "Polonia",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "direccion": 90,
+   "avance": 2,
+   "hasta_fraccion": 1,
+   "fundido": 0.3,
+   "epoca": 1938,
+   "bando": "Eje y territorio que controla",
+   "limite": [
+    [
+     21.85,
+     53.5
+    ],
+    [
+     21.88,
+     53.23
+    ],
+    [
+     21.57,
+     53.08
+    ],
+    [
+     21.4,
+     52.88
+    ],
+    [
+     21.08,
+     52.7
+    ],
+    [
+     21.05,
+     52.52
+    ],
+    [
+     21.46,
+     52.59
+    ],
+    [
+     21.86,
+     52.69
+    ],
+    [
+     22.03,
+     52.7
+    ],
+    [
+     22.66,
+     52.4
+    ],
+    [
+     23.2,
+     52.25
+    ],
+    [
+     23.65,
+     52.08
+    ],
+    [
+     23.6,
+     51.75
+    ],
+    [
+     23.55,
+     51.55
+    ],
+    [
+     23.8,
+     51.17
+    ],
+    [
+     23.9,
+     50.8
+    ],
+    [
+     24.15,
+     50.6
+    ],
+    [
+     24.28,
+     50.48
+    ],
+    [
+     24.23,
+     50.38
+    ],
+    [
+     23.7,
+     50.3
+    ],
+    [
+     23.2,
+     50.15
+    ],
+    [
+     22.85,
+     50
+    ],
+    [
+     22.77,
+     49.78
+    ],
+    [
+     22.5,
+     49.8
+    ],
+    [
+     22.23,
+     49.78
+    ],
+    [
+     22.2,
+     49.56
+    ],
+    [
+     22.33,
+     49.47
+    ],
+    [
+     22.55,
+     49.25
+    ],
+    [
+     22.67,
+     49.02
+    ]
+   ]
+  },
+  {
+   "id": "e00ii",
+   "desde": 7.6,
+   "hasta": 16.6,
+   "oculto": false,
+   "tipo": "territorio",
+   "nombre": "Polonia ocupada por la URSS (aprox.)",
+   "iso": "Polonia",
+   "color": "#E3A1A3",
+   "opacidad": 1,
+   "direccion": 270,
+   "avance": 1.6,
+   "hasta_fraccion": 1,
+   "fundido": 0.3,
+   "epoca": 1938,
+   "bando": "URSS (pacto con Alemania)",
+   "limite": [
+    [
+     21.85,
+     53.5
+    ],
+    [
+     21.88,
+     53.23
+    ],
+    [
+     21.57,
+     53.08
+    ],
+    [
+     21.4,
+     52.88
+    ],
+    [
+     21.08,
+     52.7
+    ],
+    [
+     21.05,
+     52.52
+    ],
+    [
+     21.46,
+     52.59
+    ],
+    [
+     21.86,
+     52.69
+    ],
+    [
+     22.03,
+     52.7
+    ],
+    [
+     22.66,
+     52.4
+    ],
+    [
+     23.2,
+     52.25
+    ],
+    [
+     23.65,
+     52.08
+    ],
+    [
+     23.6,
+     51.75
+    ],
+    [
+     23.55,
+     51.55
+    ],
+    [
+     23.8,
+     51.17
+    ],
+    [
+     23.9,
+     50.8
+    ],
+    [
+     24.15,
+     50.6
+    ],
+    [
+     24.28,
+     50.48
+    ],
+    [
+     24.23,
+     50.38
+    ],
+    [
+     23.7,
+     50.3
+    ],
+    [
+     23.2,
+     50.15
+    ],
+    [
+     22.85,
+     50
+    ],
+    [
+     22.77,
+     49.78
+    ],
+    [
+     22.5,
+     49.8
+    ],
+    [
+     22.23,
+     49.78
+    ],
+    [
+     22.2,
+     49.56
+    ],
+    [
+     22.33,
+     49.47
+    ],
+    [
+     22.55,
+     49.25
+    ],
+    [
+     22.67,
+     49.02
+    ]
+   ]
+  },
+  {
+   "id": "e00ij",
+   "desde": 6,
+   "hasta": 10,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Sep. 1939 · reparto aprox.",
+   "en": [
+    19.4,
+    50.2
+   ],
+   "texto": "Sep. 1939 · reparto aprox.",
+   "tamano": 18,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00ik",
+   "desde": 10.4,
+   "hasta": 16,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     5.6,
+     50.1
+    ],
+    [
+     4.95,
+     49.7
+    ],
+    [
+     3.2,
+     49.9
+    ],
+    [
+     1.8,
+     50.15
+    ]
+   ],
+   "color": "#E29D64",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "recta",
+   "trazo": 2.4,
+   "fundido": 0.2,
+   "estilo": "ataque",
+   "anchoKm": 60,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00il",
+   "desde": 12,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "territorio",
+   "nombre": "Francia ocupada (aprox.)",
+   "iso": "Francia",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "direccion": 180,
+   "avance": 2.6,
+   "hasta_fraccion": 0.432,
+   "fundido": 0.3,
+   "epoca": 1938,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00im",
+   "desde": 12.4,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Francia",
+   "iso": "Francia",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Francia de Vichy"
+  },
+  {
+   "id": "e00in",
+   "desde": 10.05,
+   "hasta": 13.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Francia de Vichy",
+   "en": [
+    3,
+    45.6
+   ],
+   "texto": "Francia de Vichy",
+   "tamano": 16,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00io",
+   "desde": 16.4,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "URSS",
+   "iso": "URSS",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "URSS (aliada desde 1941)"
+  },
+  {
+   "id": "e00ip",
+   "desde": 16.45,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Estonia",
+   "iso": "Estonia",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "URSS (aliada desde 1941)"
+  },
+  {
+   "id": "e00iq",
+   "desde": 16.5,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Letonia",
+   "iso": "Letonia",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "URSS (aliada desde 1941)"
+  },
+  {
+   "id": "e00ir",
+   "desde": 16.55,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Lituania",
+   "iso": "Lituania",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "URSS (aliada desde 1941)"
+  },
+  {
+   "id": "e00is",
+   "desde": 16.4,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "territorio",
+   "nombre": "Este de Polonia, soviético desde 1939 (aprox.)",
+   "iso": "Polonia",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "direccion": 270,
+   "avance": 0,
+   "hasta_fraccion": 1,
+   "fundido": 0.3,
+   "epoca": 1938,
+   "bando": "URSS (aliada desde 1941)",
+   "limite": [
+    [
+     21.85,
+     53.5
+    ],
+    [
+     21.88,
+     53.23
+    ],
+    [
+     21.57,
+     53.08
+    ],
+    [
+     21.4,
+     52.88
+    ],
+    [
+     21.08,
+     52.7
+    ],
+    [
+     21.05,
+     52.52
+    ],
+    [
+     21.46,
+     52.59
+    ],
+    [
+     21.86,
+     52.69
+    ],
+    [
+     22.03,
+     52.7
+    ],
+    [
+     22.66,
+     52.4
+    ],
+    [
+     23.2,
+     52.25
+    ],
+    [
+     23.65,
+     52.08
+    ],
+    [
+     23.6,
+     51.75
+    ],
+    [
+     23.55,
+     51.55
+    ],
+    [
+     23.8,
+     51.17
+    ],
+    [
+     23.9,
+     50.8
+    ],
+    [
+     24.15,
+     50.6
+    ],
+    [
+     24.28,
+     50.48
+    ],
+    [
+     24.23,
+     50.38
+    ],
+    [
+     23.7,
+     50.3
+    ],
+    [
+     23.2,
+     50.15
+    ],
+    [
+     22.85,
+     50
+    ],
+    [
+     22.77,
+     49.78
+    ],
+    [
+     22.5,
+     49.8
+    ],
+    [
+     22.23,
+     49.78
+    ],
+    [
+     22.2,
+     49.56
+    ],
+    [
+     22.33,
+     49.47
+    ],
+    [
+     22.55,
+     49.25
+    ],
+    [
+     22.67,
+     49.02
+    ]
+   ]
+  },
+  {
+   "id": "e00it",
+   "desde": 16.6,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Rumania",
+   "iso": "Rumania",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00iu",
+   "desde": 16.7,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Hungría",
+   "iso": "Hungría",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00iv",
+   "desde": 16.8,
+   "hasta": 34.6,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Bulgaria",
+   "iso": "Bulgaria",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1938,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00iw",
+   "desde": 17.2,
+   "hasta": 22,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     21.6,
+     55.6
+    ],
+    [
+     24.5,
+     56.8
+    ],
+    [
+     28.3,
+     58.3
+    ],
+    [
+     30.3,
+     59.93
+    ]
+   ],
+   "color": "#E29D64",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "recta",
+   "trazo": 3,
+   "fundido": 0.2,
+   "estilo": "ataque",
+   "anchoKm": 80,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00ix",
+   "desde": 17.5,
+   "hasta": 22,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     23.7,
+     52.1
+    ],
+    [
+     27.6,
+     53.9
+    ],
+    [
+     32,
+     54.8
+    ],
+    [
+     36.2,
+     55.6
+    ]
+   ],
+   "color": "#E29D64",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "recta",
+   "trazo": 3,
+   "fundido": 0.2,
+   "estilo": "ataque",
+   "anchoKm": 90,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00iy",
+   "desde": 17.8,
+   "hasta": 22,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     23,
+     51
+    ],
+    [
+     26.2,
+     50.6
+    ],
+    [
+     30.3,
+     50.4
+    ]
+   ],
+   "color": "#E29D64",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "recta",
+   "trazo": 3,
+   "fundido": 0.2,
+   "estilo": "ataque",
+   "anchoKm": 80,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00iz",
+   "desde": 22.1,
+   "hasta": 28,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    44.5,
+    48.71
+   ],
+   "radioKm": 45,
+   "color": "#E29D64",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "trama": true,
+   "bando": "Eje y territorio que controla"
+  },
+  {
+   "id": "e00j0",
+   "desde": 22.4,
+   "hasta": 28,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     42.7,
+     49.55
+    ],
+    [
+     43.2,
+     49.1
+    ],
+    [
+     43.55,
+     48.72
+    ]
+   ],
+   "color": "#E3A1A3",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "recta",
+   "trazo": 2.2,
+   "fundido": 0.2,
+   "estilo": "ataque",
+   "anchoKm": 40,
+   "bando": "URSS (pacto con Alemania)"
+  },
+  {
+   "id": "e00j1",
+   "desde": 22.6,
+   "hasta": 28,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     44.6,
+     48
+    ],
+    [
+     44,
+     48.25
+    ],
+    [
+     43.6,
+     48.65
+    ]
+   ],
+   "color": "#E3A1A3",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "recta",
+   "trazo": 2.2,
+   "fundido": 0.2,
+   "estilo": "ataque",
+   "anchoKm": 40,
+   "bando": "URSS (pacto con Alemania)"
+  },
+  {
+   "id": "e00j2",
+   "desde": 22.8,
+   "hasta": 28,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Stalingrado · nov. 1942",
+   "en": [
+    43.4,
+    48.15
+   ],
+   "texto": "Stalingrado · nov. 1942",
+   "tamano": 20,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00j3",
+   "desde": 28.6,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     -0.9,
+     50.62
+    ],
+    [
+     -1.17,
+     49.42
+    ]
+   ],
+   "color": "#4F7DBA",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "arco",
+   "trazo": 2.2,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "barco",
+   "tamanoMovil": 0.8,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00j4",
+   "desde": 28.8,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     -0.9,
+     50.62
+    ],
+    [
+     -0.87,
+     49.37
+    ]
+   ],
+   "color": "#4F7DBA",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "arco",
+   "trazo": 2.2,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "barco",
+   "tamanoMovil": 0.8,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00j5",
+   "desde": 29,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     -0.9,
+     50.62
+    ],
+    [
+     -0.57,
+     49.34
+    ]
+   ],
+   "color": "#4F7DBA",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "arco",
+   "trazo": 2.2,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "barco",
+   "tamanoMovil": 0.8,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00j6",
+   "desde": 29.2,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     -0.9,
+     50.62
+    ],
+    [
+     -0.4,
+     49.33
+    ]
+   ],
+   "color": "#4F7DBA",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "arco",
+   "trazo": 2.2,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "barco",
+   "tamanoMovil": 0.8,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00j7",
+   "desde": 29.4,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     -0.9,
+     50.62
+    ],
+    [
+     -0.28,
+     49.3
+    ]
+   ],
+   "color": "#4F7DBA",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "arco",
+   "trazo": 2.2,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "movil": "barco",
+   "tamanoMovil": 0.8,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00j8",
+   "desde": 30.6,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    -1.17,
+    49.39
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "USA",
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00j9",
+   "desde": 30.75,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    -0.87,
+    49.34
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "USA",
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00ja",
+   "desde": 30.9,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    -0.57,
+    49.31
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "GBR",
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00jb",
+   "desde": 31.05,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    -0.4,
+    49.3
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "CAN",
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00jc",
+   "desde": 31.2,
+   "hasta": 34,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    -0.28,
+    49.27
+   ],
+   "texto": "",
+   "color": "#4F7DBA",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "soldado",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "GBR",
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00jd",
+   "desde": 29.2,
+   "hasta": 33.6,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "6 de junio de 1944",
+   "en": [
+    -0.7,
+    49.95
+   ],
+   "texto": "6 de junio de 1944",
+   "tamano": 20,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00je",
+   "desde": 34.6,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "URSS",
+   "iso": "URSS",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "URSS (aliada desde 1941)"
+  },
+  {
+   "id": "e00jf",
+   "desde": 34.6,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Reino Unido",
+   "iso": "Reino Unido",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00jg",
+   "desde": 34.6,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Francia",
+   "iso": "Francia",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00jh",
+   "desde": 36.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Alemania (zonas de ocupación)",
+   "iso": "Alemania (zonas de ocupación)",
+   "color": "#D2C3B4",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "epoca": 1945,
+   "bando": "Alemania vencida (1945)"
+  },
+  {
+   "id": "e00ji",
+   "desde": 34.8,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     7,
+     51.3
+    ],
+    [
+     9.4,
+     51.9
+    ],
+    [
+     11.6,
+     52.1
+    ]
+   ],
+   "color": "#4F7DBA",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "recta",
+   "trazo": 2.6,
+   "fundido": 0.2,
+   "estilo": "ataque",
+   "anchoKm": 70,
+   "bando": "Aliados occidentales"
+  },
+  {
+   "id": "e00jj",
+   "desde": 35.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     15.6,
+     52.4
+    ],
+    [
+     14.6,
+     52.5
+    ],
+    [
+     13.6,
+     52.52
+    ]
+   ],
+   "color": "#9E1B32",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": true,
+   "forma": "recta",
+   "trazo": 2.2,
+   "fundido": 0.2,
+   "estilo": "ataque",
+   "anchoKm": 70,
+   "bando": "URSS (aliada desde 1941)"
+  },
+  {
+   "id": "e00jk",
+   "desde": 38,
+   "hasta": 42.9,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "8 de mayo de 1945",
+   "subtitulo": "Fin en Europa",
+   "posicion": "abajo",
+   "fundido": 0.4
+  }
+ ],
+ "narracion": [
+  {
+   "desde": 0,
+   "hasta": 5,
+   "texto": "El Eje en 1939. Septiembre de 1939."
+  },
+  {
+   "desde": 5,
+   "hasta": 10,
+   "texto": "Polonia, repartida. Alemania invade Polonia. Dos semanas y media después entra la URSS por el este."
+  },
+  {
+   "desde": 10,
+   "hasta": 16,
+   "texto": "Francia cae en seis semanas (1940). En 1940, Francia cae en seis semanas."
+  },
+  {
+   "desde": 16,
+   "hasta": 22,
+   "texto": "Barbarroja: 22 de junio de 1941. En junio de 1941, Hitler ataca a la Unión Soviética con tres grupos de ejércitos."
+  },
+  {
+   "desde": 22,
+   "hasta": 28,
+   "texto": "Stalingrado: el cerco (noviembre de 1942). En Stalingrado, el Ejército Rojo cierra la tenaza sobre el Sexto Ejército."
+  },
+  {
+   "desde": 28,
+   "hasta": 34,
+   "texto": "Normandía, 6 de junio de 1944. El 6 de junio de 1944, los aliados desembarcan en Normandía."
+  },
+  {
+   "desde": 34,
+   "hasta": 41,
+   "texto": "Primavera de 1945: dos ejércitos hacia Berlín. En la primavera de 1945, dos ejércitos avanzan hacia Berlín. El 8 de mayo, Alemania se rinde."
+  }
+ ]
+}

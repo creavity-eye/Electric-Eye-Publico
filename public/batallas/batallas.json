@@ -1,0 +1,3513 @@
+{
+ "_comentario": "Batallas de la pestaña Historia y de la herramienta batalla_historica (servidor/batallas.mjs). Posiciones de las piezas: desplazamientos en grados desde el campo (esquemáticas). Lado A: el ejército del norte del esquema (mira al sur, rumbo 180); B: el del sur. Fuentes de cada cifra en «notas» y en scripts/plantillas/casos.mjs.",
+ "batallas": [
+  {
+   "id": "cannas",
+   "tema": "batallas",
+   "lugar": {"es": "Apulia · Italia", "en": "Apulia · Italy"},
+   "proyecto": "batalla-historica",
+   "nombre": "Cannas",
+   "anioTexto": "216 a. C.",
+   "subtitulo": "Agosto de 216 a. C.",
+   "anio": -216,
+   "periodo": "antiguedad",
+   "ficha": {
+    "es": {
+     "nombre": "Cannas",
+     "anio": "216 a. C.",
+     "bandos": "Cartago contra Roma"
+    },
+    "en": {
+     "nombre": "Cannae",
+     "anio": "216 BC",
+     "bandos": "Carthage vs Rome"
+    }
+   },
+   "maniobra9x16": 0.006,
+   "campo": [
+    16.153,
+    41.296
+   ],
+   "capital": {
+    "nombre": "Roma",
+    "en": [
+     12.48,
+     41.89
+    ]
+   },
+   "gancho": {
+    "centro": [
+     12.5,
+     39
+    ],
+    "zoom": 4.3
+   },
+   "contexto": {
+    "centro": [
+     15.4,
+     41
+    ],
+    "zoom": 6.2,
+    "rotulo": [
+     14.3,
+     39.9
+    ]
+   },
+   "cierre": {
+    "centro": [
+     14.5,
+     40.6
+    ],
+    "zoom": 5.4
+   },
+   "bandos": [
+    {
+     "nombre": "Roma",
+     "color": "#B3362B",
+     "bando": "Roma"
+    },
+    {
+     "nombre": "Cartago",
+     "color": "#2E5E9E",
+     "bando": "Cartago"
+    }
+   ],
+   "A": {
+    "color": "#B3362B",
+    "bando": "Roma"
+   },
+   "B": {
+    "color": "#2E5E9E",
+    "bando": "Cartago"
+   },
+   "pin": {
+    "color": "#B3362B",
+    "bando": "Roma"
+   },
+   "plan": "Cannas (28 s): gancho sobre el Mediterráneo de 216 a. C. con Roma y Cartago y el título; contexto: Aníbal en Italia y el lugar; despliegue de los dos ejércitos con piezas de época; el envolvimiento con flechas antiguas; desenlace con las cifras de Polibio y Livio; cierre.",
+   "fuente": "Polibio III · Livio XXII · historical-basemaps · posiciones esquemáticas",
+   "piezas": [
+    {
+     "modelo": "cohorte-romana",
+     "en": [
+      -0.012,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "cohorte-romana",
+     "en": [
+      0,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "cohorte-romana",
+     "en": [
+      0.012,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "estandarte-spqr",
+     "en": [
+      0,
+      0.014
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 0.9
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      -0.026,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      -0.019,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      0.019,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      0.028,
+      -0.006
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      -0.03,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    }
+   ],
+   "efectivos": {
+    "valor": 86000,
+    "prefijo": "≈ ",
+    "etiqueta": "romanos contra ≈ 50 000 (Polibio)"
+   },
+   "maniobra": {
+    "rutas": [
+     {
+      "lado": "B",
+      "nombre": "Envolvimiento por la derecha",
+      "puntos": [
+       [
+        0.028,
+        -0.004
+       ],
+       [
+        0.034,
+        0.012
+       ],
+       [
+        0.015,
+        0.024
+       ]
+      ],
+      "desde": 14.1
+     },
+     {
+      "lado": "B",
+      "nombre": "Envolvimiento por la izquierda",
+      "puntos": [
+       [
+        -0.03,
+        -0.006
+       ],
+       [
+        -0.036,
+        0.01
+       ],
+       [
+        -0.016,
+        0.024
+       ]
+      ],
+      "desde": 14.3
+     }
+    ],
+    "texto": "Envolvimiento"
+   },
+   "bajas": {
+    "valor": 70000,
+    "prefijo": "≈ ",
+    "etiqueta": "muertos romanos · Livio: 48 000"
+   },
+   "notaBajas": "≈ 5 700 de Aníbal",
+   "final": {
+    "texto": "Un ejército, rodeado",
+    "subtitulo": "En un solo día"
+   },
+   "lugar": {
+    "qid": "Q179591",
+    "wikidata": [
+     16.1325,
+     41.30639
+    ],
+    "difKm": 2.1,
+    "suelo": {
+     "img": "batallas/lugar/cannas.webp",
+     "limites": [
+      15.853,
+      41.136,
+      16.453,
+      41.596
+     ],
+     "clases": {
+      "10": 0.207,
+      "20": 0.02,
+      "30": 0.067,
+      "40": 0.228,
+      "60": 0.003,
+      "80": 0.465,
+      "90": 0.009
+     }
+    },
+    "rotulos": [
+     {
+      "clase": "rio",
+      "es": "Río Áufido (Ofanto)",
+      "en": "Aufidus River (Ofanto)",
+      "lonlat": [
+       16.18281,
+       41.32619
+      ],
+      "km": 4.2,
+      "fuente": "OpenStreetMap relation/10102",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "mar",
+      "es": "Mar Adriático",
+      "en": "Adriatic Sea",
+      "lonlat": [
+       16.265,
+       41.375
+      ],
+      "km": 12.8,
+      "fuente": "Natural Earth",
+      "tramos": {
+       "16x9": [
+        4,
+        5
+       ],
+       "9x16": []
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Canusium (Canosa)",
+      "en": "Canusium (Canosa)",
+      "lonlat": [
+       16.06747,
+       41.21963
+      ],
+      "km": 11.1,
+      "fuente": "OpenStreetMap relation/41121",
+      "tramos": {
+       "16x9": [],
+       "9x16": []
+      },
+      "visible": false
+     },
+     {
+      "clase": "pueblo",
+      "es": "Barletta",
+      "en": "Barletta",
+      "lonlat": [
+       16.28687,
+       41.3215
+      ],
+      "km": 11.5,
+      "fuente": "OpenStreetMap relation/41200",
+      "tramos": {
+       "16x9": [],
+       "9x16": []
+      },
+      "visible": false
+     },
+     {
+      "clase": "colina",
+      "es": "Colina de Cannas",
+      "en": "Cannae hill",
+      "lonlat": [
+       16.15128,
+       41.29661
+      ],
+      "km": 0.2,
+      "fuente": "OpenStreetMap node/3702603337",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        3
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     }
+    ],
+    "fuentes": "Lugar: Wikidata Q179591 (P625); suelo: ESA WorldCover 2021 (CC BY 4.0, cobertura actual); ríos y lugares: OpenStreetMap (ODbL); mar: Natural Earth."
+   }
+  },
+  {
+   "id": "gaugamela",
+   "tema": "batallas",
+   "lugar": {"es": "Mesopotamia · Irak", "en": "Mesopotamia · Iraq"},
+   "nombre": "Gaugamela",
+   "anioTexto": "331 a. C.",
+   "subtitulo": "Octubre de 331 a. C.",
+   "anio": -331,
+   "fronteras": -400,
+   "sube": 0.5,
+   "maniobra9x16": 0.008,
+   "periodo": "antiguedad",
+   "ficha": {
+    "es": {
+     "nombre": "Gaugamela",
+     "anio": "331 a. C.",
+     "bandos": "Macedonia contra Persia"
+    },
+    "en": {
+     "nombre": "Gaugamela",
+     "anio": "331 BC",
+     "bandos": "Macedon vs the Achaemenid Empire"
+    }
+   },
+   "formacion9x16": [
+    1,
+    1.55
+   ],
+   "desenlace9x16": {
+    "zoom": 0.2,
+    "sube": 0.03,
+    "notaEnCifra": "Alejandro ≈ 100"
+   },
+   "campo": [
+    43.44,
+    36.56
+   ],
+   "capital": {
+    "nombre": "Babilonia",
+    "en": [
+     44.4209,
+     32.5422
+    ]
+   },
+   "gancho": {
+    "centro": [
+     31.5,
+     37
+    ],
+    "zoom": 4
+   },
+   "contexto": {
+    "centro": [
+     43.9,
+     34.6
+    ],
+    "zoom": 5,
+    "rotulo": [
+     42.4,
+     34.4
+    ],
+    "rotulo9x16": [
+     44.75,
+     34.3
+    ]
+   },
+   "gancho9x16": {
+    "lon": 27.5,
+    "zoom": 0.2
+   },
+   "contexto9x16": {
+    "zoom": 1.1,
+    "lat": 34.6,
+    "trazo": 1.2
+   },
+   "cierre": {
+    "centro": [
+     41.5,
+     35
+    ],
+    "zoom": 5
+   },
+   "bandos": [
+    {
+     "nombre": "Imperio aqueménida",
+     "color": "#B3362B",
+     "bando": "Persia"
+    },
+    {
+     "nombre": "Ciudades griegas",
+     "color": "#2E5E9E",
+     "bando": "Macedonia"
+    }
+   ],
+   "A": {
+    "color": "#B3362B",
+    "bando": "Persia"
+   },
+   "B": {
+    "color": "#2E5E9E",
+    "bando": "Macedonia"
+   },
+   "pin": {
+    "color": "#B3362B",
+    "bando": "Persia"
+   },
+   "plan": "Gaugamela (28 s): gancho sobre Persia y Grecia (fronteras de 400 a. C.) con el título; contexto: el lugar y la distancia desde Babilonia; despliegue: carros, elefantes y caballería persas frente a la falange y los Compañeros; la cuña de Alejandro con flechas antiguas; desenlace con las cifras de Arriano, Diodoro y Curcio; cierre.",
+   "fuente": "Arriano III · Diodoro XVII · Curcio IV · historical-basemaps · posiciones esquemáticas",
+   "piezas": [
+    {
+     "modelo": "carro-falcado",
+     "en": [
+      -0.012,
+      0.002
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "carro-falcado",
+     "en": [
+      0.012,
+      0.002
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "elefante-de-guerra",
+     "en": [
+      0,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "arqueros-antiguos",
+     "en": [
+      -0.012,
+      0.012
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "arqueros-antiguos",
+     "en": [
+      0.012,
+      0.012
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      -0.024,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      0.024,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      -0.01,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      0.01,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      0.024,
+      -0.006
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      -0.022,
+      -0.006
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    }
+   ],
+   "efectivos": {
+    "valor": 47000,
+    "prefijo": "≈ ",
+    "etiqueta": "macedonios · persas: 50 000–250 000"
+   },
+   "maniobra": {
+    "rutas": [
+     {
+      "lado": "B",
+      "nombre": "Alejandro, a la derecha",
+      "puntos": [
+       [
+        0.024,
+        -0.004
+       ],
+       [
+        0.032,
+        0
+       ],
+       [
+        0.028,
+        0.006
+       ]
+      ],
+      "desde": 14.1
+     },
+     {
+      "lado": "B",
+      "nombre": "La cuña, hacia Darío",
+      "puntos": [
+       [
+        0.028,
+        0.006
+       ],
+       [
+        0.016,
+        0.004
+       ],
+       [
+        0.002,
+        0.012
+       ]
+      ],
+      "desde": 14.3
+     }
+    ],
+    "texto": "La cuña"
+   },
+   "bajas": {
+    "valor": 90000,
+    "prefijo": "≈ ",
+    "etiqueta": "persas (Diodoro) · Curcio: 40 000"
+   },
+   "notaBajas": "≈ 100 de Alejandro",
+   "final": {
+    "texto": "Darío huye",
+    "subtitulo": "El Imperio persa, vencido"
+   },
+   "lugar": {
+    "qid": "Q179670",
+    "wikidata": [
+     43.25,
+     36.36
+    ],
+    "difKm": 27.9,
+    "aproximada": true,
+    "nota": {
+     "es": "Ubicación aproximada: el sitio exacto se discute (propuesta habitual: Tel Gomel, al norte de Mosul).",
+     "en": "Approximate location: the exact site is debated (usual proposal: Tel Gomel, north of Mosul)."
+    },
+    "suelo": {
+     "img": "batallas/lugar/gaugamela.webp",
+     "limites": [
+      43.14,
+      36.4,
+      43.74,
+      36.86
+     ],
+     "clases": {
+      "10": 0.03,
+      "20": 0,
+      "30": 0.36,
+      "40": 0.59,
+      "60": 0.02,
+      "80": 0.001
+     }
+    },
+    "rotulos": [
+     {
+      "clase": "sitio",
+      "es": "Tel Gomel",
+      "en": "Tel Gomel",
+      "lonlat": [
+       43.48148,
+       36.59252
+      ],
+      "km": 5.2,
+      "fuente": "OpenStreetMap way/307340253",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "colina",
+      "es": "Monte Maqlub",
+      "en": "Mount Maqlub",
+      "lonlat": [
+       43.42145,
+       36.51316
+      ],
+      "km": 5.4,
+      "fuente": "OpenStreetMap node/2486440752",
+      "tramos": {
+       "16x9": [
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        2,
+        3,
+        4
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "rio",
+      "es": "Río Jázir",
+      "en": "Khazir River",
+      "lonlat": [
+       43.53427,
+       36.56672
+      ],
+      "km": 8.5,
+      "fuente": "OpenStreetMap relation/17682298",
+      "tramos": {
+       "16x9": [
+        5
+       ],
+       "9x16": []
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Gir Faqir",
+      "en": "Gir Faqir",
+      "lonlat": [
+       43.45009,
+       36.58395
+      ],
+      "km": 2.8,
+      "fuente": "OpenStreetMap node/2488232433",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Drishan",
+      "en": "Drishan",
+      "lonlat": [
+       43.49373,
+       36.56096
+      ],
+      "km": 4.8,
+      "fuente": "OpenStreetMap way/307339727",
+      "tramos": {
+       "16x9": [
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        2,
+        3,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Babaw",
+      "en": "Babaw",
+      "lonlat": [
+       43.43787,
+       36.53794
+      ],
+      "km": 2.4,
+      "fuente": "OpenStreetMap way/959081939",
+      "tramos": {
+       "16x9": [
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Baraz",
+      "en": "Baraz",
+      "lonlat": [
+       43.42077,
+       36.54281
+      ],
+      "km": 2.6,
+      "fuente": "OpenStreetMap relation/17973414",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      "visible": true
+     }
+    ],
+    "fuentes": "Lugar: Wikidata Q179670 (P625); suelo: ESA WorldCover 2021 (CC BY 4.0, cobertura actual); ríos y lugares: OpenStreetMap (ODbL); mar: Natural Earth."
+   }
+  },
+  {
+   "id": "hastings",
+   "tema": "batallas",
+   "lugar": {"es": "Inglaterra", "en": "England"},
+   "nombre": "Hastings",
+   "anioTexto": "1066",
+   "subtitulo": "14 de octubre de 1066",
+   "anio": 1066,
+   "fronteras": 1000,
+   "sube": 0.5,
+   "periodo": "medieval",
+   "ficha": {
+    "es": {
+     "nombre": "Hastings",
+     "anio": "1066",
+     "bandos": "Normandos contra anglosajones"
+    },
+    "en": {
+     "nombre": "Hastings",
+     "anio": "1066",
+     "bandos": "Normans vs Anglo-Saxons"
+    }
+   },
+   "campo": [
+    0.486,
+    50.915
+   ],
+   "capital": {
+    "nombre": "Londres",
+    "en": [
+     -0.1276,
+     51.5072
+    ]
+   },
+   "gancho": {
+    "centro": [
+     0.5,
+     50.2
+    ],
+    "zoom": 4.9
+   },
+   "contexto": {
+    "centro": [
+     0.2,
+     51.2
+    ],
+    "zoom": 8.1,
+    "rotulo": [
+     -0.12,
+     51.36
+    ]
+   },
+   "cierre": {
+    "centro": [
+     0.6,
+     50.6
+    ],
+    "zoom": 6.2
+   },
+   "bandos": [
+    {
+     "nombre": "Inglaterra",
+     "color": "#B3362B",
+     "bando": "Inglaterra"
+    },
+    {
+     "nombre": "Reino de Francia",
+     "color": "#2E5E9E",
+     "bando": "Normandos"
+    }
+   ],
+   "A": {
+    "color": "#B3362B",
+    "bando": "Inglaterra"
+   },
+   "B": {
+    "color": "#2E5E9E",
+    "bando": "Normandos"
+   },
+   "pin": {
+    "color": "#B3362B",
+    "bando": "Inglaterra"
+   },
+   "plan": "Hastings (28 s): gancho sobre Inglaterra y Francia (fronteras de 1000) con el título; contexto: el lugar y la distancia desde Londres; despliegue: el muro de escudos de Haroldo en la loma frente a arqueros y caballeros normandos; las huidas fingidas con flechas antiguas; desenlace con las horas de combate y la muerte de Haroldo; cierre.",
+   "fuente": "Crónica anglosajona · Tapiz de Bayeux · efectivos: estimaciones modernas · historical-basemaps · posiciones esquemáticas",
+   "piezas": [
+    {
+     "modelo": "muro-de-escudos",
+     "en": [
+      -0.014,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "muro-de-escudos",
+     "en": [
+      0,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "muro-de-escudos",
+     "en": [
+      0.014,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "arqueros-antiguos",
+     "en": [
+      -0.012,
+      -0.006
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "arqueros-antiguos",
+     "en": [
+      0.012,
+      -0.006
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "caballeros",
+     "en": [
+      -0.026,
+      -0.012
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeros",
+     "en": [
+      0,
+      -0.012
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeros",
+     "en": [
+      0.026,
+      -0.012
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "pendon-medieval",
+     "en": [
+      0.013,
+      -0.013
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 0.9
+    }
+   ],
+   "efectivos": {
+    "valor": 12000,
+    "prefijo": "7.000–",
+    "etiqueta": "normandos · ingleses: 5 000–13 000"
+   },
+   "maniobra": {
+    "rutas": [
+     {
+      "lado": "B",
+      "nombre": "Huida fingida por la izquierda",
+      "puntos": [
+       [
+        -0.026,
+        -0.01
+       ],
+       [
+        -0.02,
+        0.002
+       ],
+       [
+        -0.034,
+        -0.008
+       ]
+      ],
+      "desde": 14.1
+     },
+     {
+      "lado": "B",
+      "nombre": "Huida fingida por la derecha",
+      "puntos": [
+       [
+        0.026,
+        -0.01
+       ],
+       [
+        0.02,
+        0.002
+       ],
+       [
+        0.034,
+        -0.008
+       ]
+      ],
+      "desde": 14.3
+     }
+    ],
+    "texto": "Huida fingida"
+   },
+   "bajas": {
+    "valor": 9,
+    "prefijo": "≈ ",
+    "sufijo": " horas",
+    "etiqueta": "de combate · muere Haroldo II"
+   },
+   "notaBajas": "Bajas: sin cifras fiables",
+   "final": {
+    "texto": "Inglaterra, normanda",
+    "subtitulo": "Guillermo I, rey"
+   },
+   "lugar": {
+    "qid": "Q83224",
+    "wikidata": [
+     0.48778,
+     50.91444
+    ],
+    "difKm": 0.1,
+    "suelo": {
+     "img": "batallas/lugar/hastings.webp",
+     "limites": [
+      0.186,
+      50.755,
+      0.786,
+      51.215
+     ],
+     "clases": {
+      "10": 0.305,
+      "30": 0.396,
+      "40": 0.12,
+      "60": 0.001,
+      "80": 0.178,
+      "90": 0.001
+     }
+    },
+    "rotulos": [
+     {
+      "clase": "sitio",
+      "es": "Abadía de Battle",
+      "en": "Battle Abbey",
+      "lonlat": [
+       0.48606,
+       50.91505
+      ],
+      "km": 0,
+      "fuente": "OpenStreetMap way/271728318",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "colina",
+      "es": "Colina de Telham",
+      "en": "Telham Hill",
+      "lonlat": [
+       0.50065,
+       50.89836
+      ],
+      "km": 2.1,
+      "fuente": "OpenStreetMap node/13167349185",
+      "tramos": {
+       "16x9": [
+        0,
+        2,
+        3
+       ],
+       "9x16": []
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Battle",
+      "en": "Battle",
+      "lonlat": [
+       0.4839,
+       50.91735
+      ],
+      "km": 0.3,
+      "fuente": "OpenStreetMap node/713269",
+      "tramos": {
+       "16x9": [],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Catsfield",
+      "en": "Catsfield",
+      "lonlat": [
+       0.45051,
+       50.8975
+      ],
+      "km": 3.2,
+      "fuente": "OpenStreetMap node/455631184",
+      "tramos": {
+       "16x9": [
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Sedlescombe",
+      "en": "Sedlescombe",
+      "lonlat": [
+       0.53446,
+       50.93319
+      ],
+      "km": 4,
+      "fuente": "OpenStreetMap relation/2848694",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Netherfield",
+      "en": "Netherfield",
+      "lonlat": [
+       0.43199,
+       50.94308
+      ],
+      "km": 4.9,
+      "fuente": "OpenStreetMap node/317656450",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        4,
+        5
+       ],
+       "9x16": [
+        4,
+        5
+       ]
+      },
+      "visible": true
+     }
+    ],
+    "fuentes": "Lugar: Wikidata Q83224 (P625); suelo: ESA WorldCover 2021 (CC BY 4.0, cobertura actual); ríos y lugares: OpenStreetMap (ODbL); mar: Natural Earth."
+   }
+  },
+  {
+   "id": "waterloo",
+   "tema": "batallas",
+   "lugar": {"es": "Bélgica", "en": "Belgium"},
+   "nombre": "Waterloo",
+   "anioTexto": "1815",
+   "subtitulo": "18 de junio de 1815",
+   "anio": 1815,
+   "maniobra9x16": 0.008,
+   "formacion9x16": [
+    1,
+    1
+   ],
+   "periodo": "moderna",
+   "ficha": {
+    "es": {
+     "nombre": "Waterloo",
+     "anio": "1815",
+     "bandos": "Francia contra la Séptima Coalición"
+    },
+    "en": {
+     "nombre": "Waterloo",
+     "anio": "1815",
+     "bandos": "France vs the Seventh Coalition"
+    }
+   },
+   "campo": [
+    4.4048,
+    50.6784
+   ],
+   "capital": {
+    "nombre": "Bruselas",
+    "en": [
+     4.3517,
+     50.8467
+    ]
+   },
+   "gancho": {
+    "centro": [
+     4,
+     49.6
+    ],
+    "zoom": 4.9
+   },
+   "contexto": {
+    "centro": [
+     4.37,
+     50.75
+    ],
+    "zoom": 10.8,
+    "rotulo": [
+     4.31,
+     50.81
+    ]
+   },
+   "cierre": {
+    "centro": [
+     4.2,
+     50.3
+    ],
+    "zoom": 6.4
+   },
+   "bandos": [
+    {
+     "nombre": "Francia",
+     "color": "#2E5E9E",
+     "bando": "Francia"
+    },
+    {
+     "nombre": "Reino Unido",
+     "color": "#B3362B",
+     "bando": "Coalición"
+    },
+    {
+     "nombre": "Reino Unido de los Países Bajos",
+     "color": "#B3362B",
+     "bando": "Coalición"
+    },
+    {
+     "nombre": "Prusia",
+     "color": "#B3362B",
+     "bando": "Coalición"
+    }
+   ],
+   "A": {
+    "color": "#B3362B",
+    "bando": "Coalición"
+   },
+   "B": {
+    "color": "#2E5E9E",
+    "bando": "Francia"
+   },
+   "pin": {
+    "color": "#2E5E9E",
+    "bando": "Francia"
+   },
+   "plan": "Waterloo (28 s): gancho sobre Europa en 1815 con Francia y la coalición y el título; contexto: el lugar y la distancia desde Bruselas; despliegue: las líneas de Wellington en la loma frente a las columnas y cañones de Napoleón; la llegada de los prusianos y el ataque de la Guardia con flechas antiguas; desenlace con las bajas; cierre.",
+   "fuente": "Clodfelter (2017) · Barbero (2005) · historical-basemaps (corregido) · posiciones esquemáticas",
+   "piezas": [
+    {
+     "modelo": "infanteria-de-linea",
+     "en": [
+      -0.014,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "infanteria-de-linea",
+     "en": [
+      0,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "infanteria-de-linea",
+     "en": [
+      0.014,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "infanteria-napoleonica",
+     "en": [
+      -0.01,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "infanteria-napoleonica",
+     "en": [
+      0.01,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "coraceros",
+     "en": [
+      -0.026,
+      -0.006
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "canon-de-campana",
+     "en": [
+      -0.018,
+      -0.002
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "canon-de-campana",
+     "en": [
+      0.018,
+      -0.002
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "aguila-napoleonica",
+     "en": [
+      0.013,
+      -0.013
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 0.9
+    },
+    {
+     "modelo": "infanteria-de-linea",
+     "en": [
+      0.04,
+      -0.002
+     ],
+     "lado": "A",
+     "rumbo": 270,
+     "desde": 14.1,
+     "tamano": 1.4
+    }
+   ],
+   "efectivos": {
+    "valor": 73000,
+    "prefijo": "≈ ",
+    "etiqueta": "franceses · Wellington: ≈ 68 000"
+   },
+   "maniobra": {
+    "rutas": [
+     {
+      "lado": "A",
+      "nombre": "Llegan los prusianos",
+      "puntos": [
+       [
+        0.052,
+        0.012
+       ],
+       [
+        0.044,
+        0.002
+       ],
+       [
+        0.03,
+        -0.008
+       ]
+      ],
+      "desde": 14.1
+     },
+     {
+      "lado": "B",
+      "nombre": "Ataque de la Guardia",
+      "puntos": [
+       [
+        0,
+        -0.004
+       ],
+       [
+        -0.004,
+        0
+       ],
+       [
+        -0.002,
+        0.004
+       ]
+      ],
+      "desde": 14.3
+     }
+    ],
+    "texto": "Llega Blücher"
+   },
+   "bajas": {
+    "valor": 25000,
+    "prefijo": "≈ ",
+    "etiqueta": "bajas francesas · aliadas: ≈ 24 000"
+   },
+   "notaBajas": "+ ≈ 8 000 prisioneros",
+   "final": {
+    "texto": "Napoleón, vencido",
+    "subtitulo": "Abdica el 22 de junio"
+   },
+   "lugar": {
+    "qid": "Q48314",
+    "wikidata": [
+     4.41222,
+     50.67806
+    ],
+    "difKm": 0.5,
+    "suelo": {
+     "img": "batallas/lugar/waterloo.webp",
+     "limites": [
+      4.1048,
+      50.5184,
+      4.7048,
+      50.9784
+     ],
+     "clases": {
+      "10": 0.452,
+      "30": 0.191,
+      "40": 0.355,
+      "60": 0,
+      "80": 0.002,
+      "90": 0
+     }
+    },
+    "rotulos": [
+     {
+      "clase": "sitio",
+      "es": "Hougoumont",
+      "en": "Hougoumont",
+      "lonlat": [
+       4.39593,
+       50.67114
+      ],
+      "km": 1,
+      "fuente": "OpenStreetMap way/364359988",
+      "tramos": {
+       "16x9": [],
+       "9x16": []
+      },
+      "visible": false
+     },
+     {
+      "clase": "pueblo",
+      "es": "Mont-Saint-Jean",
+      "en": "Mont-Saint-Jean",
+      "lonlat": [
+       4.40738,
+       50.6895
+      ],
+      "km": 1.2,
+      "fuente": "OpenStreetMap node/9052942367",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Plancenoit",
+      "en": "Plancenoit",
+      "lonlat": [
+       4.42993,
+       50.65994
+      ],
+      "km": 2.7,
+      "fuente": "OpenStreetMap node/409480654",
+      "tramos": {
+       "16x9": [
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "sitio",
+      "es": "La Belle Alliance",
+      "en": "La Belle Alliance",
+      "lonlat": [
+       4.41351,
+       50.66841
+      ],
+      "km": 1.3,
+      "fuente": "OpenStreetMap way/425515585",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        3
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Waterloo",
+      "en": "Waterloo",
+      "lonlat": [
+       4.40843,
+       50.70329
+      ],
+      "km": 2.8,
+      "fuente": "OpenStreetMap relation/17099832",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Braine-l'Alleud",
+      "en": "Braine-l'Alleud",
+      "lonlat": [
+       4.36927,
+       50.68287
+      ],
+      "km": 2.6,
+      "fuente": "OpenStreetMap relation/216218",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Lasne",
+      "en": "Lasne",
+      "lonlat": [
+       4.48442,
+       50.686
+      ],
+      "km": 5.7,
+      "fuente": "OpenStreetMap relation/193156",
+      "tramos": {
+       "16x9": [
+        4,
+        5
+       ],
+       "9x16": [
+        3,
+        5
+       ]
+      },
+      "visible": true
+     }
+    ],
+    "fuentes": "Lugar: Wikidata Q48314 (P625); suelo: ESA WorldCover 2021 (CC BY 4.0, cobertura actual); ríos y lugares: OpenStreetMap (ODbL); mar: Natural Earth."
+   }
+  },
+  {
+   "id": "maraton",
+   "tema": "batallas",
+   "lugar": {"es": "Ática · Grecia", "en": "Attica · Greece"},
+   "nombre": "Maratón",
+   "anioTexto": "490 a. C.",
+   "subtitulo": "Septiembre de 490 a. C.",
+   "anio": -490,
+   "fronteras": -500,
+   "periodo": "antiguedad",
+   "ficha": {
+    "es": {
+     "nombre": "Maratón",
+     "anio": "490 a. C.",
+     "bandos": "Atenas contra Persia"
+    },
+    "en": {
+     "nombre": "Marathon",
+     "anio": "490 BC",
+     "bandos": "Athens vs the Achaemenid Empire"
+    }
+   },
+   "notas": "Heródoto VI 102–117 (192 atenienses y 6 400 persas muertos, siete naves apresadas); 10 000–11 000 atenienses y plateos (Cornelio Nepote, Pausanias); persas: ≈ 25 000 infantes, estimación moderna (Wikipedia, «Battle of Marathon», 26-10-2026). Lugar: el túmulo (Soros), 38°07′05″ N 23°58′42″ E. Fecha tradicional: 12 de septiembre.",
+   "campo": [
+    23.9783,
+    38.1181
+   ],
+   "capital": {
+    "nombre": "Atenas",
+    "en": [
+     23.7275,
+     37.9838
+    ]
+   },
+   "gancho": {
+    "centro": [
+     31,
+     37
+    ],
+    "zoom": 4
+   },
+   "contexto": {
+    "centro": [
+     23.86,
+     38.05
+    ],
+    "zoom": 9.2,
+    "rotulo": [
+     23.92,
+     37.99
+    ]
+   },
+   "cierre": {
+    "centro": [
+     24.3,
+     38.2
+    ],
+    "zoom": 6.4
+   },
+   "bandos": [
+    {
+     "nombre": "Imperio aqueménida",
+     "color": "#B3362B",
+     "bando": "Persia"
+    },
+    {
+     "nombre": "Ciudades griegas",
+     "color": "#2E5E9E",
+     "bando": "Atenas"
+    }
+   ],
+   "A": {
+    "color": "#B3362B",
+    "bando": "Persia"
+   },
+   "B": {
+    "color": "#2E5E9E",
+    "bando": "Atenas"
+   },
+   "pin": {
+    "color": "#2E5E9E",
+    "bando": "Atenas"
+   },
+   "plan": "Maratón (28 s): gancho sobre Grecia y el Imperio persa (fronteras de 500 a. C.) con el título; contexto: la llanura y la distancia desde Atenas; despliegue: la infantería y los arqueros persas frente a la falange ateniense, con el centro débil y las alas fuertes; las alas cierran con flechas antiguas; desenlace con las cifras de Heródoto; cierre.",
+   "fuente": "Heródoto VI · Cornelio Nepote · persas: estimación moderna · historical-basemaps · posiciones esquemáticas",
+   "piezas": [
+    {
+     "modelo": "arqueros-antiguos",
+     "en": [
+      -0.018,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "arqueros-antiguos",
+     "en": [
+      -0.006,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "arqueros-antiguos",
+     "en": [
+      0.006,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "arqueros-antiguos",
+     "en": [
+      0.018,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "arqueros-antiguos",
+     "en": [
+      0,
+      0.014
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      0,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.1
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      -0.02,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      0.02,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      -0.02,
+      -0.016
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      0.02,
+      -0.016
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    }
+   ],
+   "efectivos": {
+    "valor": 10000,
+    "prefijo": "≈ ",
+    "etiqueta": "atenienses y plateos · persas: ≈ 25 000"
+   },
+   "maniobra": {
+    "rutas": [
+     {
+      "lado": "B",
+      "nombre": "Las alas cierran por la derecha",
+      "puntos": [
+       [
+        0.02,
+        -0.006
+       ],
+       [
+        0.03,
+        0.006
+       ],
+       [
+        0.014,
+        0.016
+       ]
+      ],
+      "desde": 14.1
+     },
+     {
+      "lado": "B",
+      "nombre": "Las alas cierran por la izquierda",
+      "puntos": [
+       [
+        -0.02,
+        -0.006
+       ],
+       [
+        -0.03,
+        0.006
+       ],
+       [
+        -0.014,
+        0.016
+       ]
+      ],
+      "desde": 14.3
+     }
+    ],
+    "texto": "Las alas cierran"
+   },
+   "bajas": {
+    "valor": 6400,
+    "prefijo": "",
+    "etiqueta": "muertos persas (Heródoto) · atenienses: 192"
+   },
+   "notaBajas": "7 naves persas apresadas",
+   "final": {
+    "texto": "Atenas resiste",
+    "subtitulo": "Persia vuelve a Asia"
+   },
+   "sube": 0.5,
+   "maniobra9x16": 0.006,
+   "lugar": {
+    "qid": "Q31900",
+    "wikidata": [
+     23.97833,
+     38.11806
+    ],
+    "difKm": 0,
+    "suelo": {
+     "img": "batallas/lugar/maraton.webp",
+     "limites": [
+      23.6783,
+      37.9581,
+      24.2783,
+      38.4181
+     ],
+     "clases": {
+      "10": 0.346,
+      "20": 0.112,
+      "30": 0.128,
+      "40": 0.014,
+      "60": 0.001,
+      "80": 0.397,
+      "90": 0.003
+     }
+    },
+    "rotulos": [
+     {
+      "clase": "mar",
+      "es": "Bahía de Maratón",
+      "en": "Bay of Marathon",
+      "lonlat": [
+       24.025,
+       38.105
+      ],
+      "km": 4.3,
+      "fuente": "OpenStreetMap node/5796468101",
+      "tramos": {
+       "16x9": [],
+       "9x16": []
+      },
+      "visible": false
+     },
+     {
+      "clase": "marisma",
+      "es": "Gran Marisma",
+      "en": "Great Marsh",
+      "lonlat": [
+       24.03387,
+       38.15719
+      ],
+      "km": 6.5,
+      "fuente": "OpenStreetMap way/115133005",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "colina",
+      "es": "Monte Agrieliki",
+      "en": "Mount Agrieliki",
+      "lonlat": [
+       23.94896,
+       38.10532
+      ],
+      "km": 2.9,
+      "fuente": "OpenStreetMap node/1178935731",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "rio",
+      "es": "Torrente Caradro",
+      "en": "Charadra stream",
+      "lonlat": [
+       23.9057,
+       38.16695
+      ],
+      "km": 8.3,
+      "fuente": "OpenStreetMap way/115491144",
+      "tramos": {
+       "16x9": [
+        4,
+        5
+       ],
+       "9x16": [
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Maratón",
+      "en": "Marathon",
+      "lonlat": [
+       23.96209,
+       38.15327
+      ],
+      "km": 4.1,
+      "fuente": "OpenStreetMap node/1855562711",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     }
+    ],
+    "fuentes": "Lugar: Wikidata Q31900 (P625); suelo: ESA WorldCover 2021 (CC BY 4.0, cobertura actual); ríos y lugares: OpenStreetMap (ODbL); mar: Natural Earth."
+   }
+  },
+  {
+   "id": "zama",
+   "tema": "batallas",
+   "lugar": {"es": "Túnez · África", "en": "Tunisia · Africa"},
+   "nombre": "Zama",
+   "anioTexto": "202 a. C.",
+   "subtitulo": "202 a. C.",
+   "anio": -202,
+   "fronteras": -200,
+   "periodo": "antiguedad",
+   "ficha": {
+    "es": {
+     "nombre": "Zama",
+     "anio": "202 a. C.",
+     "bandos": "Roma contra Cartago"
+    },
+    "en": {
+     "nombre": "Zama",
+     "anio": "202 BC",
+     "bandos": "Rome vs Carthage"
+    }
+   },
+   "notas": "Polibio XV 9–14; Livio XXX 29–35. Efectivos: Roma ≈ 29 000–30 000 (6 100 jinetes); Cartago ≈ 40 000 (4 000 jinetes, 80 elefantes); muertos cartagineses 20 000 y 20 000 prisioneros; romanos, al menos 1 500 (Wikipedia, «Battle of Zama», 26-10-2026). Lugar: se discute; 36°17′56″ N 9°26′57″ E.",
+   "campo": [
+    9.449,
+    36.299
+   ],
+   "capital": {
+    "nombre": "Cartago",
+    "en": [
+     10.323,
+     36.853
+    ]
+   },
+   "gancho": {
+    "centro": [
+     12,
+     38.5
+    ],
+    "zoom": 4.3
+   },
+   "contexto": {
+    "centro": [
+     9.9,
+     36.6
+    ],
+    "zoom": 7.6,
+    "rotulo": [
+     10.05,
+     36.45
+    ],
+    "rotulo9x16": [
+     9.75,
+     36.85
+    ]
+   },
+   "cierre": {
+    "centro": [
+     10.2,
+     37
+    ],
+    "zoom": 5.8
+   },
+   "bandos": [
+    {
+     "nombre": "Cartago",
+     "color": "#2E5E9E",
+     "bando": "Cartago"
+    },
+    {
+     "nombre": "Roma",
+     "color": "#B3362B",
+     "bando": "Roma"
+    }
+   ],
+   "A": {
+    "color": "#2E5E9E",
+    "bando": "Cartago"
+   },
+   "B": {
+    "color": "#B3362B",
+    "bando": "Roma"
+   },
+   "pin": {
+    "color": "#2E5E9E",
+    "bando": "Cartago"
+   },
+   "plan": "Zama (28 s): gancho sobre el Mediterráneo de 202 a. C. con Roma y Cartago y el título; contexto: el lugar y la distancia desde Cartago; despliegue: los elefantes y la infantería de Aníbal frente a los manípulos de Escipión; los pasillos para los elefantes y la vuelta de la caballería con flechas antiguas; desenlace con las cifras de Polibio; cierre.",
+   "fuente": "Polibio XV · Livio XXX · historical-basemaps · posiciones esquemáticas",
+   "piezas": [
+    {
+     "modelo": "elefante-de-guerra",
+     "en": [
+      -0.012,
+      0.002
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "elefante-de-guerra",
+     "en": [
+      0.012,
+      0.002
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      -0.012,
+      0.009
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      0,
+      0.009
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "falange-hoplita",
+     "en": [
+      0.012,
+      0.009
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      -0.026,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      0.026,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "cohorte-romana",
+     "en": [
+      -0.012,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "cohorte-romana",
+     "en": [
+      0,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "cohorte-romana",
+     "en": [
+      0.012,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "estandarte-spqr",
+     "en": [
+      0,
+      -0.016
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 0.9
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      -0.026,
+      -0.006
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeria-antigua",
+     "en": [
+      0.026,
+      -0.006
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    }
+   ],
+   "efectivos": {
+    "valor": 40000,
+    "prefijo": "≈ ",
+    "etiqueta": "cartagineses · romanos: ≈ 29 000–30 000"
+   },
+   "maniobra": {
+    "rutas": [
+     {
+      "lado": "A",
+      "nombre": "Los elefantes, por los pasillos",
+      "puntos": [
+       [
+        0.012,
+        0.002
+       ],
+       [
+        0.006,
+        -0.006
+       ],
+       [
+        0.006,
+        -0.016
+       ]
+      ],
+      "desde": 14.1
+     },
+     {
+      "lado": "B",
+      "nombre": "Vuelve la caballería romana",
+      "puntos": [
+       [
+        0.03,
+        -0.004
+       ],
+       [
+        0.036,
+        0.012
+       ],
+       [
+        0.014,
+        0.02
+       ]
+      ],
+      "desde": 14.3
+     }
+    ],
+    "texto": "Los pasillos"
+   },
+   "bajas": {
+    "valor": 20000,
+    "prefijo": "",
+    "etiqueta": "muertos cartagineses · + 20 000 prisioneros"
+   },
+   "notaBajas": "≥ 1 500 romanos",
+   "final": {
+    "texto": "Cartago se rinde",
+    "subtitulo": "Roma gana la guerra"
+   },
+   "sube": 0.5,
+   "maniobra9x16": 0.006,
+   "formacion9x16": [
+    0.8,
+    1.5
+   ],
+   "lugar": {
+    "qid": "Q200056",
+    "wikidata": [
+     9.44917,
+     36.29889
+    ],
+    "difKm": 0,
+    "aproximada": true,
+    "nota": {
+     "es": "Ubicación aproximada: el sitio exacto se discute (entre Siliana y Zama Regia, Túnez).",
+     "en": "Approximate location: the exact site is debated (between Siliana and Zama Regia, Tunisia)."
+    },
+    "suelo": {
+     "img": "batallas/lugar/zama.webp",
+     "limites": [
+      9.149,
+      36.139,
+      9.749,
+      36.599
+     ],
+     "clases": {
+      "10": 0.135,
+      "20": 0.034,
+      "30": 0.176,
+      "40": 0.647,
+      "60": 0.006,
+      "80": 0.002
+     }
+    },
+    "rotulos": [
+     {
+      "clase": "rio",
+      "es": "Uadi Siliana",
+      "en": "Siliana River",
+      "lonlat": [
+       9.41699,
+       36.33964
+      ],
+      "km": 5.3,
+      "fuente": "OpenStreetMap way/190960850",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "rio",
+      "es": "Uadi Rmil",
+      "en": "Rmil River",
+      "lonlat": [
+       9.50749,
+       36.3211
+      ],
+      "km": 5.8,
+      "fuente": "OpenStreetMap way/310439032",
+      "tramos": {
+       "16x9": [
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Mosrata",
+      "en": "Mosrata",
+      "lonlat": [
+       9.45601,
+       36.30812
+      ],
+      "km": 1.2,
+      "fuente": "OpenStreetMap node/7867290325",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        3
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "El Frachich",
+      "en": "El Frachich",
+      "lonlat": [
+       9.41325,
+       36.32542
+      ],
+      "km": 4.3,
+      "fuente": "OpenStreetMap node/7867290327",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "El Ayaida",
+      "en": "El Ayaida",
+      "lonlat": [
+       9.39242,
+       36.32864
+      ],
+      "km": 6,
+      "fuente": "OpenStreetMap node/7862602244",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        4,
+        5
+       ],
+       "9x16": [
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Batn Ezrayib",
+      "en": "Batn Ezrayib",
+      "lonlat": [
+       9.44719,
+       36.2566
+      ],
+      "km": 4.7,
+      "fuente": "OpenStreetMap node/7867290324",
+      "tramos": {
+       "16x9": [
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     }
+    ],
+    "fuentes": "Lugar: Wikidata Q200056 (P625); suelo: ESA WorldCover 2021 (CC BY 4.0, cobertura actual); ríos y lugares: OpenStreetMap (ODbL); mar: Natural Earth."
+   }
+  },
+  {
+   "id": "azincourt",
+   "tema": "batallas",
+   "lugar": {"es": "Norte de Francia", "en": "Northern France"},
+   "nombre": "Azincourt",
+   "anioTexto": "1415",
+   "subtitulo": "25 de octubre de 1415",
+   "anio": 1415,
+   "fronteras": 1400,
+   "periodo": "medieval",
+   "ficha": {
+    "es": {
+     "nombre": "Azincourt",
+     "anio": "1415",
+     "bandos": "Inglaterra contra Francia"
+    },
+    "en": {
+     "nombre": "Agincourt",
+     "anio": "1415",
+     "bandos": "England vs France"
+    }
+   },
+   "notas": "Ingleses 6 000–8 100 (Mortimer 2009), unos 5/6 arqueros; franceses 14 000–15 000 (Rogers 2008); muertos franceses ≈ 6 000 (Curry 2006, Sumption 2015), 700–2 200 prisioneros (Barker 2015); ingleses, hasta 600 (Curry 2000). Wikipedia, «Battle of Agincourt», 26-10-2026. Lugar: 50°27′49″ N 2°08′30″ E. Enrique V marchaba de Harfleur a Calais.",
+   "campo": [
+    2.1417,
+    50.4636
+   ],
+   "capital": {
+    "nombre": "Harfleur",
+    "en": [
+     0.1983,
+     49.5083
+    ]
+   },
+   "gancho": {
+    "centro": [
+     0.5,
+     49.8
+    ],
+    "zoom": 5
+   },
+   "contexto": {
+    "centro": [
+     1.2,
+     50
+    ],
+    "zoom": 7.2,
+    "rotulo": [
+     1,
+     49.84
+    ]
+   },
+   "cierre": {
+    "centro": [
+     1.5,
+     50.2
+    ],
+    "zoom": 6.2
+   },
+   "bandos": [
+    {
+     "nombre": "Francia",
+     "color": "#2E5E9E",
+     "bando": "Francia"
+    },
+    {
+     "nombre": "Territorio inglés",
+     "color": "#B3362B",
+     "bando": "Inglaterra"
+    }
+   ],
+   "A": {
+    "color": "#2E5E9E",
+    "bando": "Francia"
+   },
+   "B": {
+    "color": "#B3362B",
+    "bando": "Inglaterra"
+   },
+   "pin": {
+    "color": "#B3362B",
+    "bando": "Inglaterra"
+   },
+   "plan": "Azincourt (28 s): gancho sobre Inglaterra y Francia (fronteras de 1400) con el título; contexto: el lugar y la marcha desde Harfleur; despliegue: caballeros franceses frente a los arqueros largos y los hombres de armas de Enrique V; la carga francesa en el barro con flechas antiguas; desenlace con las bajas; cierre.",
+   "fuente": "Curry (2000, 2006) · Sumption (2015) · Rogers (2008) · historical-basemaps · posiciones esquemáticas",
+   "piezas": [
+    {
+     "modelo": "caballeros",
+     "en": [
+      -0.014,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeros",
+     "en": [
+      0,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeros",
+     "en": [
+      0.014,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeros",
+     "en": [
+      -0.028,
+      0.004
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "caballeros",
+     "en": [
+      0.028,
+      0.004
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "pendon-medieval",
+     "en": [
+      0,
+      0.014
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 0.9
+    },
+    {
+     "modelo": "arqueros-largos",
+     "en": [
+      -0.022,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "arqueros-largos",
+     "en": [
+      0.022,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "caballeros",
+     "en": [
+      -0.007,
+      -0.009
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.1
+    },
+    {
+     "modelo": "caballeros",
+     "en": [
+      0.007,
+      -0.009
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.1
+    }
+   ],
+   "efectivos": {
+    "valor": 8100,
+    "prefijo": "6 000–",
+    "etiqueta": "ingleses · franceses: 14 000–15 000"
+   },
+   "maniobra": {
+    "rutas": [
+     {
+      "lado": "A",
+      "nombre": "Carga francesa por la izquierda",
+      "puntos": [
+       [
+        -0.028,
+        0.004
+       ],
+       [
+        -0.026,
+        -0.002
+       ],
+       [
+        -0.02,
+        -0.005
+       ]
+      ],
+      "desde": 14.1
+     },
+     {
+      "lado": "A",
+      "nombre": "Carga francesa por la derecha",
+      "puntos": [
+       [
+        0.028,
+        0.004
+       ],
+       [
+        0.026,
+        -0.002
+       ],
+       [
+        0.02,
+        -0.005
+       ]
+      ],
+      "desde": 14.3
+     }
+    ],
+    "texto": "Barro y flechas"
+   },
+   "bajas": {
+    "valor": 6000,
+    "prefijo": "≈ ",
+    "etiqueta": "muertos franceses · ingleses: hasta 600"
+   },
+   "notaBajas": "700–2 200 prisioneros",
+   "final": {
+    "texto": "Victoria inglesa",
+    "subtitulo": "El día de San Crispín"
+   },
+   "sube": 0.5,
+   "maniobra9x16": 0.004,
+   "formacion9x16": [
+    0.95,
+    1.55
+   ],
+   "lugar": {
+    "qid": "Q188495",
+    "wikidata": [
+     2.14139,
+     50.46333
+    ],
+    "difKm": 0,
+    "suelo": {
+     "img": "batallas/lugar/azincourt.webp",
+     "limites": [
+      1.8417,
+      50.3036,
+      2.4417,
+      50.7636
+     ],
+     "clases": {
+      "10": 0.182,
+      "30": 0.227,
+      "40": 0.59,
+      "60": 0,
+      "80": 0.001,
+      "90": 0
+     }
+    },
+    "rotulos": [
+     {
+      "clase": "pueblo",
+      "es": "Azincourt",
+      "en": "Azincourt",
+      "lonlat": [
+       2.12845,
+       50.46329
+      ],
+      "km": 0.9,
+      "fuente": "OpenStreetMap relation/2917152",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Tramecourt",
+      "en": "Tramecourt",
+      "lonlat": [
+       2.15058,
+       50.46351
+      ],
+      "km": 0.6,
+      "fuente": "OpenStreetMap relation/2787499",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Maisoncelle",
+      "en": "Maisoncelle",
+      "lonlat": [
+       2.14242,
+       50.4473
+      ],
+      "km": 1.8,
+      "fuente": "OpenStreetMap relation/2787498",
+      "tramos": {
+       "16x9": [
+        0,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Ruisseauville",
+      "en": "Ruisseauville",
+      "lonlat": [
+       2.12332,
+       50.48079
+      ],
+      "km": 2.3,
+      "fuente": "OpenStreetMap relation/1206588",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     }
+    ],
+    "fuentes": "Lugar: Wikidata Q188495 (P625); suelo: ESA WorldCover 2021 (CC BY 4.0, cobertura actual); ríos y lugares: OpenStreetMap (ODbL); mar: Natural Earth."
+   }
+  },
+  {
+   "id": "austerlitz",
+   "tema": "batallas",
+   "lugar": {"es": "Moravia · Chequia", "en": "Moravia · Czechia"},
+   "nombre": "Austerlitz",
+   "anioTexto": "1805",
+   "subtitulo": "2 de diciembre de 1805",
+   "anio": 1805,
+   "fronteras": 1800,
+   "periodo": "moderna",
+   "ficha": {
+    "es": {
+     "nombre": "Austerlitz",
+     "anio": "1805",
+     "bandos": "Francia contra Rusia y Austria"
+    },
+    "en": {
+     "nombre": "Austerlitz",
+     "anio": "1805",
+     "bandos": "France vs Russia and Austria"
+    }
+   },
+   "notas": "Franceses 65 000–75 000; aliados 73 000–89 000; bajas francesas 8 569–9 288; aliadas 27 000–36 000 (12 000–20 000 prisioneros; Chandler 1966, Roberts 2014). Wikipedia, «Battle of Austerlitz», 26-10-2026. Lugar: 49°07′41″ N 16°45′45″ E (altos de Pratzen).",
+   "campo": [
+    16.7625,
+    49.128
+   ],
+   "capital": {
+    "nombre": "Viena",
+    "en": [
+     16.3738,
+     48.2082
+    ]
+   },
+   "gancho": {
+    "centro": [
+     14,
+     48.2
+    ],
+    "zoom": 4.9
+   },
+   "contexto": {
+    "centro": [
+     16.55,
+     48.7
+    ],
+    "zoom": 7.6,
+    "rotulo": [
+     16.38,
+     48.62
+    ]
+   },
+   "cierre": {
+    "centro": [
+     16.4,
+     48.8
+    ],
+    "zoom": 6
+   },
+   "bandos": [
+    {
+     "nombre": "Francia",
+     "color": "#2E5E9E",
+     "bando": "Francia"
+    },
+    {
+     "nombre": "Imperio austríaco",
+     "color": "#B3362B",
+     "bando": "Coalición"
+    },
+    {
+     "nombre": "Imperio ruso",
+     "color": "#B3362B",
+     "bando": "Coalición"
+    }
+   ],
+   "A": {
+    "color": "#B3362B",
+    "bando": "Coalición"
+   },
+   "B": {
+    "color": "#2E5E9E",
+    "bando": "Francia"
+   },
+   "pin": {
+    "color": "#2E5E9E",
+    "bando": "Francia"
+   },
+   "plan": "Austerlitz (28 s): gancho sobre Europa en 1805 con Francia, Austria y Rusia y el título; contexto: el lugar y la distancia desde Viena; despliegue: la infantería aliada en los altos de Pratzen frente a las columnas, la caballería y los cañones de Napoleón; los aliados atacan el ala derecha francesa y Soult toma Pratzen, con flechas antiguas; desenlace con las bajas; cierre.",
+   "fuente": "Chandler (1966) · Uffindell (2003) · Roberts (2014) · historical-basemaps · posiciones esquemáticas",
+   "piezas": [
+    {
+     "modelo": "mosqueteros",
+     "en": [
+      -0.014,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "mosqueteros",
+     "en": [
+      0,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "mosqueteros",
+     "en": [
+      0.014,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "coraceros",
+     "en": [
+      -0.028,
+      0.006
+     ],
+     "lado": "A",
+     "rumbo": 180,
+     "desde": 9.1,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "infanteria-napoleonica",
+     "en": [
+      -0.01,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "infanteria-napoleonica",
+     "en": [
+      0.01,
+      -0.008
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.4
+    },
+    {
+     "modelo": "coraceros",
+     "en": [
+      0.026,
+      -0.006
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "canon-de-campana",
+     "en": [
+      -0.02,
+      -0.002
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "canon-de-campana",
+     "en": [
+      0.02,
+      -0.002
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 1.2
+    },
+    {
+     "modelo": "aguila-napoleonica",
+     "en": [
+      0.013,
+      -0.013
+     ],
+     "lado": "B",
+     "rumbo": 0,
+     "desde": 9.3,
+     "tamano": 0.9
+    }
+   ],
+   "efectivos": {
+    "valor": 75000,
+    "prefijo": "65.000–",
+    "etiqueta": "franceses · aliados: 73 000–89 000"
+   },
+   "maniobra": {
+    "rutas": [
+     {
+      "lado": "A",
+      "nombre": "Los aliados atacan el ala derecha",
+      "puntos": [
+       [
+        -0.014,
+        0.004
+       ],
+       [
+        -0.03,
+        -0.004
+       ],
+       [
+        -0.034,
+        -0.012
+       ]
+      ],
+      "desde": 14.1
+     },
+     {
+      "lado": "B",
+      "nombre": "Soult toma Pratzen",
+      "puntos": [
+       [
+        0,
+        -0.006
+       ],
+       [
+        0.002,
+        0.002
+       ],
+       [
+        0,
+        0.012
+       ]
+      ],
+      "desde": 14.3
+     }
+    ],
+    "texto": "Pratzen"
+   },
+   "bajas": {
+    "valor": 36000,
+    "prefijo": "27.000–",
+    "etiqueta": "bajas aliadas · francesas: ≈ 9 000"
+   },
+   "notaBajas": "12 000–20 000 prisioneros",
+   "final": {
+    "texto": "Napoleón triunfa",
+    "subtitulo": "Cae la Tercera Coalición"
+   },
+   "sube": 0.5,
+   "maniobra9x16": 0.004,
+   "formacion9x16": [
+    0.95,
+    1.55
+   ],
+   "lugar": {
+    "qid": "Q134114",
+    "wikidata": [
+     16.7625,
+     49.12806
+    ],
+    "difKm": 0,
+    "suelo": {
+     "img": "batallas/lugar/austerlitz.webp",
+     "limites": [
+      16.4625,
+      48.968,
+      17.0625,
+      49.428
+     ],
+     "clases": {
+      "10": 0.42,
+      "30": 0.087,
+      "40": 0.49,
+      "60": 0.001,
+      "80": 0.002,
+      "90": 0
+     }
+    },
+    "rotulos": [
+     {
+      "clase": "colina",
+      "es": "Meseta de Pratzen",
+      "en": "Pratzen Heights",
+      "lonlat": [
+       16.7652,
+       49.1413
+      ],
+      "km": 1.5,
+      "fuente": "OpenStreetMap relation/442072",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "rio",
+      "es": "Arroyo Goldbach",
+      "en": "Goldbach stream",
+      "lonlat": [
+       16.73765,
+       49.15182
+      ],
+      "km": 3.2,
+      "fuente": "OpenStreetMap relation/7052180",
+      "tramos": {
+       "16x9": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "colina",
+      "es": "Colina del Santon",
+      "en": "Santon hill",
+      "lonlat": [
+       16.76388,
+       49.18854
+      ],
+      "km": 6.7,
+      "fuente": "OpenStreetMap way/174327588",
+      "tramos": {
+       "16x9": [
+        2,
+        3,
+        4,
+        5
+       ],
+       "9x16": [
+        2,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Sokolnice",
+      "en": "Sokolnice",
+      "lonlat": [
+       16.7211,
+       49.11365
+      ],
+      "km": 3.4,
+      "fuente": "OpenStreetMap relation/442015",
+      "tramos": {
+       "16x9": [
+        4,
+        5
+       ],
+       "9x16": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "visible": true
+     },
+     {
+      "clase": "pueblo",
+      "es": "Telnice",
+      "en": "Telnice",
+      "lonlat": [
+       16.71779,
+       49.10192
+      ],
+      "km": 4.4,
+      "fuente": "OpenStreetMap relation/442483",
+      "tramos": {
+       "16x9": [
+        4,
+        5
+       ],
+       "9x16": [
+        2,
+        3,
+        4
+       ]
+      },
+      "visible": true
+     }
+    ],
+    "fuentes": "Lugar: Wikidata Q134114 (P625); suelo: ESA WorldCover 2021 (CC BY 4.0, cobertura actual); ríos y lugares: OpenStreetMap (ODbL); mar: Natural Earth."
+   }
+  }
+ ]
+}

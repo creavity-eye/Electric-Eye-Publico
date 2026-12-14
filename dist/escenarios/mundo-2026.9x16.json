@@ -1,0 +1,1340 @@
+{
+ "version": 1,
+ "esquema": 2,
+ "id": "esc-mundo-2026-9x16",
+ "creado": "2026-10-14T03:00:00.000Z",
+ "nombre": "El mundo en 2026 · Vertical",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "duracion": 37,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": true,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": false,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es"
+ },
+ "fuente": "Natural Earth · Rutas: P. Benden (CC BY 4.0) · Población: GHS-POP 2025 (JRC, CC BY 4.0)",
+ "preset": null,
+ "marca": null,
+ "camara": [
+  {
+   "t": 0,
+   "centro": [
+    40,
+    30
+   ],
+   "zoom": 1.8,
+   "rumbo": -2.25,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "id": "k0"
+  },
+  {
+   "t": 2.99,
+   "centro": [
+    40,
+    30
+   ],
+   "zoom": 1.979,
+   "rumbo": -2.25,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k1"
+  },
+  {
+   "t": 3,
+   "centro": [
+    40,
+    30
+   ],
+   "zoom": 1.98,
+   "rumbo": 17.75,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k2"
+  },
+  {
+   "t": 5.99,
+   "centro": [
+    40,
+    30
+   ],
+   "zoom": 2.159,
+   "rumbo": 17.75,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k3"
+  },
+  {
+   "t": 6,
+   "centro": [
+    30,
+    50
+   ],
+   "zoom": 2.9,
+   "rumbo": -15,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "id": "k4"
+  },
+  {
+   "t": 8.79,
+   "centro": [
+    30,
+    50
+   ],
+   "zoom": 2.9,
+   "rumbo": -9.42,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k5"
+  },
+  {
+   "t": 8.8,
+   "centro": [
+    30,
+    50
+   ],
+   "zoom": 2.9,
+   "rumbo": -29.4,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "id": "k6"
+  },
+  {
+   "t": 11.99,
+   "centro": [
+    30,
+    50
+   ],
+   "zoom": 2.9,
+   "rumbo": -23.02,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k7"
+  },
+  {
+   "t": 12,
+   "centro": [
+    42.80659,
+    23.49743
+   ],
+   "zoom": 2.63,
+   "rumbo": 10,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "id": "k8"
+  },
+  {
+   "t": 14.99,
+   "centro": [
+    46.74167,
+    22.85958
+   ],
+   "zoom": 2.63,
+   "rumbo": 10,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k9"
+  },
+  {
+   "t": 15,
+   "centro": [
+    46.75483,
+    22.85744
+   ],
+   "zoom": 2.63,
+   "rumbo": 30,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true,
+   "ritmo": true,
+   "id": "k10"
+  },
+  {
+   "t": 17.99,
+   "centro": [
+    50.6899,
+    22.21657
+   ],
+   "zoom": 2.63,
+   "rumbo": 30,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k11"
+  },
+  {
+   "t": 18,
+   "centro": [
+    107.5,
+    12
+   ],
+   "zoom": 2.1,
+   "rumbo": -12.25,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k12"
+  },
+  {
+   "t": 20.79,
+   "centro": [
+    107.5,
+    12
+   ],
+   "zoom": 2.267,
+   "rumbo": -12.25,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k13"
+  },
+  {
+   "t": 20.8,
+   "centro": [
+    107.5,
+    12
+   ],
+   "zoom": 2.268,
+   "rumbo": -32.25,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k14"
+  },
+  {
+   "t": 23.99,
+   "centro": [
+    107.5,
+    12
+   ],
+   "zoom": 2.459,
+   "rumbo": -32.25,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k15"
+  },
+  {
+   "t": 24,
+   "centro": [
+    -79.9185,
+    7.76476
+   ],
+   "zoom": 3.1,
+   "rumbo": 10.13,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "k16"
+  },
+  {
+   "t": 26.49,
+   "centro": [
+    -79.9185,
+    7.76476
+   ],
+   "zoom": 3.249,
+   "rumbo": 10.13,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k17"
+  },
+  {
+   "t": 26.5,
+   "centro": [
+    -79.9185,
+    7.76476
+   ],
+   "zoom": 3.25,
+   "rumbo": 30.13,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "k18"
+  },
+  {
+   "t": 28.99,
+   "centro": [
+    -79.9185,
+    7.76476
+   ],
+   "zoom": 3.399,
+   "rumbo": 30.13,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k19"
+  },
+  {
+   "t": 29,
+   "centro": [
+    66,
+    16
+   ],
+   "zoom": 1.864,
+   "rumbo": -5,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "id": "k20"
+  },
+  {
+   "t": 32.99,
+   "centro": [
+    66,
+    16
+   ],
+   "zoom": 1.864,
+   "rumbo": 2.98,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k21"
+  },
+  {
+   "t": 33,
+   "centro": [
+    66,
+    16
+   ],
+   "zoom": 2.264,
+   "rumbo": -17,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true,
+   "ritmo": true,
+   "id": "k22"
+  },
+  {
+   "t": 37,
+   "centro": [
+    66,
+    16
+   ],
+   "zoom": 1.864,
+   "rumbo": -17,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "k23"
+  }
+ ],
+ "elementos": [
+  {
+   "id": "e001o",
+   "desde": 0.4,
+   "hasta": 4.9,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "El mundo en 2026",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "cruza": true
+  },
+  {
+   "id": "e001p",
+   "desde": 4.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha OCT 2026",
+   "texto": "OCT 2026",
+   "fundido": 0.4
+  },
+  {
+   "id": "e001q",
+   "desde": 6.3,
+   "hasta": 31,
+   "oculto": false,
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "fundido": 0.5
+  },
+  {
+   "id": "e001r",
+   "desde": 4.2,
+   "hasta": 6,
+   "oculto": false,
+   "tipo": "capa",
+   "nombre": "Rutas marítimas",
+   "capa": "rutas-maritimas",
+   "color": "",
+   "opacidad": 1,
+   "filtro": {
+    "categorias": [
+     "principal"
+    ]
+   },
+   "estilo": {
+    "flechas": true,
+    "ritmo": 1.4
+   },
+   "revela": 2.5,
+   "direccion": 90,
+   "credito": "Rutas: P. Benden (CC BY 4.0)",
+   "fundido": 0.6
+  },
+  {
+   "id": "e001s",
+   "desde": 6.3,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Estados Unidos",
+   "iso": "USA",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e001t",
+   "desde": 6.34,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Canadá",
+   "iso": "CAN",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e001u",
+   "desde": 6.38,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Reino Unido",
+   "iso": "GBR",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e001v",
+   "desde": 6.42,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Francia",
+   "iso": "FRA",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e001w",
+   "desde": 6.46,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Alemania",
+   "iso": "DEU",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e001x",
+   "desde": 6.5,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Italia",
+   "iso": "ITA",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e001y",
+   "desde": 6.54,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "España",
+   "iso": "ESP",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e001z",
+   "desde": 6.58,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Portugal",
+   "iso": "PRT",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e0020",
+   "desde": 6.62,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Bélgica",
+   "iso": "BEL",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e0021",
+   "desde": 6.66,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Países Bajos",
+   "iso": "NLD",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e0022",
+   "desde": 6.7,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Luxemburgo",
+   "iso": "LUX",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e0023",
+   "desde": 6.74,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Dinamarca",
+   "iso": "DNK",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e0024",
+   "desde": 6.78,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Noruega",
+   "iso": "NOR",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e0025",
+   "desde": 6.82,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Islandia",
+   "iso": "ISL",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e0026",
+   "desde": 6.86,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Turquía",
+   "iso": "TUR",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e0027",
+   "desde": 6.9,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Grecia",
+   "iso": "GRC",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e0028",
+   "desde": 6.94,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Polonia",
+   "iso": "POL",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e0029",
+   "desde": 6.98,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "República Checa",
+   "iso": "CZE",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002a",
+   "desde": 7.02,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Hungría",
+   "iso": "HUN",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002b",
+   "desde": 7.06,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Eslovaquia",
+   "iso": "SVK",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002c",
+   "desde": 7.1,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Eslovenia",
+   "iso": "SVN",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002d",
+   "desde": 7.14,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Croacia",
+   "iso": "HRV",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002e",
+   "desde": 7.18,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Rumania",
+   "iso": "ROU",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002f",
+   "desde": 7.22,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Bulgaria",
+   "iso": "BGR",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002g",
+   "desde": 7.26,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Estonia",
+   "iso": "EST",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002h",
+   "desde": 7.3,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Letonia",
+   "iso": "LVA",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002i",
+   "desde": 7.34,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Lituania",
+   "iso": "LTU",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002j",
+   "desde": 7.38,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Albania",
+   "iso": "ALB",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002k",
+   "desde": 7.42,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Montenegro",
+   "iso": "MNE",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002l",
+   "desde": 7.46,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Macedonia del Norte",
+   "iso": "MKD",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002m",
+   "desde": 7.5,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Finlandia",
+   "iso": "FIN",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002n",
+   "desde": 7.54,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Suecia",
+   "iso": "SWE",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "OTAN (32 países)"
+  },
+  {
+   "id": "e002o",
+   "desde": 7.8,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Rusia",
+   "iso": "RUS",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Rusia e Irán"
+  },
+  {
+   "id": "e002p",
+   "desde": 8.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "frente",
+   "nombre": "Frente (ocupado-serie)",
+   "datos": "ocupado-serie",
+   "fechas": [
+    "2026-10-17"
+   ],
+   "avance": 0,
+   "color": "#E29D64",
+   "opacidad": 1,
+   "linea": true,
+   "dentado": true,
+   "pais": "UKR",
+   "bando": "Rusia e Irán",
+   "rotuloFecha": false,
+   "fundido": 0.6
+  },
+  {
+   "id": "e002q",
+   "desde": 8.85,
+   "hasta": 13.05,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Guerra en Ucrania",
+   "en": [
+    31,
+    48.8
+   ],
+   "texto": "Guerra en Ucrania",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e002r",
+   "desde": 12.4,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Irán",
+   "iso": "IRN",
+   "color": "#E29D64",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Rusia e Irán"
+  },
+  {
+   "id": "e002s",
+   "desde": 12.8,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    32.35,
+    30.45
+   ],
+   "radioKm": 120,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e002t",
+   "desde": 13.4,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    43.4,
+    12.6
+   ],
+   "radioKm": 120,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e002u",
+   "desde": 14,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    56.45,
+    26.55
+   ],
+   "radioKm": 120,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e002v",
+   "desde": 13,
+   "hasta": 16.8,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Suez",
+   "en": [
+    36.2,
+    31
+   ],
+   "texto": "Suez",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e002w",
+   "desde": 13.6,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Bab el-Mandeb",
+   "en": [
+    41.2,
+    15.2
+   ],
+   "texto": "Bab el-Mandeb",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e002x",
+   "desde": 12.05,
+   "hasta": 16.05,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Ormuz",
+   "en": [
+    58.2,
+    24.6
+   ],
+   "texto": "Ormuz",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e002y",
+   "desde": 18.4,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "China",
+   "iso": "CHN",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "China"
+  },
+  {
+   "id": "e002z",
+   "desde": 19,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Taiwán",
+   "iso": "TWN",
+   "color": "#A9C2E3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Aliados de EE. UU. en Asia"
+  },
+  {
+   "id": "e0030",
+   "desde": 19.15,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Japón",
+   "iso": "JPN",
+   "color": "#A9C2E3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Aliados de EE. UU. en Asia"
+  },
+  {
+   "id": "e0031",
+   "desde": 19.3,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Corea del Sur",
+   "iso": "KOR",
+   "color": "#A9C2E3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Aliados de EE. UU. en Asia"
+  },
+  {
+   "id": "e0032",
+   "desde": 19.45,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Filipinas",
+   "iso": "PHL",
+   "color": "#A9C2E3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Aliados de EE. UU. en Asia"
+  },
+  {
+   "id": "e0033",
+   "desde": 19.6,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Australia",
+   "iso": "AUS",
+   "color": "#A9C2E3",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Aliados de EE. UU. en Asia"
+  },
+  {
+   "id": "e0034",
+   "desde": 20.2,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    119.6,
+    24.3
+   ],
+   "radioKm": 120,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e0035",
+   "desde": 20.8,
+   "hasta": 24,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    100.6,
+    3.4
+   ],
+   "radioKm": 120,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e0036",
+   "desde": 20.8,
+   "hasta": 23.8,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Malaca",
+   "en": [
+    100,
+    2.4
+   ],
+   "texto": "Malaca",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2
+  },
+  {
+   "id": "e0037",
+   "desde": 24.4,
+   "hasta": 26.5,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    -79.68,
+    9.08
+   ],
+   "radioKm": 120,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e0038",
+   "desde": 24.7,
+   "hasta": 29,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Canal de Panamá",
+   "en": [
+    -79.7,
+    5.4
+   ],
+   "texto": "Canal de Panamá",
+   "tamano": 12,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e0039",
+   "desde": 29.6,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "capa",
+   "nombre": "Densidad de población (rejilla)",
+   "capa": "densidad",
+   "color": "",
+   "opacidad": 0.75,
+   "estilo": {
+    "rampa": "ambar",
+    "alcance": 1.2
+   },
+   "revela": 1.6,
+   "direccion": 90,
+   "credito": "Población: GHS-POP 2025 (JRC, CC BY 4.0)",
+   "fundido": 0.6
+  },
+  {
+   "id": "e003a",
+   "desde": 31,
+   "hasta": 35.6,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Cinco estrechos",
+   "subtitulo": "",
+   "posicion": "abajo",
+   "fundido": 0.4,
+   "cruza": true
+  }
+ ],
+ "narracion": [
+  {
+   "desde": 0,
+   "hasta": 6,
+   "texto": "Planeta: entran las rutas marítimas principales. Más del ochenta por ciento del comercio mundial, en volumen, viaja por mar…"
+  },
+  {
+   "desde": 6,
+   "hasta": 12,
+   "texto": "Europa: la OTAN (32) frente a Rusia; la guerra de Ucrania. En Europa, una alianza de treinta y dos países frente a una Rusia en guerra."
+  },
+  {
+   "desde": 12,
+   "hasta": 18,
+   "texto": "Oriente Medio: Suez, Bab el-Mandeb y Ormuz. Tres estrechos en una sola región: Suez, Bab el-Mandeb y Ormuz."
+  },
+  {
+   "desde": 18,
+   "hasta": 24,
+   "texto": "Asia-Pacífico: China, Taiwán y Malaca. En Asia, el estrecho de Taiwán y el de Malaca concentran la rivalidad entre Pekín y Washington."
+  },
+  {
+   "desde": 24,
+   "hasta": 29,
+   "texto": "Américas: el canal de Panamá. Y en América, un canal por el que pasan los barcos entre dos océanos."
+  },
+  {
+   "desde": 29,
+   "hasta": 36,
+   "texto": "Dónde vive la gente: densidad de población y las dianas. Cinco pasos estrechos entre los lugares donde vive casi toda la humanidad."
+  }
+ ]
+}

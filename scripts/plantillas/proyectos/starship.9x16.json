@@ -1,0 +1,908 @@
+{
+ "version": 1,
+ "id": "20261020045443-jhwh",
+ "creado": "2026-10-20T04:54:43.477Z",
+ "nombre": "Starship: lanzamiento y reingreso",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "duracion": 66,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es"
+ },
+ "fuente": "Natural Earth · AWS Terrain Tiles",
+ "esquema": 2,
+ "camara": [
+  {
+   "t": 0,
+   "centro": [
+    -97.157,
+    25.997
+   ],
+   "zoom": 8.6,
+   "rumbo": -9.87,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "id": "098a3cf3"
+  },
+  {
+   "t": 2.49,
+   "centro": [
+    -97.157,
+    25.997
+   ],
+   "zoom": 8.749,
+   "rumbo": -9.87,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "3dccfc4e"
+  },
+  {
+   "t": 2.5,
+   "centro": [
+    -97.157,
+    25.997
+   ],
+   "zoom": 12.3,
+   "rumbo": -20,
+   "inclinacion": 45,
+   "curva": "lineal",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "2e59fd2d",
+   "seguir": "starship"
+  },
+  {
+   "t": 4.99,
+   "centro": [
+    -97.157,
+    25.997
+   ],
+   "zoom": 12.35,
+   "rumbo": -15.02,
+   "inclinacion": 45,
+   "curva": "lineal",
+   "vuelo": false,
+   "id": "422565a6",
+   "seguir": "starship"
+  },
+  {
+   "t": 5,
+   "centro": [
+    -97.157,
+    25.92953
+   ],
+   "zoom": 8.2,
+   "rumbo": 10.32,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "b7e9d524"
+  },
+  {
+   "t": 9.49,
+   "centro": [
+    -97.157,
+    25.92953
+   ],
+   "zoom": 8.469,
+   "rumbo": 10.32,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "623668bd"
+  },
+  {
+   "t": 9.5,
+   "centro": [
+    -97.09725,
+    25.86844
+   ],
+   "zoom": 8,
+   "rumbo": -11.5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "2298ccb8"
+  },
+  {
+   "t": 13.49,
+   "centro": [
+    -97.09725,
+    25.86844
+   ],
+   "zoom": 8.239,
+   "rumbo": -11.5,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "49147228"
+  },
+  {
+   "t": 13.5,
+   "centro": [
+    -97.09847,
+    26.10908
+   ],
+   "zoom": 7.5,
+   "rumbo": 12.5,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "5c251993"
+  },
+  {
+   "t": 17.49,
+   "centro": [
+    -97.09847,
+    26.10908
+   ],
+   "zoom": 7.739,
+   "rumbo": 12.5,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "39cb4171"
+  },
+  {
+   "t": 17.5,
+   "centro": [
+    -96.491,
+    25.71499
+   ],
+   "zoom": 6.8,
+   "rumbo": -13.68,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "846a4961"
+  },
+  {
+   "t": 21.99,
+   "centro": [
+    -96.491,
+    25.71499
+   ],
+   "zoom": 7.069,
+   "rumbo": -13.68,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "02e9bb3f"
+  },
+  {
+   "t": 22,
+   "centro": [
+    -96.49324,
+    26.11373
+   ],
+   "zoom": 6.65,
+   "rumbo": 8.32,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "94563238"
+  },
+  {
+   "t": 26.49,
+   "centro": [
+    -96.49324,
+    26.11373
+   ],
+   "zoom": 6.919,
+   "rumbo": 8.32,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "650cde97"
+  },
+  {
+   "t": 26.5,
+   "centro": [
+    -96.19099,
+    25.915
+   ],
+   "zoom": 6.9,
+   "rumbo": -21.68,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "71a59692"
+  },
+  {
+   "t": 30.99,
+   "centro": [
+    -96.19099,
+    25.915
+   ],
+   "zoom": 7.169,
+   "rumbo": -21.68,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "80e054b1"
+  },
+  {
+   "t": 31,
+   "centro": [
+    -97.157,
+    25.89871
+   ],
+   "zoom": 8.6,
+   "rumbo": -10.06,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "d7aab04d"
+  },
+  {
+   "t": 33.74,
+   "centro": [
+    -97.157,
+    25.89871
+   ],
+   "zoom": 8.764,
+   "rumbo": -10.06,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "78a1f3a7"
+  },
+  {
+   "t": 33.75,
+   "centro": [
+    -97.157,
+    25.89871
+   ],
+   "zoom": 8.765,
+   "rumbo": -30.06,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "39db6816"
+  },
+  {
+   "t": 36.49,
+   "centro": [
+    -97.157,
+    25.89871
+   ],
+   "zoom": 8.929,
+   "rumbo": -30.06,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "c987fa9a"
+  },
+  {
+   "t": 36.5,
+   "centro": [
+    -80.08,
+    22.35493
+   ],
+   "zoom": 6.2,
+   "rumbo": -7.87,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "d013bfe8"
+  },
+  {
+   "t": 38.99,
+   "centro": [
+    -80.08,
+    22.35493
+   ],
+   "zoom": 6.349,
+   "rumbo": -7.87,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "94958b4a"
+  },
+  {
+   "t": 39,
+   "centro": [
+    -80.08,
+    22.35493
+   ],
+   "zoom": 6.35,
+   "rumbo": 12.13,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "91111b75"
+  },
+  {
+   "t": 41.49,
+   "centro": [
+    -80.08,
+    22.35493
+   ],
+   "zoom": 6.499,
+   "rumbo": 12.13,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "c9965cab"
+  },
+  {
+   "t": 41.5,
+   "centro": [
+    -80.08,
+    23.35497
+   ],
+   "zoom": 5.9,
+   "rumbo": 11.94,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "bb4f3230"
+  },
+  {
+   "t": 44.24,
+   "centro": [
+    -80.08,
+    23.35497
+   ],
+   "zoom": 6.064,
+   "rumbo": 11.94,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "3e9ea78a"
+  },
+  {
+   "t": 44.25,
+   "centro": [
+    -80.08,
+    23.35497
+   ],
+   "zoom": 6.065,
+   "rumbo": -8.06,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true,
+   "ritmo": true,
+   "id": "21a86ec0"
+  },
+  {
+   "t": 46.99,
+   "centro": [
+    -80.08,
+    23.35497
+   ],
+   "zoom": 6.065,
+   "rumbo": 3.94,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "be9ce3b0"
+  },
+  {
+   "t": 47,
+   "centro": [
+    87.487,
+    -23.70815
+   ],
+   "zoom": 6.2,
+   "rumbo": -1.87,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "14c851ae"
+  },
+  {
+   "t": 49.49,
+   "centro": [
+    87.487,
+    -23.70815
+   ],
+   "zoom": 6.349,
+   "rumbo": -1.87,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "2ffdc9e9"
+  },
+  {
+   "t": 49.5,
+   "centro": [
+    87.487,
+    -23.70815
+   ],
+   "zoom": 6.35,
+   "rumbo": 18.13,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "d67efa70"
+  },
+  {
+   "t": 51.99,
+   "centro": [
+    87.487,
+    -23.70815
+   ],
+   "zoom": 6.499,
+   "rumbo": 18.13,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "6abbdbb3"
+  },
+  {
+   "t": 52,
+   "centro": [
+    94.138,
+    -20.25609
+   ],
+   "zoom": 6.5,
+   "rumbo": 16.13,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "796ec65f"
+  },
+  {
+   "t": 54.49,
+   "centro": [
+    94.138,
+    -20.25609
+   ],
+   "zoom": 6.649,
+   "rumbo": 16.13,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "52c3f4d6"
+  },
+  {
+   "t": 54.5,
+   "centro": [
+    94.138,
+    -20.25609
+   ],
+   "zoom": 6.65,
+   "rumbo": -3.87,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "ritmo": true,
+   "id": "a7dec608"
+  },
+  {
+   "t": 56.99,
+   "centro": [
+    94.138,
+    -20.25609
+   ],
+   "zoom": 6.799,
+   "rumbo": -3.87,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "2cdf77e9"
+  },
+  {
+   "t": 57,
+   "centro": [
+    93.72145,
+    -20.73825
+   ],
+   "zoom": 8.2,
+   "rumbo": -1.68,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true,
+   "id": "3b1cef1d"
+  },
+  {
+   "t": 61.49,
+   "centro": [
+    93.72145,
+    -20.73825
+   ],
+   "zoom": 8.469,
+   "rumbo": -1.68,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "aa53babb"
+  },
+  {
+   "t": 61.5,
+   "centro": [
+    93.721,
+    -20.88101
+   ],
+   "zoom": 8.07,
+   "rumbo": 14.32,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true,
+   "id": "4e1f7c6a"
+  },
+  {
+   "t": 66,
+   "centro": [
+    93.721,
+    -20.88101
+   ],
+   "zoom": 7.8,
+   "rumbo": 14.32,
+   "inclinacion": 50,
+   "curva": "suave",
+   "vuelo": false,
+   "id": "41f1d721"
+  }
+ ],
+ "elementos": [
+  {
+   "id": "d837a639",
+   "desde": 0.5,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "ataque",
+   "nombre": "Misión Starship",
+   "modo": "lanzamiento",
+   "origen": [
+    -97.157,
+    25.997
+   ],
+   "destino": [
+    -96.157,
+    25.877
+   ],
+   "color": "#DD2736",
+   "duracion": 64,
+   "tamano": 1,
+   "fundido": 0.5,
+   "fases": [
+    "despegue",
+    "maxq",
+    "separacion",
+    "regreso",
+    "orbita",
+    "reingreso",
+    "amerizaje"
+   ],
+   "regreso": "torre",
+   "telemetria": true,
+   "hitos": false
+  },
+  {
+   "id": "ccd485ab",
+   "desde": 0.2,
+   "hasta": 5,
+   "oculto": false,
+   "cruza": true,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Starship",
+   "subtitulo": "≈ 121 m y 33 motores Raptor (SpaceX)",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "lectura": "titulo"
+  },
+  {
+   "id": "3bdc46dd",
+   "desde": 5.1,
+   "hasta": 9,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -97.157,
+    25.93
+   ],
+   "texto": "Despegue",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "6cd282d7",
+   "desde": 9.6,
+   "hasta": 13.4,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -97.098,
+    25.869999999999997
+   ],
+   "texto": "Max-Q",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "6da10b9c",
+   "desde": 13.6,
+   "hasta": 17.4,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -97.098,
+    26.11
+   ],
+   "texto": "Separación en caliente",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "127053a4",
+   "desde": 17.6,
+   "hasta": 21.5,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -96.491,
+    25.715
+   ],
+   "texto": "Super Heavy regresa",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "7dd8aac6",
+   "desde": 22.1,
+   "hasta": 26,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -96.491,
+    26.115
+   ],
+   "texto": "Encendido de regreso",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "73ad2af9",
+   "desde": 26.6,
+   "hasta": 30.5,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -96.191,
+    25.915
+   ],
+   "texto": "Rumbo a Starbase",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "7381e6c8",
+   "desde": 31.1,
+   "hasta": 35,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -97.157,
+    25.9
+   ],
+   "texto": "Captura en la torre",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "2156b13c",
+   "desde": 36.6,
+   "hasta": 40.5,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -80.08,
+    22.355
+   ],
+   "texto": "Rumbo al Índico",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "08eb72ef",
+   "desde": 41.6,
+   "hasta": 45.5,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    -80.08,
+    23.355
+   ],
+   "texto": "Fin de motores (SECO)",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "a43e7184",
+   "desde": 47.1,
+   "hasta": 51,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    87.487,
+    -23.708000000000002
+   ],
+   "texto": "Plasma del reingreso",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "832d58e3",
+   "desde": 52.1,
+   "hasta": 56,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    94.138,
+    -20.256
+   ],
+   "texto": "Escudo térmico",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "a9c8b425",
+   "desde": 57.05,
+   "hasta": 60.9,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona de amerizaje",
+   "en": [
+    93.721,
+    -20.731
+   ],
+   "radioKm": 15,
+   "color": "#E08A2E",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5
+  },
+  {
+   "id": "2514ca89",
+   "desde": 61.55,
+   "hasta": 65.85,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Amerizaje en el Índico",
+   "subtitulo": "≈ 65 min tras el despegue",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "lectura": "subtitulo"
+  },
+  {
+   "id": "2df8f2b0",
+   "desde": 61.6,
+   "hasta": 65.5,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    93.721,
+    -20.881
+   ],
+   "texto": "Salpicadura",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  }
+ ]
+}

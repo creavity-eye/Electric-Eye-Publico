@@ -1,0 +1,849 @@
+{
+ "version": 1,
+ "esquema": 2,
+ "id": "esc-taiwan-16x9",
+ "creado": "2026-10-14T03:00:00.000Z",
+ "nombre": "Taiwán · Horizontal",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "duracion": 42,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es"
+ },
+ "fuente": "Natural Earth · Maniobras y buques: esquema · Rutas: P. Benden (CC BY 4.0)",
+ "preset": null,
+ "marca": null,
+ "camara": [
+  {
+   "id": "k0",
+   "t": 0,
+   "centro": [
+    120.6,
+    24.2
+   ],
+   "zoom": 5.5,
+   "rumbo": -10,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k1",
+   "t": 5.99,
+   "centro": [
+    120.6,
+    24.2
+   ],
+   "zoom": 5.77,
+   "rumbo": -14.49,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k2",
+   "t": 6,
+   "centro": [
+    120.1,
+    24.9
+   ],
+   "zoom": 6.7,
+   "rumbo": 20,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k3",
+   "t": 10.99,
+   "centro": [
+    120.2996,
+    24.9
+   ],
+   "zoom": 6.9,
+   "rumbo": 16.26,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k4",
+   "t": 11,
+   "centro": [
+    121,
+    24.8
+   ],
+   "zoom": 7.6,
+   "rumbo": -15,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k5",
+   "t": 15.99,
+   "centro": [
+    121,
+    24.8
+   ],
+   "zoom": 7.75,
+   "rumbo": -11.01,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k6",
+   "t": 16,
+   "centro": [
+    121,
+    23.7
+   ],
+   "zoom": 5.6,
+   "rumbo": 15,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k7",
+   "t": 22.99,
+   "centro": [
+    121,
+    23.7
+   ],
+   "zoom": 5.915,
+   "rumbo": 9.76,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k8",
+   "t": 23,
+   "centro": [
+    121.3,
+    21.5
+   ],
+   "zoom": 5,
+   "rumbo": -20,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k9",
+   "t": 28.99,
+   "centro": [
+    125.4581,
+    19.2497
+   ],
+   "zoom": 5.06,
+   "rumbo": -21.8,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k10",
+   "t": 29,
+   "centro": [
+    124.5,
+    24
+   ],
+   "zoom": 4.7,
+   "rumbo": 10,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k11",
+   "t": 34.99,
+   "centro": [
+    124.5,
+    24
+   ],
+   "zoom": 4.97,
+   "rumbo": 5.51,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  },
+  {
+   "id": "k12",
+   "t": 35,
+   "centro": [
+    121.5,
+    25
+   ],
+   "zoom": 4.2,
+   "rumbo": -5,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false,
+   "corte": true
+  },
+  {
+   "id": "k13",
+   "t": 41,
+   "centro": [
+    121.5,
+    25
+   ],
+   "zoom": 3.9,
+   "rumbo": -0.5,
+   "inclinacion": 58,
+   "curva": "lineal",
+   "vuelo": false
+  }
+ ],
+ "elementos": [
+  {
+   "id": "e00b8",
+   "desde": 0.4,
+   "hasta": 4,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Taiwán",
+   "subtitulo": "≈ 133 km de agua",
+   "posicion": "arriba",
+   "fundido": 0.4
+  },
+  {
+   "id": "e00b9",
+   "desde": 4.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "fecha",
+   "nombre": "Fecha 2026",
+   "texto": "2026",
+   "fundido": 0.4
+  },
+  {
+   "id": "e00ba",
+   "desde": 1.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "fundido": 0.5
+  },
+  {
+   "id": "e00bb",
+   "desde": 0.8,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Taiwán",
+   "iso": "TWN",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e00bc",
+   "desde": 6,
+   "hasta": 11,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "China",
+   "iso": "CHN",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "China"
+  },
+  {
+   "id": "e00bc-1",
+   "desde": 35,
+   "hasta": 42,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "China",
+   "iso": "CHN",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "China"
+  },
+  {
+   "id": "e00bd",
+   "desde": 6.4,
+   "hasta": 11,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     119.8,
+     25.43
+    ],
+    [
+     120.92,
+     24.8
+    ]
+   ],
+   "color": "#DD2736",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": false,
+   "forma": "recta",
+   "trazo": 1.6,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "bando": "China"
+  },
+  {
+   "id": "e00be",
+   "desde": 6.05,
+   "hasta": 9.45,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "≈ 133 km",
+   "en": [
+    120.55,
+    25.35
+   ],
+   "texto": "≈ 133 km",
+   "tamano": 22,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00bf",
+   "desde": 6.05,
+   "hasta": 9.25,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Kinmen (Taiwán)",
+   "en": [
+    118.35,
+    24.45
+   ],
+   "texto": "Kinmen (Taiwán)",
+   "color": "#4F7DBA",
+   "estilo": "punto",
+   "etiqueta": "papel",
+   "fundido": 0.3,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e00bg",
+   "desde": 6.05,
+   "hasta": 9.25,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Matsu (Taiwán)",
+   "en": [
+    119.95,
+    26.16
+   ],
+   "texto": "Matsu (Taiwán)",
+   "color": "#4F7DBA",
+   "estilo": "punto",
+   "etiqueta": "papel",
+   "fundido": 0.3,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e00bh",
+   "desde": 11.6,
+   "hasta": 16,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Emblema TSMC",
+   "en": [
+    121.02,
+    24.78
+   ],
+   "texto": "",
+   "color": "#FCFEF5",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "fabrica",
+   "fondo": "blanco",
+   "tamano": 0.3,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rotulo": "TSMC"
+  },
+  {
+   "id": "e00bi",
+   "desde": 16.6,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    122.6,
+    24.6
+   ],
+   "radioKm": 45,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e00bj",
+   "desde": 16.85,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    121.6,
+    26
+   ],
+   "radioKm": 45,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e00bk",
+   "desde": 17.1,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    119.6,
+    23.2
+   ],
+   "radioKm": 45,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e00bl",
+   "desde": 17.35,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    120.9,
+    21.4
+   ],
+   "radioKm": 45,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e00bm",
+   "desde": 17.6,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    122.4,
+    22.6
+   ],
+   "radioKm": 45,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e00bn",
+   "desde": 17.4,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "destructor (CHN)",
+   "en": [
+    122.9,
+    24
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "destructor",
+   "fondo": "color",
+   "tamano": 0.65,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 200,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e00bo",
+   "desde": 17.7,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "destructor (CHN)",
+   "en": [
+    121.9,
+    26.3
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "destructor",
+   "fondo": "color",
+   "tamano": 0.65,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 250,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e00bp",
+   "desde": 18,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "destructor (CHN)",
+   "en": [
+    119.3,
+    23.7
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "destructor",
+   "fondo": "color",
+   "tamano": 0.65,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 70,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e00bq",
+   "desde": 18.3,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "destructor (CHN)",
+   "en": [
+    120.3,
+    21.3
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "destructor",
+   "fondo": "color",
+   "tamano": 0.65,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 20,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e00br",
+   "desde": 18.6,
+   "hasta": 23,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "portaaviones (CHN)",
+   "en": [
+    123.4,
+    22.3
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "portaaviones",
+   "fondo": "color",
+   "tamano": 0.8,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 330,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e00bs",
+   "desde": 18.4,
+   "hasta": 22.8,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Maniobras del EPL (esquema)",
+   "en": [
+    123.9,
+    23.2
+   ],
+   "texto": "Maniobras del EPL (esquema)",
+   "tamano": 16,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": true,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00bt",
+   "desde": 23.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "capa",
+   "nombre": "Rutas marítimas",
+   "capa": "rutas-maritimas",
+   "color": "",
+   "opacidad": 1,
+   "filtro": {
+    "categorias": [
+     "principal",
+     "media"
+    ],
+    "caja": [
+     112,
+     14,
+     132,
+     32
+    ]
+   },
+   "estilo": {
+    "flechas": true
+   },
+   "revela": 2,
+   "direccion": 90,
+   "credito": "Rutas: P. Benden (CC BY 4.0)",
+   "fundido": 0.6
+  },
+  {
+   "id": "e00bu",
+   "desde": 24,
+   "hasta": 28.4,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Canal de Bashi",
+   "en": [
+    121.1,
+    20.6
+   ],
+   "texto": "Canal de Bashi",
+   "tamano": 18,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": true,
+   "espaciado": 0.2,
+   "fundido": 0.4
+  },
+  {
+   "id": "e00bv",
+   "desde": 29.2,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Japón",
+   "iso": "JPN",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e00bw",
+   "desde": 29.5,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Filipinas",
+   "iso": "PHL",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e00bx",
+   "desde": 29.6,
+   "hasta": 35,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     122.93,
+     24.45
+    ],
+    [
+     121.87,
+     24.55
+    ]
+   ],
+   "color": "#DD2736",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": false,
+   "forma": "recta",
+   "trazo": 1.2,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "bando": "China"
+  },
+  {
+   "id": "e00by",
+   "desde": 29.8,
+   "hasta": 34.7,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Yonaguni · ≈ 110 km",
+   "en": [
+    123,
+    24.47
+   ],
+   "texto": "Yonaguni · ≈ 110 km",
+   "color": "#4F7DBA",
+   "estilo": "punto",
+   "etiqueta": "papel",
+   "fundido": 0.3,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e00bz",
+   "desde": 30.4,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    127.77,
+    26.35
+   ],
+   "texto": "",
+   "color": "#1F4B8E",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "avion",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "USA",
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e00c0",
+   "desde": 35.6,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    120,
+    24.6
+   ],
+   "radioKm": 60,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "e00c1",
+   "desde": 37.2,
+   "hasta": 41.8,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "El estrecho de Taiwán",
+   "subtitulo": "entre la isla y China",
+   "posicion": "abajo",
+   "fundido": 0.4
+  }
+ ],
+ "narracion": [
+  {
+   "desde": 0,
+   "hasta": 6,
+   "texto": "Taiwán frente a la costa de Fujian. Más de veintitrés millones y medio de personas en una isla a la vista del continente."
+  },
+  {
+   "desde": 6,
+   "hasta": 11,
+   "texto": "El estrecho y las islas de Kinmen y Matsu. Medido sobre el mapa, el estrecho tiene unos ciento treinta y tres kilómetros de agua. Y Kinmen y Matsu, de Taiwán, están pegadas a China."
+  },
+  {
+   "desde": 11,
+   "hasta": 16,
+   "texto": "Hsinchu: la sede de TSMC. En Hsinchu tiene su sede TSMC, el mayor fabricante de chips por encargo del mundo."
+  },
+  {
+   "desde": 16,
+   "hasta": 23,
+   "texto": "Maniobras del EPL alrededor de la isla. Desde 2022, el Ejército Popular de Liberación ensaya el cerco de la isla."
+  },
+  {
+   "desde": 23,
+   "hasta": 29,
+   "texto": "Rutas marítimas: un bloqueo cortaría el Pacífico occidental. Un bloqueo cortaría una de las rutas marítimas más transitadas del mundo."
+  },
+  {
+   "desde": 29,
+   "hasta": 35,
+   "texto": "Vecinos: Yonaguni (Japón) a unos 110 km, Luzón al sur. Japón está a unos ciento diez kilómetros. Filipinas, al otro lado del canal de Bashi."
+  },
+  {
+   "desde": 35,
+   "hasta": 41,
+   "texto": "Cierre: el estrecho como diana. Por eso este estrecho es el punto más vigilado del Pacífico."
+  }
+ ]
+}

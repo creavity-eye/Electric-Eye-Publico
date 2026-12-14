@@ -1,0 +1,2023 @@
+{
+ "version": 1,
+ "id": "20261024205343-vs11",
+ "creado": "2026-10-14T03:00:00.000Z",
+ "nombre": "Taiwán en 90 s",
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "duracion": 90,
+ "estilo": "atlas",
+ "opciones": {
+  "relieve": true,
+  "terreno3d": false,
+  "exageracion": 1.4,
+  "globo": false,
+  "etiquetasPaises": true,
+  "soloHistoria": true,
+  "modelos3d": true,
+  "ciudades": true,
+  "rios": false,
+  "provincias": false,
+  "mares": true,
+  "colorearPaises": false,
+  "grano": 0,
+  "vineta": 0.45,
+  "desenfoque": 0.6,
+  "etalonaje": 0,
+  "idioma": "es",
+  "ocultarRotulos": [
+   "TWN"
+  ]
+ },
+ "fuente": "Natural Earth · Rutas: P. Benden (CC BY 4.0) · Min. Interior · BCG/SIA · Energía de Taiwán · Min. Economía · EPL",
+ "esquema": 2,
+ "camara": [
+  {
+   "id": "33864586",
+   "t": 0,
+   "centro": [
+    120.20364,
+    31.09125
+   ],
+   "zoom": 4.8,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_in"
+  },
+  {
+   "id": "b0e7eea7",
+   "t": 2.99,
+   "centro": [
+    120.20364,
+    31.09125
+   ],
+   "zoom": 5.476,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "463982ac",
+   "t": 3,
+   "centro": [
+    122.06486,
+    26.28434
+   ],
+   "zoom": 5,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "2011bfbc",
+   "t": 5.99,
+   "centro": [
+    122.06486,
+    26.28434
+   ],
+   "zoom": 5.111,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "70706fad",
+   "t": 6,
+   "centro": [
+    119.6129,
+    25.10897
+   ],
+   "zoom": 5.55,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "cf1b9af4",
+   "t": 8.99,
+   "centro": [
+    121.12997,
+    25.10897
+   ],
+   "zoom": 5.55,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "6a69c643",
+   "t": 9,
+   "centro": [
+    118.45,
+    24.27512
+   ],
+   "zoom": 6.4,
+   "rumbo": 25,
+   "inclinacion": 0,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "cenital",
+   "corte": true
+  },
+  {
+   "id": "c5e4f626",
+   "t": 11.99,
+   "centro": [
+    118.45,
+    24.27512
+   ],
+   "zoom": 6.662,
+   "rumbo": 25,
+   "inclinacion": 0,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "040e1760",
+   "t": 12,
+   "centro": [
+    119.48826,
+    25.97217
+   ],
+   "zoom": 6.4,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "44dd6974",
+   "t": 14.99,
+   "centro": [
+    120.35959,
+    25.97217
+   ],
+   "zoom": 6.4,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "0878a816",
+   "t": 15,
+   "centro": [
+    120.85535,
+    24.63601
+   ],
+   "zoom": 6.6,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "detalle",
+   "corte": true
+  },
+  {
+   "id": "be6ba487",
+   "t": 17.99,
+   "centro": [
+    120.85535,
+    24.63601
+   ],
+   "zoom": 7.014,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "8f1b65b6",
+   "t": 18,
+   "centro": [
+    121,
+    23.83184
+   ],
+   "zoom": 6.4,
+   "rumbo": 0,
+   "inclinacion": 0,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "cenital",
+   "corte": true
+  },
+  {
+   "id": "20737eff",
+   "t": 21.32,
+   "centro": [
+    121,
+    23.83184
+   ],
+   "zoom": 6.662,
+   "rumbo": 0,
+   "inclinacion": 0,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "c43ae477",
+   "t": 21.33,
+   "centro": [
+    121.06295,
+    23.97096
+   ],
+   "zoom": 4.8,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "4a8c734d",
+   "t": 24.66,
+   "centro": [
+    123.72904,
+    22.83001
+   ],
+   "zoom": 4.8,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "13018704",
+   "t": 24.67,
+   "centro": [
+    122.60296,
+    24.61706
+   ],
+   "zoom": 5.4,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "detalle",
+   "corte": true
+  },
+  {
+   "id": "d69a9aa5",
+   "t": 27.99,
+   "centro": [
+    122.60296,
+    24.61706
+   ],
+   "zoom": 5.814,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "1df9ca05",
+   "t": 28,
+   "centro": [
+    120.91533,
+    26.48307
+   ],
+   "zoom": 5.6,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "5542de86",
+   "t": 31.32,
+   "centro": [
+    122.44201,
+    25.84411
+   ],
+   "zoom": 5.6,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "ee908783",
+   "t": 31.33,
+   "centro": [
+    119.6,
+    23.15113
+   ],
+   "zoom": 5.6,
+   "rumbo": 0,
+   "inclinacion": 0,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "cenital",
+   "corte": true
+  },
+  {
+   "id": "a2bf31a2",
+   "t": 34.66,
+   "centro": [
+    119.6,
+    23.15113
+   ],
+   "zoom": 5.862,
+   "rumbo": 0,
+   "inclinacion": 0,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "35422d65",
+   "t": 34.67,
+   "centro": [
+    120.90469,
+    21.24687
+   ],
+   "zoom": 5.6,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "detalle",
+   "corte": true
+  },
+  {
+   "id": "5f276e5a",
+   "t": 37.99,
+   "centro": [
+    120.90469,
+    21.24687
+   ],
+   "zoom": 6.014,
+   "rumbo": 25,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "d40dc73c",
+   "t": 38,
+   "centro": [
+    122.72659,
+    22.35681
+   ],
+   "zoom": 5.4,
+   "rumbo": 0,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "orbita",
+   "corte": true
+  },
+  {
+   "id": "331c8e99",
+   "t": 41.32,
+   "centro": [
+    122.72659,
+    22.35681
+   ],
+   "zoom": 5.4,
+   "rumbo": 16.6,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "78aa0cbc",
+   "t": 41.33,
+   "centro": [
+    121.87285,
+    24.9556
+   ],
+   "zoom": 5.7,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "05551079",
+   "t": 44.66,
+   "centro": [
+    122.97191,
+    24.0662
+   ],
+   "zoom": 5.7,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "322fa4aa",
+   "t": 44.67,
+   "centro": [
+    122.30079,
+    23.38491
+   ],
+   "zoom": 5.6,
+   "rumbo": 16.65,
+   "inclinacion": 0,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "cenital",
+   "corte": true
+  },
+  {
+   "id": "03a7d819",
+   "t": 47.99,
+   "centro": [
+    122.30079,
+    23.38491
+   ],
+   "zoom": 5.862,
+   "rumbo": 16.65,
+   "inclinacion": 0,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "e5083338",
+   "t": 48,
+   "centro": [
+    127.83225,
+    26.6617
+   ],
+   "zoom": 5.6,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "detalle",
+   "corte": true
+  },
+  {
+   "id": "8fde0bac",
+   "t": 51.32,
+   "centro": [
+    127.83225,
+    26.6617
+   ],
+   "zoom": 6.014,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "fb56b96f",
+   "t": 51.33,
+   "centro": [
+    126.25765,
+    28.46474
+   ],
+   "zoom": 4.2,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "f6ddae72",
+   "t": 54.66,
+   "centro": [
+    130.52952,
+    27.33571
+   ],
+   "zoom": 4.2,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "553b3ff6",
+   "t": 54.67,
+   "centro": [
+    120,
+    24.6
+   ],
+   "zoom": 4.2,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "eaa2358d",
+   "t": 57.99,
+   "centro": [
+    120,
+    24.6
+   ],
+   "zoom": 4.311,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "f68646c2",
+   "t": 58,
+   "centro": [
+    120.2,
+    24.3
+   ],
+   "zoom": 5.2,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "94c90749",
+   "t": 61.49,
+   "centro": [
+    120.2,
+    24.3
+   ],
+   "zoom": 5.311,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "0666abeb",
+   "t": 61.5,
+   "centro": [
+    121,
+    23.7
+   ],
+   "zoom": 5,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true
+  },
+  {
+   "id": "6b465a6d",
+   "t": 64.99,
+   "centro": [
+    121,
+    23.7
+   ],
+   "zoom": 4.154,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "17578ce0",
+   "t": 65,
+   "centro": [
+    119.95,
+    22.75
+   ],
+   "zoom": 6,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "rack_focus",
+   "foco": 0.18,
+   "apertura": 1.4,
+   "corte": true
+  },
+  {
+   "id": "15cf66fa",
+   "t": 66.4,
+   "centro": [
+    119.95,
+    22.75
+   ],
+   "zoom": 6,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "foco": 0.18,
+   "apertura": 1.4
+  },
+  {
+   "id": "5ce9aa33",
+   "t": 67.45,
+   "centro": [
+    119.95,
+    22.75
+   ],
+   "zoom": 6,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "foco": 0.396,
+   "apertura": 1.4
+  },
+  {
+   "id": "cd2fc6df",
+   "t": 68.49,
+   "centro": [
+    119.95,
+    22.75
+   ],
+   "zoom": 6,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "foco": 0.396,
+   "apertura": 1.4
+  },
+  {
+   "id": "4d406f5b",
+   "t": 68.5,
+   "centro": [
+    120.60588,
+    24.15671
+   ],
+   "zoom": 6,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "detalle",
+   "corte": true
+  },
+  {
+   "id": "f34647d9",
+   "t": 71.99,
+   "centro": [
+    120.60588,
+    24.15671
+   ],
+   "zoom": 6.414,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "22d59d45",
+   "t": 72,
+   "centro": [
+    121.09514,
+    25.42562
+   ],
+   "zoom": 6.4,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_medio",
+   "corte": true
+  },
+  {
+   "id": "12f0e8bb",
+   "t": 75.32,
+   "centro": [
+    122.02207,
+    25.17501
+   ],
+   "zoom": 6.4,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "ce70a7bc",
+   "t": 75.33,
+   "centro": [
+    120.98764,
+    25.08477
+   ],
+   "zoom": 4.6,
+   "rumbo": 41.65,
+   "inclinacion": 0,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "cenital",
+   "corte": true
+  },
+  {
+   "id": "71a7cee0",
+   "t": 78.66,
+   "centro": [
+    120.98764,
+    25.08477
+   ],
+   "zoom": 4.862,
+   "rumbo": 41.65,
+   "inclinacion": 0,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "8306e9b6",
+   "t": 78.67,
+   "centro": [
+    129,
+    23
+   ],
+   "zoom": 3.2,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "zoom_out",
+   "corte": true
+  },
+  {
+   "id": "79f7f8c3",
+   "t": 81.99,
+   "centro": [
+    129,
+    23
+   ],
+   "zoom": 2.355,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "55399495",
+   "t": 82,
+   "centro": [
+    120.3554,
+    25.11799
+   ],
+   "zoom": 4.8,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "c1fe079a",
+   "t": 85.99,
+   "centro": [
+    120.3554,
+    25.11799
+   ],
+   "zoom": 4.911,
+   "rumbo": 41.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  },
+  {
+   "id": "f922d570",
+   "t": 86,
+   "centro": [
+    118.4,
+    25.4
+   ],
+   "zoom": 4.8,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false,
+   "plano": "plano_general",
+   "corte": true
+  },
+  {
+   "id": "ee325f04",
+   "t": 90,
+   "centro": [
+    118.4,
+    25.4
+   ],
+   "zoom": 4.911,
+   "rumbo": 16.65,
+   "inclinacion": 55,
+   "curva": "suave",
+   "vuelo": false
+  }
+ ],
+ "elementos": [
+  {
+   "id": "e00c4",
+   "desde": 3,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "leyenda",
+   "nombre": "Leyenda",
+   "fundido": 0.5
+  },
+  {
+   "id": "e00c5",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Taiwán",
+   "iso": "TWN",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e00c8",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "China",
+   "iso": "CHN",
+   "color": "#9E1B32",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "China"
+  },
+  {
+   "id": "e00cr",
+   "desde": 0,
+   "hasta": 47.9,
+   "oculto": false,
+   "tipo": "capa",
+   "nombre": "Rutas marítimas",
+   "capa": "rutas-maritimas",
+   "color": "",
+   "opacidad": 1,
+   "filtro": {
+    "categorias": [
+     "principal",
+     "media"
+    ],
+    "caja": [
+     112,
+     14,
+     132,
+     32
+    ]
+   },
+   "estilo": {
+    "flechas": true
+   },
+   "revela": 2,
+   "direccion": 90,
+   "credito": "Rutas: P. Benden (CC BY 4.0)",
+   "fundido": 0.6
+  },
+  {
+   "id": "bb32d072",
+   "desde": 54.67,
+   "hasta": 58,
+   "oculto": false,
+   "tipo": "capa",
+   "nombre": "Rutas marítimas",
+   "capa": "rutas-maritimas",
+   "color": "",
+   "opacidad": 1,
+   "filtro": {
+    "categorias": [
+     "principal",
+     "media"
+    ],
+    "caja": [
+     112,
+     14,
+     132,
+     32
+    ]
+   },
+   "estilo": {
+    "flechas": true
+   },
+   "revela": 2,
+   "direccion": 90,
+   "credito": "Rutas: P. Benden (CC BY 4.0)",
+   "fundido": 0.6
+  },
+  {
+   "id": "e00ct",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Japón",
+   "iso": "JPN",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e00cu",
+   "desde": 0,
+   "hasta": null,
+   "oculto": false,
+   "tipo": "pais",
+   "nombre": "Filipinas",
+   "iso": "PHL",
+   "color": "#4F7DBA",
+   "opacidad": 1,
+   "borde": true,
+   "pulso": false,
+   "fundido": 0.6,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "f5694285",
+   "desde": 6.1,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     119.8,
+     25.43
+    ],
+    [
+     120.92,
+     24.8
+    ]
+   ],
+   "color": "#DD2736",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": false,
+   "forma": "recta",
+   "trazo": 1.6,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "bando": "China"
+  },
+  {
+   "id": "0a6aa440",
+   "desde": 9.1,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Kinmen",
+   "en": [
+    118.5,
+    24.45
+   ],
+   "texto": "Kinmen",
+   "color": "#4F7DBA",
+   "estilo": "punto",
+   "etiqueta": "ninguna",
+   "fundido": 0.3,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e74fed84",
+   "desde": 12.1,
+   "hasta": 15,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Matsu",
+   "en": [
+    119.95,
+    26.16
+   ],
+   "texto": "Matsu",
+   "color": "#4F7DBA",
+   "estilo": "punto",
+   "etiqueta": "ninguna",
+   "fundido": 0.3,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "e649831a",
+   "desde": 15.1,
+   "hasta": 18,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Emblema TSMC",
+   "en": [
+    121.02,
+    24.78
+   ],
+   "texto": "",
+   "color": "#FCFEF5",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "fabrica",
+   "fondo": "blanco",
+   "tamano": 0.25,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "rotulo": "TSMC"
+  },
+  {
+   "id": "257c5d3d",
+   "desde": 24.77,
+   "hasta": 28,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    122.6,
+    24.6
+   ],
+   "radioKm": 45,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "724668f6",
+   "desde": 24.77,
+   "hasta": 28,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "destructor (CHN)",
+   "en": [
+    122.9,
+    24
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "destructor",
+   "fondo": "color",
+   "tamano": 0.65,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 200,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "e3b15ce0",
+   "desde": 28.1,
+   "hasta": 31.33,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    121.6,
+    26
+   ],
+   "radioKm": 45,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "c755f5c7",
+   "desde": 28.1,
+   "hasta": 31.33,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "destructor (CHN)",
+   "en": [
+    121.9,
+    26.3
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "destructor",
+   "fondo": "color",
+   "tamano": 0.65,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 250,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "7bf5aea7",
+   "desde": 31.43,
+   "hasta": 34.67,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    119.6,
+    23.2
+   ],
+   "radioKm": 45,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "6c7b453a",
+   "desde": 31.43,
+   "hasta": 34.67,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "destructor (CHN)",
+   "en": [
+    119.3,
+    23.7
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "destructor",
+   "fondo": "color",
+   "tamano": 0.65,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 70,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "caebaf58",
+   "desde": 34.77,
+   "hasta": 38,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    120.9,
+    21.4
+   ],
+   "radioKm": 45,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "25375570",
+   "desde": 34.77,
+   "hasta": 38,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "destructor (CHN)",
+   "en": [
+    120.3,
+    21.3
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "destructor",
+   "fondo": "color",
+   "tamano": 0.65,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 20,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "c7d8de31",
+   "desde": 38.1,
+   "hasta": 41.33,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    122.4,
+    22.6
+   ],
+   "radioKm": 45,
+   "color": "#9E1B32",
+   "discontinua": false,
+   "estilo": "area",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "338d7914",
+   "desde": 38.1,
+   "hasta": 41.33,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "portaaviones (CHN)",
+   "en": [
+    123.4,
+    22.3
+   ],
+   "texto": "",
+   "color": "#9E1B32",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "portaaviones",
+   "fondo": "color",
+   "tamano": 0.8,
+   "fundido": 0.2,
+   "forma": "unidad",
+   "rumbo": 330,
+   "bandera": "CHN",
+   "bando": "China"
+  },
+  {
+   "id": "93fc3e01",
+   "desde": 41.43,
+   "hasta": 44.67,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Yonaguni · ≈ 110 km",
+   "en": [
+    123,
+    24.47
+   ],
+   "texto": "Yonaguni · ≈ 110 km",
+   "color": "#4F7DBA",
+   "estilo": "punto",
+   "etiqueta": "ninguna",
+   "fundido": 0.3,
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "a17b5143",
+   "desde": 41.43,
+   "hasta": 44.67,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     122.93,
+     24.45
+    ],
+    [
+     121.87,
+     24.55
+    ]
+   ],
+   "color": "#DD2736",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": false,
+   "forma": "recta",
+   "trazo": 1.2,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "bando": "China"
+  },
+  {
+   "id": "104bbe5b",
+   "desde": 48.1,
+   "hasta": 51.33,
+   "oculto": false,
+   "tipo": "pin",
+   "nombre": "Ficha",
+   "en": [
+    127.77,
+    26.35
+   ],
+   "texto": "",
+   "color": "#1F4B8E",
+   "estilo": "ficha",
+   "etiqueta": "ninguna",
+   "icono": "avion",
+   "fondo": "color",
+   "tamano": 1,
+   "fundido": 0.2,
+   "forma": "hexagono",
+   "bandera": "USA",
+   "bando": "Taiwán y vecinos"
+  },
+  {
+   "id": "311997d0",
+   "desde": 54.77,
+   "hasta": 58,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    120,
+    24.6
+   ],
+   "radioKm": 60,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "d6a39a6f",
+   "desde": 75.43,
+   "hasta": 78.67,
+   "oculto": false,
+   "tipo": "zona",
+   "nombre": "Zona",
+   "en": [
+    120,
+    24.6
+   ],
+   "radioKm": 60,
+   "color": "#DD2736",
+   "discontinua": false,
+   "estilo": "objetivo",
+   "fundido": 0.5,
+   "bando": "China"
+  },
+  {
+   "id": "fd8546d3",
+   "desde": 82.1,
+   "hasta": 86,
+   "oculto": false,
+   "tipo": "ruta",
+   "nombre": "Ruta",
+   "puntos": [
+    [
+     119.8,
+     25.43
+    ],
+    [
+     120.92,
+     24.8
+    ]
+   ],
+   "color": "#DD2736",
+   "grosor": 4,
+   "discontinua": true,
+   "flecha": false,
+   "forma": "recta",
+   "trazo": 1.6,
+   "fundido": 0.2,
+   "estilo": "linea",
+   "bando": "China"
+  },
+  {
+   "id": "0fbdd11b",
+   "desde": 0.2,
+   "hasta": 4.1,
+   "oculto": false,
+   "cruza": true,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "¿Puede China cercar Taiwán?",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "lectura": "titulo"
+  },
+  {
+   "id": "2831e3f4",
+   "desde": 4.1,
+   "hasta": 7.9,
+   "oculto": false,
+   "cruza": true,
+   "tipo": "cifra",
+   "nombre": "de habitantes (Ministerio del Interior)",
+   "valor": 23,
+   "prefijo": "≈ ",
+   "sufijo": " millones",
+   "etiqueta": "de habitantes (Ministerio del Interior)",
+   "decimales": 0,
+   "posicion": "derecha",
+   "crece": 1.5,
+   "color": "#DD2736",
+   "fundido": 0.4
+  },
+  {
+   "id": "48cc705c",
+   "desde": 7.9,
+   "hasta": 11.8,
+   "oculto": false,
+   "cruza": true,
+   "tipo": "cifra",
+   "nombre": "de estrecho (medido sobre el mapa)",
+   "valor": 133,
+   "prefijo": "≈ ",
+   "sufijo": " km",
+   "etiqueta": "de estrecho (medido sobre el mapa)",
+   "decimales": 0,
+   "posicion": "derecha",
+   "crece": 1.5,
+   "color": "#DD2736",
+   "fundido": 0.4
+  },
+  {
+   "id": "eca94d43",
+   "desde": 9,
+   "hasta": 12,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    118.4,
+    24.1
+   ],
+   "texto": "Kinmen",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.05,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "f65cc2f2",
+   "desde": 12,
+   "hasta": 15,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    119.9,
+    25.8
+   ],
+   "texto": "Matsu",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.05,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "16839472",
+   "desde": 15,
+   "hasta": 19.1,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    120.7,
+    24.5
+   ],
+   "texto": "Hsinchu",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "c25ba345",
+   "desde": 18.2,
+   "hasta": 22.4,
+   "oculto": false,
+   "cruza": true,
+   "tipo": "cifra",
+   "nombre": "de chips punteros (BCG y SIA)",
+   "valor": 92,
+   "prefijo": "≈ ",
+   "sufijo": " %",
+   "etiqueta": "de chips punteros (BCG y SIA)",
+   "decimales": 0,
+   "posicion": "derecha",
+   "crece": 1.5,
+   "color": "#DD2736",
+   "fundido": 0.4
+  },
+  {
+   "id": "f14a1b0f",
+   "nombre": "Fecha",
+   "fundido": 0.4,
+   "oculto": false,
+   "tipo": "fecha",
+   "texto": "Abril de 2025",
+   "desde": 21.33,
+   "hasta": 24.67
+  },
+  {
+   "id": "c1a6bae9",
+   "desde": 21.38,
+   "hasta": 25.68,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    122.4,
+    23.4
+   ],
+   "texto": "Strait Thunder",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "75bb8246",
+   "desde": 24.72,
+   "hasta": 29.02,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    122.7,
+    25.3
+   ],
+   "texto": "Maniobras (esquema)",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "a82440f2",
+   "desde": 28.05,
+   "hasta": 31.05,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    121.7,
+    26.8
+   ],
+   "texto": "Cierre del norte",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "da5f6a28",
+   "desde": 31.38,
+   "hasta": 35.68,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    119.4,
+    22.6
+   ],
+   "texto": "Cierre del estrecho",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "ce8a23a3",
+   "desde": 34.72,
+   "hasta": 37.72,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    121.2,
+    20.6
+   ],
+   "texto": "Canal de Bashi",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "68c516f3",
+   "desde": 38.05,
+   "hasta": 41.05,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    123.4,
+    21.7
+   ],
+   "texto": "Portaaviones chino",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "fb6132c1",
+   "desde": 44.87,
+   "hasta": 49.07,
+   "oculto": false,
+   "cruza": true,
+   "tipo": "cifra",
+   "nombre": "de Taiwán (medido sobre el mapa)",
+   "valor": 110,
+   "prefijo": "≈ ",
+   "sufijo": " km",
+   "etiqueta": "de Taiwán (medido sobre el mapa)",
+   "decimales": 0,
+   "posicion": "derecha",
+   "crece": 1.5,
+   "color": "#DD2736",
+   "fundido": 0.4
+  },
+  {
+   "id": "04335cc7",
+   "desde": 48.05,
+   "hasta": 51.05,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    127.9,
+    27
+   ],
+   "texto": "Okinawa",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "af696a90",
+   "desde": 51.38,
+   "hasta": 55.68,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    128.4,
+    27.9
+   ],
+   "texto": "Islas Ryukyu",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "7b0969a7",
+   "desde": 58.2,
+   "hasta": 61.2,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Pero hay un punto débil",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.2,
+   "lectura": "titulo"
+  },
+  {
+   "id": "24c931dd",
+   "desde": 58.05,
+   "hasta": 62.55,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    120.2,
+    24.3
+   ],
+   "texto": "GNL de Taichung",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "0ee54d97",
+   "desde": 61.7,
+   "hasta": 66.1,
+   "oculto": false,
+   "cruza": true,
+   "tipo": "cifra",
+   "nombre": "de energía importada (Adm. de Energía de Taiwán)",
+   "valor": 95,
+   "prefijo": "≈ ",
+   "sufijo": " %",
+   "etiqueta": "de energía importada (Adm. de Energía de Taiwán)",
+   "decimales": 0,
+   "posicion": "derecha",
+   "crece": 1.5,
+   "color": "#DD2736",
+   "fundido": 0.4
+  },
+  {
+   "id": "a988d50e",
+   "desde": 65.05,
+   "hasta": 68.05,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    119.95,
+    22.75
+   ],
+   "texto": "GNL de Yong-An",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "491522ca",
+   "desde": 68.7,
+   "hasta": 73.1,
+   "oculto": false,
+   "cruza": true,
+   "tipo": "cifra",
+   "nombre": "días de gas (Min. de Economía de Taiwán)",
+   "valor": 11,
+   "prefijo": "≈ ",
+   "sufijo": "",
+   "etiqueta": "días de gas (Min. de Economía de Taiwán)",
+   "decimales": 0,
+   "posicion": "derecha",
+   "crece": 1.5,
+   "color": "#DD2736",
+   "fundido": 0.4
+  },
+  {
+   "id": "3f4ecab2",
+   "desde": 72.05,
+   "hasta": 75.05,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    121.56,
+    25.3
+   ],
+   "texto": "Taipéi",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "36caed6c",
+   "desde": 75.38,
+   "hasta": 78.38,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    122.6,
+    25.6
+   ],
+   "texto": "Cerco (esquema)",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.2,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "0475a398",
+   "desde": 78.72,
+   "hasta": 83.02,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    129,
+    23
+   ],
+   "texto": "Pacífico",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "52eae5ba",
+   "desde": 82.05,
+   "hasta": 85.45,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "El estrecho más vigilado",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "lectura": "cta"
+  },
+  {
+   "id": "b77bc561",
+   "desde": 86.3,
+   "hasta": 90,
+   "oculto": false,
+   "tipo": "texto",
+   "nombre": "Texto",
+   "en": [
+    118.4,
+    25.4
+   ],
+   "texto": "Fujian",
+   "tamano": 26,
+   "color": "#3E362F",
+   "mayusculas": true,
+   "cursiva": false,
+   "espaciado": 0.2,
+   "fundido": 0.4,
+   "lectura": "rotulo"
+  },
+  {
+   "id": "34d37c78",
+   "desde": 86.3,
+   "hasta": 90,
+   "oculto": false,
+   "tipo": "titulo",
+   "nombre": "Título",
+   "texto": "Síguenos para el próximo mapa",
+   "subtitulo": "",
+   "posicion": "arriba",
+   "fundido": 0.4,
+   "lectura": "cta"
+  }
+ ],
+ "preset": null,
+ "marca": null,
+ "narracion": [
+  {
+   "desde": 0,
+   "hasta": 3,
+   "texto": "¿Puede China cercar Taiwán?"
+  },
+  {
+   "desde": 3,
+   "hasta": 6,
+   "texto": "≈ 23 millones de habitantes"
+  },
+  {
+   "desde": 6,
+   "hasta": 9,
+   "texto": "≈ 133 km de estrecho"
+  },
+  {
+   "desde": 9,
+   "hasta": 12,
+   "texto": "Kinmen"
+  },
+  {
+   "desde": 12,
+   "hasta": 15,
+   "texto": "Matsu"
+  },
+  {
+   "desde": 15,
+   "hasta": 18,
+   "texto": "Hsinchu"
+  },
+  {
+   "desde": 18,
+   "hasta": 21.33,
+   "texto": "≈ 92 % de chips punteros"
+  },
+  {
+   "desde": 21.33,
+   "hasta": 24.67,
+   "texto": "Strait Thunder"
+  },
+  {
+   "desde": 24.67,
+   "hasta": 28,
+   "texto": "Maniobras (esquema)"
+  },
+  {
+   "desde": 28,
+   "hasta": 31.33,
+   "texto": "Cierre del norte"
+  },
+  {
+   "desde": 31.33,
+   "hasta": 34.67,
+   "texto": "Cierre del estrecho"
+  },
+  {
+   "desde": 34.67,
+   "hasta": 38,
+   "texto": "Canal de Bashi"
+  },
+  {
+   "desde": 38,
+   "hasta": 41.33,
+   "texto": "Portaaviones chino"
+  },
+  {
+   "desde": 44.67,
+   "hasta": 48,
+   "texto": "≈ 110 km de Taiwán"
+  },
+  {
+   "desde": 48,
+   "hasta": 51.33,
+   "texto": "Okinawa"
+  },
+  {
+   "desde": 51.33,
+   "hasta": 54.67,
+   "texto": "Islas Ryukyu"
+  },
+  {
+   "desde": 58,
+   "hasta": 61.5,
+   "texto": "Pero hay un punto débil · GNL de Taichung"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 65,
+   "texto": "≈ 95 % de energía importada"
+  },
+  {
+   "desde": 65,
+   "hasta": 68.5,
+   "texto": "GNL de Yong-An"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 72,
+   "texto": "≈ 11 días de gas"
+  },
+  {
+   "desde": 72,
+   "hasta": 75.33,
+   "texto": "Taipéi"
+  },
+  {
+   "desde": 75.33,
+   "hasta": 78.67,
+   "texto": "Cerco (esquema)"
+  },
+  {
+   "desde": 78.67,
+   "hasta": 82,
+   "texto": "Pacífico"
+  },
+  {
+   "desde": 82,
+   "hasta": 86,
+   "texto": "El estrecho más vigilado"
+  },
+  {
+   "desde": 86,
+   "hasta": 90,
+   "texto": "Fujian"
+  }
+ ]
+}
